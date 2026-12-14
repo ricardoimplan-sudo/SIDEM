@@ -201,46 +201,46 @@
         <!-- Navegación Horizontal de Escritorio con Alto Contraste -->
         <nav class="hidden lg:flex items-center gap-2.5 xl:gap-3.5 text-xs xl:text-[13px] font-medium text-slate-200">
           <button onclick="cambiarSeccion('inicio')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap active-nav-link" data-target="inicio">
-            <i data-lucide="home" class="w-3.5 h-3.5 opacity-80 shrink-0"></i>
+            <i data-lucide="home" class="w-3.5 h-3.5 text-amber-300 shrink-0"></i>
             <span>Inicio</span>
           </button>
           <button onclick="cambiarSeccion('censal')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="censal">
-            <i data-lucide="users" class="w-3.5 h-3.5 opacity-80 shrink-0"></i>
+            <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-400 shrink-0"></i>
             <span>Censal</span>
           </button>
           <button onclick="cambiarSeccion('equipamiento')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="equipamiento">
-            <i data-lucide="building-2" class="w-3.5 h-3.5 opacity-80 shrink-0"></i>
+            <i data-lucide="building-2" class="w-3.5 h-3.5 text-violet-400 shrink-0"></i>
             <span>Equipamiento</span>
           </button>
           <button onclick="cambiarSeccion('obra')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="obra">
-            <i data-lucide="hard-hat" class="w-3.5 h-3.5 opacity-80 shrink-0"></i>
+            <i data-lucide="hard-hat" class="w-3.5 h-3.5 text-orange-400 shrink-0"></i>
             <span>Obra Pública</span>
           </button>
           <button onclick="cambiarSeccion('movilidad')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="movilidad">
-            <i data-lucide="bus" class="w-3.5 h-3.5 opacity-80 shrink-0"></i>
+            <i data-lucide="bus" class="w-3.5 h-3.5 text-lime-400 shrink-0"></i>
             <span>Movilidad</span>
           </button>
           <button onclick="cambiarSeccion('agua')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="agua">
-            <i data-lucide="droplet" class="w-3.5 h-3.5 text-cyan-300 opacity-90 shrink-0"></i>
+            <i data-lucide="droplet" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i>
             <span>Agua Potable</span>
             <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
           </button>
           <button onclick="cambiarSeccion('politico')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="politico">
-            <i data-lucide="vote" class="w-3.5 h-3.5 text-blue-300 opacity-90 shrink-0"></i>
+            <i data-lucide="vote" class="w-3.5 h-3.5 text-sky-400 shrink-0"></i>
             <span>Simpatía Política</span>
-            <span class="w-1.5 h-1.5 rounded-full bg-blue-400"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>
           </button>
           <button onclick="cambiarSeccion('visor')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="visor">
-            <i data-lucide="map" class="w-3.5 h-3.5 opacity-80 shrink-0"></i>
+            <i data-lucide="map" class="w-3.5 h-3.5 text-teal-300 shrink-0"></i>
             <span>Visor IDEAgs</span>
           </button>
           <button onclick="cambiarSeccion('infografias')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="infografias">
-            <i data-lucide="bar-chart-3" class="w-3.5 h-3.5 opacity-80 shrink-0"></i>
+            <i data-lucide="bar-chart-3" class="w-3.5 h-3.5 text-rose-400 shrink-0"></i>
             <span>Infografías</span>
           </button>
           
           <button onclick="cambiarSeccion('solicitudes')" class="px-3.5 py-1.5 bg-brand-magenta hover:bg-pink-600 text-white rounded-xl text-xs font-bold shadow-md shadow-pink-950/40 transition flex items-center gap-1.5 whitespace-nowrap">
-            <i data-lucide="mail" class="w-3.5 h-3.5 shrink-0"></i>
+            <i data-lucide="mail" class="w-3.5 h-3.5 text-pink-100 shrink-0"></i>
             <span>Solicitudes</span>
           </button>
         </nav>
@@ -266,16 +266,16 @@
         />
       </div>
       <div class="grid grid-cols-2 gap-2 text-sm font-medium">
-        <button onclick="cambiarSeccion('inicio')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="home" class="w-4 h-4 opacity-80"></i><span>Inicio</span></button>
-        <button onclick="cambiarSeccion('censal')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="users" class="w-4 h-4 opacity-80"></i><span>Censal</span></button>
-        <button onclick="cambiarSeccion('equipamiento')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="building-2" class="w-4 h-4 opacity-80"></i><span>Equipamiento</span></button>
-        <button onclick="cambiarSeccion('obra')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="hard-hat" class="w-4 h-4 opacity-80"></i><span>Obra Pública</span></button>
-        <button onclick="cambiarSeccion('movilidad')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="bus" class="w-4 h-4 opacity-80"></i><span>Movilidad</span></button>
-        <button onclick="cambiarSeccion('agua')" class="text-left px-3 py-2.5 rounded-lg bg-sky-900/80 hover:bg-sky-800 text-sky-200 border border-sky-500/40 font-bold flex items-center gap-2"><i data-lucide="droplet" class="w-4 h-4 text-cyan-300"></i><span>Agua Potable</span></button>
-        <button onclick="cambiarSeccion('politico')" class="text-left px-3 py-2.5 rounded-lg bg-blue-900/80 hover:bg-blue-800 text-blue-200 border border-blue-500/40 font-bold flex items-center gap-2"><i data-lucide="vote" class="w-4 h-4 text-blue-300"></i><span>Simpatía Política</span></button>
-        <button onclick="cambiarSeccion('visor')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="map" class="w-4 h-4 opacity-80"></i><span>Visor IDEAgs</span></button>
-        <button onclick="cambiarSeccion('infografias')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="bar-chart-3" class="w-4 h-4 opacity-80"></i><span>Infografías</span></button>
-        <button onclick="cambiarSeccion('solicitudes')" class="col-span-2 text-left px-3 py-2.5 rounded-lg bg-brand-magenta text-white font-bold flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4"></i><span>Solicitudes</span></button>
+        <button onclick="cambiarSeccion('inicio')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="home" class="w-4 h-4 text-amber-300"></i><span>Inicio</span></button>
+        <button onclick="cambiarSeccion('censal')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="users" class="w-4 h-4 text-emerald-400"></i><span>Censal</span></button>
+        <button onclick="cambiarSeccion('equipamiento')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="building-2" class="w-4 h-4 text-violet-400"></i><span>Equipamiento</span></button>
+        <button onclick="cambiarSeccion('obra')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="hard-hat" class="w-4 h-4 text-orange-400"></i><span>Obra Pública</span></button>
+        <button onclick="cambiarSeccion('movilidad')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="bus" class="w-4 h-4 text-lime-400"></i><span>Movilidad</span></button>
+        <button onclick="cambiarSeccion('agua')" class="text-left px-3 py-2.5 rounded-lg bg-sky-900/80 hover:bg-sky-800 text-sky-200 border border-sky-500/40 font-bold flex items-center gap-2"><i data-lucide="droplet" class="w-4 h-4 text-cyan-400"></i><span>Agua Potable</span></button>
+        <button onclick="cambiarSeccion('politico')" class="text-left px-3 py-2.5 rounded-lg bg-blue-900/80 hover:bg-blue-800 text-blue-200 border border-blue-500/40 font-bold flex items-center gap-2"><i data-lucide="vote" class="w-4 h-4 text-sky-400"></i><span>Simpatía Política</span></button>
+        <button onclick="cambiarSeccion('visor')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="map" class="w-4 h-4 text-teal-300"></i><span>Visor IDEAgs</span></button>
+        <button onclick="cambiarSeccion('infografias')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="bar-chart-3" class="w-4 h-4 text-rose-400"></i><span>Infografías</span></button>
+        <button onclick="cambiarSeccion('solicitudes')" class="col-span-2 text-left px-3 py-2.5 rounded-lg bg-brand-magenta text-white font-bold flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-pink-100"></i><span>Solicitudes</span></button>
       </div>
     </div>
   </header>
@@ -849,6 +849,11 @@
         </div>
       </div>
 
+      <!-- Fichas Ejecutivas por Delegación (Salud, IMSS y Servicios Básicos) -->
+      <div id="contenedorFichasDelegacion" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-5">
+        <!-- Renderizado dinámicamente por renderizarFichasDelegacion() -->
+      </div>
+
       <!-- Cuadrícula de Gráficas Interactivas -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <!-- Gráfica 1: Distribución / Pirámide de Población -->
@@ -1017,6 +1022,34 @@
         <div class="p-4 bg-slate-50 border-t border-slate-200 flex items-center justify-between">
           <span class="text-xs text-slate-500">Fuente: INEGI 2020 &bull; Plataforma PIMAgs</span>
           <button onclick="cerrarFichaColonia()" class="px-5 py-2 bg-brand-navy hover:bg-blue-900 text-white rounded-xl text-xs font-bold transition">
+            Cerrar Ficha
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL FICHA COMPLETA DE DELEGACIÓN -->
+    <div id="modalFichaDelegacion" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+      <div class="bg-white rounded-3xl max-w-4xl w-full shadow-2xl border border-slate-200 overflow-hidden my-8 transform transition-all">
+        <div class="bg-gradient-to-r from-[#072B4B] via-brand-navy to-sky-900 p-6 text-white flex items-start justify-between">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 bg-emerald-400 text-emerald-950 rounded-full">Ficha Delegacional</span>
+              <span id="modalDelColoniasCount" class="text-xs text-cyan-200 font-semibold">INEGI Censo 2020</span>
+            </div>
+            <h3 id="modalDelNombre" class="text-2xl font-extrabold font-display text-white">Delegación</h3>
+            <p class="text-xs text-slate-300">Perfil Demográfico, Cobertura Médica (IMSS) y Carencias de Servicios Básicos &bull; IMPLAN Aguascalientes</p>
+          </div>
+          <button onclick="cerrarFichaDelegacion()" class="p-2 text-slate-300 hover:text-white bg-white/10 hover:bg-white/20 rounded-full transition" aria-label="Cerrar">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+        <div id="modalDelCuerpo" class="p-6 space-y-5 max-h-[75vh] overflow-y-auto">
+          <!-- Inyectado dinámicamente -->
+        </div>
+        <div class="p-4 bg-slate-50 border-t border-slate-200 flex items-center justify-between">
+          <span class="text-xs text-slate-500">Fuente: Censo de Población y Vivienda INEGI 2020 (colonias_delg) &bull; IMPLAN Aguascalientes</span>
+          <button onclick="cerrarFichaDelegacion()" class="px-5 py-2 bg-brand-navy hover:bg-blue-900 text-white rounded-xl text-xs font-bold transition cursor-pointer">
             Cerrar Ficha
           </button>
         </div>
@@ -3256,7 +3289,7 @@
   </footer>
 
   <!-- SCRIPTS Y CONTROL -->
-  <script src="assets/js/censo_data.js?v=20261006_censo16del_completo"></script>
+  <script src="assets/js/censo_data.js?v=20261214_censo_carencias"></script>
   <script src="assets/js/data.js?v=20261002_infografias_13"></script>
   <script src="assets/js/equipamiento_data.js?v=20261119_v5_solid_lines"></script>
   <script src="assets/js/equipamiento.js?v=20261119_v5_solid_lines"></script>
@@ -5512,6 +5545,7 @@
       }
 
       renderizarMetricasCensales('todas');
+      renderizarFichasDelegacion('todas');
       renderizarGraficasCensales('todas');
       renderizarTablaCensal();
     }
@@ -5561,8 +5595,13 @@
       if (txtDel) {
         txtDel.textContent = (delKey === 'todas') ? 'Todo el Municipio (Consolidado)' : 'Delegación ' + delKey;
       }
+      const sel = document.getElementById('selectDelegacionCensal');
+      if (sel && sel.value !== delKey) {
+        sel.value = delKey;
+      }
 
       renderizarMetricasCensales(delKey);
+      renderizarFichasDelegacion(delKey);
       renderizarGraficasCensales(delKey);
       renderizarTablaCensal();
     }
@@ -5691,6 +5730,361 @@
       if (elSalud) elSalud.textContent = formatNum(d.pder_ss);
       if (elSaludPct) elSaludPct.textContent = `${formatPct(d.pct_salud)} Cobertura`;
       if (elInternetPct) elInternetPct.textContent = `${formatPct(d.pct_inter)} Internet`;
+    }
+
+    function construirHtmlFichaDelegacionCompleta(nombreDel, d, numColonias) {
+      const pob = Number(d.pobtot) || 0;
+      const imss = Number(d.pder_imss) || 0;
+      const iste = Number(d.pder_iste) || 0;
+      const conSalud = Number(d.pder_ss) || 0;
+      const sinSalud = Number(d.psinder) || Math.max(0, pob - conSalud);
+      const sinImss = (d.sin_imss !== undefined) ? Number(d.sin_imss) : Math.max(0, pob - imss);
+      const pctSinImss = pob > 0 ? (sinImss / pob * 100).toFixed(1) : '0.0';
+      const pctSinSalud = pob > 0 ? (sinSalud / pob * 100).toFixed(1) : '0.0';
+      const pctImss = pob > 0 ? (imss / pob * 100).toFixed(1) : '0.0';
+
+      const tvph = Number(d.tvivparhab || d.vivpar_hab) || 0;
+      const cServ = Number(d.vph_c_serv) || 0;
+      const sinServViv = (d.sin_serv_viv !== undefined) ? Number(d.sin_serv_viv) : Math.max(0, tvph - cServ);
+      const promOcup = Number(d.prom_ocup) || (tvph > 0 ? pob / tvph : 3.6);
+      const sinServPob = (d.sin_serv_pob !== undefined) ? Number(d.sin_serv_pob) : Math.round(sinServViv * promOcup);
+      const pctSinServPob = pob > 0 ? (sinServPob / pob * 100).toFixed(2) : '0.00';
+      const pctConServViv = tvph > 0 ? (cServ / tvph * 100).toFixed(1) : '0.0';
+
+      const sinAguaViv = Number(d.vph_aguafv) || 0;
+      const sinDrenViv = Number(d.vph_nodren) || 0;
+      const sinElecViv = Number(d.vph_s_elec) || 0;
+      const sin3Viv = Number(d.vph_ndeaed) || 0;
+      const sinAguaPob = Math.round(sinAguaViv * promOcup);
+      const sinDrenPob = Math.round(sinDrenViv * promOcup);
+      const sinElecPob = Math.round(sinElecViv * promOcup);
+
+      const sinImssYServPob = (d.sin_imss_y_serv_pob !== undefined)
+        ? Number(d.sin_imss_y_serv_pob)
+        : (pob > 0 ? Math.round(sinServPob * (sinImss / pob)) : 0);
+
+      const pctFem = pob > 0 ? (Number(d.pobfem) / pob * 100).toFixed(1) : '0.0';
+      const pctMas = pob > 0 ? (Number(d.pobmas) / pob * 100).toFixed(1) : '0.0';
+      const pctOcup = Number(d.pea) > 0 ? (Number(d.pocupada) / Number(d.pea) * 100).toFixed(1) : '0.0';
+      const pctInter = Number(d.vivpar_hab) > 0 ? (Number(d.vph_inter) / Number(d.vivpar_hab) * 100).toFixed(1) : '0.0';
+
+      return `
+        <div class="space-y-4">
+          <!-- Encabezado resumen de ficha -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="bg-blue-50/70 p-3.5 rounded-xl border border-blue-200/80">
+              <span class="text-[10px] uppercase font-bold text-blue-800">Población Total</span>
+              <div class="text-xl font-black text-brand-navy mt-0.5">${formatNum(pob)}</div>
+              <span class="text-[10px] text-blue-700 font-semibold">${pctFem}% M &bull; ${pctMas}% H</span>
+            </div>
+            <div class="bg-rose-50/80 p-3.5 rounded-xl border border-rose-200">
+              <span class="text-[10px] uppercase font-bold text-rose-800">Sin IMSS</span>
+              <div class="text-xl font-black text-rose-700 mt-0.5">${formatNum(sinImss)}</div>
+              <span class="text-[10px] text-rose-600 font-semibold">${pctSinImss}% de la población</span>
+            </div>
+            <div class="bg-amber-50/90 p-3.5 rounded-xl border border-amber-200">
+              <span class="text-[10px] uppercase font-bold text-amber-900">Sin Servicios Básicos</span>
+              <div class="text-xl font-black text-amber-800 mt-0.5">${formatNum(sinServPob)} <span class="text-xs font-bold">hab.</span></div>
+              <span class="text-[10px] text-amber-700 font-semibold">${formatNum(sinServViv)} viv. (${pctSinServPob}%)</span>
+            </div>
+            <div class="bg-purple-50/90 p-3.5 rounded-xl border border-purple-200">
+              <span class="text-[10px] uppercase font-bold text-purple-900">Sin IMSS y Sin Serv. Básicos</span>
+              <div class="text-xl font-black text-purple-800 mt-0.5">${formatNum(sinImssYServPob)} <span class="text-xs font-bold">hab.*</span></div>
+              <span class="text-[10px] text-purple-700 font-semibold">Doble carencia estimada</span>
+            </div>
+          </div>
+
+          <!-- Bloque 1: Salud y Seguridad Social (IMSS) -->
+          <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+                <i data-lucide="heart-pulse" class="w-4 h-4 text-rose-600"></i>
+                <span>Cobertura Médica y Afiliación al IMSS</span>
+              </h4>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-white border border-slate-200 text-slate-600">${numColonias} colonias / localidades</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 text-xs">
+              <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                <span class="text-slate-400 block text-[10px] font-semibold">Afiliados al IMSS</span>
+                <strong class="text-emerald-700 text-sm font-black">${formatNum(imss)}</strong>
+                <span class="block text-[10px] text-slate-500">${pctImss}% del total</span>
+              </div>
+              <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                <span class="text-slate-400 block text-[10px] font-semibold">ISSSTE / Otros</span>
+                <strong class="text-sky-700 text-sm font-black">${formatNum(iste)}</strong>
+                <span class="block text-[10px] text-slate-500">Otra afiliación</span>
+              </div>
+              <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                <span class="text-slate-400 block text-[10px] font-semibold">Con Servicio Médico</span>
+                <strong class="text-brand-navy text-sm font-black">${formatNum(conSalud)}</strong>
+                <span class="block text-[10px] text-slate-500">Total derechohabientes</span>
+              </div>
+              <div class="bg-rose-50/70 p-2.5 rounded-xl border border-rose-200">
+                <span class="text-rose-700 block text-[10px] font-bold">NO cuentan con IMSS</span>
+                <strong class="text-rose-800 text-sm font-black">${formatNum(sinImss)}</strong>
+                <span class="block text-[10px] text-rose-600">${pctSinImss}% sin IMSS</span>
+              </div>
+              <div class="bg-red-50/70 p-2.5 rounded-xl border border-red-200">
+                <span class="text-red-700 block text-[10px] font-bold">Sin Ningún Serv. Médico</span>
+                <strong class="text-red-800 text-sm font-black">${formatNum(sinSalud)}</strong>
+                <span class="block text-[10px] text-red-600">${pctSinSalud}% sin afiliación</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bloque 2: Carencias de Servicios Básicos en Vivienda -->
+          <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+                <i data-lucide="droplets" class="w-4 h-4 text-amber-600"></i>
+                <span>Acceso y Carencia de Servicios Básicos (Agua, Drenaje y Electricidad)</span>
+              </h4>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">${pctConServViv}% viviendas con los 3 servicios</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 text-xs">
+              <div class="bg-emerald-50/70 p-2.5 rounded-xl border border-emerald-200">
+                <span class="text-emerald-800 block text-[10px] font-bold">Con 3 Serv. Completos</span>
+                <strong class="text-emerald-900 text-sm font-black">${formatNum(cServ)} viv.</strong>
+                <span class="block text-[10px] text-emerald-700">${pctConServViv}% cobertura</span>
+              </div>
+              <div class="bg-amber-50/80 p-2.5 rounded-xl border border-amber-300">
+                <span class="text-amber-900 block text-[10px] font-bold">Sin Serv. Básicos*</span>
+                <strong class="text-amber-950 text-sm font-black">${formatNum(sinServPob)} hab.</strong>
+                <span class="block text-[10px] text-amber-800">${formatNum(sinServViv)} viviendas</span>
+              </div>
+              <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                <span class="text-slate-500 block text-[10px] font-semibold">Sin Agua Entubada</span>
+                <strong class="text-sky-800 text-sm font-black">${formatNum(sinAguaPob)} hab.</strong>
+                <span class="block text-[10px] text-slate-400">${formatNum(sinAguaViv)} viviendas</span>
+              </div>
+              <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                <span class="text-slate-500 block text-[10px] font-semibold">Sin Drenaje</span>
+                <strong class="text-orange-700 text-sm font-black">${formatNum(sinDrenPob)} hab.</strong>
+                <span class="block text-[10px] text-slate-400">${formatNum(sinDrenViv)} viviendas</span>
+              </div>
+              <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                <span class="text-slate-500 block text-[10px] font-semibold">Sin Electricidad</span>
+                <strong class="text-amber-600 text-sm font-black">${formatNum(sinElecPob)} hab.</strong>
+                <span class="block text-[10px] text-slate-400">${formatNum(sinElecViv)} viviendas</span>
+              </div>
+              <div class="bg-purple-50/70 p-2.5 rounded-xl border border-purple-200">
+                <span class="text-purple-800 block text-[10px] font-bold">Sin Ninguno de los 3</span>
+                <strong class="text-purple-950 text-sm font-black">${formatNum(sin3Viv)} viv.</strong>
+                <span class="block text-[10px] text-purple-700">Carencia extrema</span>
+              </div>
+            </div>
+            <p class="text-[10px] text-slate-500 leading-snug">
+              * Nota INEGI 2020: Los indicadores de servicios básicos (agua, drenaje y luz) se censan por vivienda particular habitada (<code>TVIVPARHAB</code>, <code>VPH_C_SERV</code>); el número de personas afectadas se estima multiplicando por el promedio de ocupantes reales por vivienda de cada colonia, y el cruce <strong>Sin IMSS y Sin Servicios Básicos</strong> aplica la tasa local de población sin IMSS sobre dichos habitantes.
+            </p>
+          </div>
+
+          <!-- Bloque 3: Demografía, Empleo y Conectividad -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-2.5">
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+                <i data-lucide="users" class="w-4 h-4 text-brand-navy"></i>
+                <span>Demografía por Grupos de Edad</span>
+              </h4>
+              <div class="grid grid-cols-3 gap-2 text-xs">
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                  <span class="text-slate-400 block text-[10px] font-semibold">0 a 14 años</span>
+                  <strong class="text-slate-800">${formatNum(d.pob0_14)}</strong>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                  <span class="text-slate-400 block text-[10px] font-semibold">15 a 64 años</span>
+                  <strong class="text-slate-800">${formatNum(d.pob15_64)}</strong>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                  <span class="text-slate-400 block text-[10px] font-semibold">65 años y más</span>
+                  <strong class="text-pink-600">${formatNum(d.pob65_mas)}</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-2.5">
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+                <i data-lucide="briefcase" class="w-4 h-4 text-emerald-600"></i>
+                <span>Empleo, Vivienda y Conectividad</span>
+              </h4>
+              <div class="grid grid-cols-4 gap-2 text-xs">
+                <div class="bg-white p-2 rounded-xl border border-slate-200">
+                  <span class="text-slate-400 block text-[10px] font-semibold">PEA</span>
+                  <strong class="text-amber-700">${formatNum(d.pea)}</strong>
+                  <span class="block text-[9px] text-slate-400">${pctOcup}% ocup.</span>
+                </div>
+                <div class="bg-white p-2 rounded-xl border border-slate-200">
+                  <span class="text-slate-400 block text-[10px] font-semibold">Viv. Hab.</span>
+                  <strong class="text-slate-800">${formatNum(d.vivpar_hab)}</strong>
+                  <span class="block text-[9px] text-slate-400">${promOcup.toFixed(2)} hab/v</span>
+                </div>
+                <div class="bg-white p-2 rounded-xl border border-slate-200">
+                  <span class="text-slate-400 block text-[10px] font-semibold">Internet</span>
+                  <strong class="text-indigo-700">${pctInter}%</strong>
+                  <span class="block text-[9px] text-slate-400">${formatNum(d.vph_inter)}</span>
+                </div>
+                <div class="bg-white p-2 rounded-xl border border-slate-200">
+                  <span class="text-slate-400 block text-[10px] font-semibold">Automóvil</span>
+                  <strong class="text-slate-800">${formatNum(d.vph_autom)}</strong>
+                  <span class="block text-[9px] text-slate-400">viv.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderizarFichasDelegacion(delKey) {
+      const cont = document.getElementById('contenedorFichasDelegacion');
+      if (!cont || typeof CENSO_DELEGACIONES === 'undefined') return;
+
+      const delegacionesNombres = Object.keys(CENSO_DELEGACIONES);
+      const pillsHtml = `
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button onclick="filtrarCensoDelegacion('todas')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition cursor-pointer ${delKey === 'todas' ? 'bg-brand-navy text-white shadow-sm' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">
+            Todas (16)
+          </button>
+          ${delegacionesNombres.map(dn => `
+            <button onclick="filtrarCensoDelegacion('${dn.replace(/'/g, "\\'")}')" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold transition cursor-pointer ${delKey === dn ? 'bg-brand-cyan text-white font-bold shadow-sm' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">
+              ${dn === 'Villas de Nuestra Señora de la Asunción' ? 'Villas N.S.A.' : dn}
+            </button>
+          `).join('')}
+        </div>
+      `;
+
+      if (delKey !== 'todas' && CENSO_DELEGACIONES[delKey]) {
+        const dObj = CENSO_DELEGACIONES[delKey];
+        const countCol = (typeof CENSO_LOCALIDADES !== 'undefined')
+          ? CENSO_LOCALIDADES.filter(c => c.delegacion === delKey).length
+          : 0;
+        cont.innerHTML = `
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+            <div>
+              <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">Ficha Completa por Delegación</span>
+              <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 font-display mt-1">Delegación ${delKey}</h3>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="abrirFichaDelegacion('${delKey.replace(/'/g, "\\'")}')" class="px-3 py-1.5 bg-brand-navy hover:bg-blue-900 text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shadow-sm">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                <span>Ampliar Ficha</span>
+              </button>
+              <button onclick="filtrarCensoDelegacion('todas')" class="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl text-xs font-bold transition cursor-pointer">
+                Ver las 16 Delegaciones
+              </button>
+            </div>
+          </div>
+          ${pillsHtml}
+          ${construirHtmlFichaDelegacionCompleta(delKey, dObj, countCol)}
+        `;
+      } else {
+        const cardsHtml = delegacionesNombres.map(dn => {
+          const d = CENSO_DELEGACIONES[dn];
+          const pob = Number(d.pobtot) || 0;
+          const sinImss = (d.sin_imss !== undefined) ? Number(d.sin_imss) : Math.max(0, pob - (Number(d.pder_imss) || 0));
+          const sinSalud = Number(d.psinder) || 0;
+          const sinServViv = Number(d.sin_serv_viv) || 0;
+          const sinServPob = Number(d.sin_serv_pob) || 0;
+          const sinImssYServ = Number(d.sin_imss_y_serv_pob) || 0;
+          const pctSinImss = pob > 0 ? (sinImss / pob * 100).toFixed(1) : '0.0';
+          const countCol = (typeof CENSO_LOCALIDADES !== 'undefined')
+            ? CENSO_LOCALIDADES.filter(c => c.delegacion === dn).length
+            : 0;
+
+          return `
+            <div class="bg-slate-50/70 hover:bg-white rounded-2xl border border-slate-200 hover:border-brand-cyan/60 p-4 transition shadow-xs hover:shadow-md flex flex-col justify-between space-y-3">
+              <div>
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <h4 class="font-extrabold text-sm text-brand-navy leading-tight">${dn}</h4>
+                    <span class="text-[10px] text-slate-500 font-medium">${formatNum(pob)} hab. &bull; ${countCol} col.</span>
+                  </div>
+                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-100/80 text-brand-navy shrink-0">${formatNum(d.vivpar_hab)} viv.</span>
+                </div>
+
+                <div class="mt-3 space-y-1.5 text-[11px]">
+                  <div class="flex items-center justify-between bg-white px-2.5 py-1.5 rounded-lg border border-slate-200/80">
+                    <span class="text-slate-600 font-medium">Sin IMSS:</span>
+                    <strong class="text-rose-700 font-extrabold">${formatNum(sinImss)} <span class="text-[10px] font-semibold">(${pctSinImss}%)</span></strong>
+                  </div>
+                  <div class="flex items-center justify-between bg-white px-2.5 py-1.5 rounded-lg border border-slate-200/80">
+                    <span class="text-slate-600 font-medium">Sin Serv. Médico:</span>
+                    <strong class="text-red-700 font-bold">${formatNum(sinSalud)} hab.</strong>
+                  </div>
+                  <div class="flex items-center justify-between bg-amber-50/80 px-2.5 py-1.5 rounded-lg border border-amber-200">
+                    <span class="text-amber-900 font-semibold">Sin Serv. Básicos:</span>
+                    <strong class="text-amber-950 font-extrabold">${formatNum(sinServPob)} hab. <span class="text-[10px] font-normal">(${formatNum(sinServViv)} viv.)</span></strong>
+                  </div>
+                  <div class="flex items-center justify-between bg-purple-50/80 px-2.5 py-1.5 rounded-lg border border-purple-200">
+                    <span class="text-purple-900 font-semibold">Sin IMSS y Serv.:</span>
+                    <strong class="text-purple-950 font-extrabold">${formatNum(sinImssYServ)} hab.*</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-1 flex items-center gap-1.5">
+                <button onclick="abrirFichaDelegacion('${dn.replace(/'/g, "\\'")}')" class="flex-1 py-1.5 px-2.5 bg-brand-navy hover:bg-blue-900 text-white rounded-xl text-[11px] font-bold transition cursor-pointer text-center shadow-xs">
+                  Ver Ficha Completa
+                </button>
+                <button onclick="filtrarCensoDelegacion('${dn.replace(/'/g, "\\'")}')" title="Filtrar sección por esta delegación" class="py-1.5 px-2.5 bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 rounded-xl text-[11px] font-bold transition cursor-pointer">
+                  Filtrar
+                </button>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        cont.innerHTML = `
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">16 Delegaciones Oficiales</span>
+                <span class="text-[11px] text-slate-500 font-semibold">INEGI 2020 &bull; Cobertura Médica e Infraestructura Básica</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-extrabold text-slate-900 font-display mt-1 flex items-center gap-2">
+                <i data-lucide="clipboard-list" class="w-5 h-5 text-brand-navy"></i>
+                <span>Fichas Ejecutivas por Delegación (IMSS y Servicios Básicos)</span>
+              </h3>
+            </div>
+            <button onclick="abrirFichaDelegacion('todas')" class="px-3.5 py-2 bg-brand-navy hover:bg-blue-900 text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5 shrink-0 cursor-pointer shadow-sm">
+              <i data-lucide="file-text" class="w-4 h-4 text-cyan-300"></i>
+              <span>Ver Ficha Consolidada Municipal</span>
+            </button>
+          </div>
+          ${pillsHtml}
+          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-3.5">
+            ${cardsHtml}
+          </div>
+        `;
+      }
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function abrirFichaDelegacion(delKey) {
+      const modal = document.getElementById('modalFichaDelegacion');
+      const elNom = document.getElementById('modalDelNombre');
+      const elCnt = document.getElementById('modalDelColoniasCount');
+      const elBody = document.getElementById('modalDelCuerpo');
+      if (!modal || !elBody) return;
+
+      const esMun = (delKey === 'todas' || !CENSO_DELEGACIONES[delKey]);
+      const dObj = esMun ? CENSO_MUNICIPAL : CENSO_DELEGACIONES[delKey];
+      const titulo = esMun ? 'Todo el Municipio de Aguascalientes (Consolidado)' : `Delegación ${delKey}`;
+      const numCol = (typeof CENSO_LOCALIDADES !== 'undefined')
+        ? (esMun ? CENSO_LOCALIDADES.length : CENSO_LOCALIDADES.filter(c => c.delegacion === delKey).length)
+        : 0;
+
+      if (elNom) elNom.textContent = titulo;
+      if (elCnt) elCnt.textContent = `${numCol} colonias / localidades • INEGI 2020`;
+      elBody.innerHTML = construirHtmlFichaDelegacionCompleta(titulo, dObj, numCol);
+
+      modal.classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function cerrarFichaDelegacion() {
+      const modal = document.getElementById('modalFichaDelegacion');
+      if (modal) modal.classList.add('hidden');
     }
 
     function renderizarGraficasCensales(delKey) {
@@ -6022,6 +6416,15 @@
       const pctMas = col.pobtot > 0 ? (col.pobmas / col.pobtot * 100).toFixed(1) : 0;
       const pctSalud = col.pobtot > 0 ? (col.pder_ss / col.pobtot * 100).toFixed(1) : 0;
       const pctInter = col.vivpar_hab > 0 ? (col.vph_inter / col.vivpar_hab * 100).toFixed(1) : 0;
+      const sinImss = (col.sin_imss !== undefined) ? col.sin_imss : Math.max(0, (col.pobtot || 0) - (col.pder_imss || 0));
+      const sinSalud = (col.psinder !== undefined) ? col.psinder : Math.max(0, (col.pobtot || 0) - (col.pder_ss || 0));
+      const promOcupCol = Number(col.prom_ocup) || (col.vivpar_hab > 0 ? col.pobtot / col.vivpar_hab : 3.6);
+      const tvphCol = col.tvivparhab || col.vivpar_hab || 0;
+      const cServCol = (col.vph_c_serv !== undefined) ? col.vph_c_serv : tvphCol;
+      const sinServVivCol = (col.sin_serv_viv !== undefined) ? col.sin_serv_viv : Math.max(0, tvphCol - cServCol);
+      const sinServPobCol = (col.sin_serv_pob !== undefined) ? col.sin_serv_pob : Math.round(sinServVivCol * promOcupCol);
+      const sinImssYServCol = (col.sin_imss_y_serv_pob !== undefined) ? col.sin_imss_y_serv_pob : (col.pobtot > 0 ? Math.round(sinServPobCol * (sinImss / col.pobtot)) : 0);
+      const pctSinImssCol = col.pobtot > 0 ? (sinImss / col.pobtot * 100).toFixed(1) : '0.0';
 
       if (elCuerpo) {
         elCuerpo.innerHTML = `
@@ -6160,6 +6563,48 @@
                 </div>
               </div>
             </div>
+
+            <!-- 4. Salud, IMSS y Carencias de Servicios Básicos -->
+            <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
+              <h4 class="text-xs font-bold uppercase text-slate-700 flex items-center gap-1.5">
+                <i data-lucide="heart-pulse" class="w-4 h-4 text-rose-600"></i>
+                Cobertura IMSS y Población sin Servicios Básicos
+              </h4>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                  <span class="text-slate-400 block text-[10px] font-semibold">Afiliados al IMSS</span>
+                  <strong class="text-emerald-700 font-bold">${formatNum(col.pder_imss)} hab.</strong>
+                </div>
+                <div class="bg-rose-50/70 p-2.5 rounded-xl border border-rose-200">
+                  <span class="text-rose-700 block text-[10px] font-bold">Sin IMSS</span>
+                  <strong class="text-rose-800 font-extrabold">${formatNum(sinImss)} hab. (${pctSinImssCol}%)</strong>
+                </div>
+                <div class="bg-amber-50/80 p-2.5 rounded-xl border border-amber-200">
+                  <span class="text-amber-900 block text-[10px] font-bold">Sin Servicios Básicos*</span>
+                  <strong class="text-amber-950 font-extrabold">${formatNum(sinServPobCol)} hab. (${formatNum(sinServVivCol)} viv.)</strong>
+                </div>
+                <div class="bg-purple-50/80 p-2.5 rounded-xl border border-purple-200">
+                  <span class="text-purple-900 block text-[10px] font-bold">Sin IMSS y Sin Serv.*</span>
+                  <strong class="text-purple-950 font-extrabold">${formatNum(sinImssYServCol)} hab. est.</strong>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                  <span class="text-slate-400 block text-[10px] font-semibold">Sin Ningún Serv. Médico</span>
+                  <strong class="text-red-700 font-bold">${formatNum(sinSalud)} hab.</strong>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                  <span class="text-slate-400 block text-[10px] font-semibold">Sin Agua Entubada</span>
+                  <strong class="text-slate-800">${formatNum(col.vph_aguafv || 0)} viv.</strong>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                  <span class="text-slate-400 block text-[10px] font-semibold">Sin Drenaje</span>
+                  <strong class="text-slate-800">${formatNum(col.vph_nodren || 0)} viv.</strong>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                  <span class="text-slate-400 block text-[10px] font-semibold">Sin Electricidad</span>
+                  <strong class="text-slate-800">${formatNum(col.vph_s_elec || 0)} viv.</strong>
+                </div>
+              </div>
+            </div>
           </div>
         `;
       }
@@ -6188,9 +6633,9 @@
         "Población_Total", "Mujeres", "Hombres",
         "Pob_0a14", "Pob_15a64", "Pob_65mas",
         "PEA", "Población_Ocupada", "Población_Desocupada",
-        "Derechohabiencia_Salud", "Afiliados_IMSS", "Afiliados_ISSSTE", "Sin_Derechohabiencia",
+        "Derechohabiencia_Salud", "Afiliados_IMSS", "Afiliados_ISSSTE", "Sin_Derechohabiencia", "Sin_IMSS",
         "Viviendas_Totales", "Viviendas_Habitadas", "Promedio_Ocupantes",
-        "Viv_Con_Electricidad", "Viv_Con_Agua", "Viv_Con_Drenaje", "Viv_Con_Internet", "Viv_Con_Celular", "Viv_Con_Auto"
+        "Viv_Con_Electricidad", "Viv_Con_Agua", "Viv_Con_Drenaje", "Viv_Con_3_Servicios", "Viv_Sin_Servicios_Basicos", "Pob_Est_Sin_Servicios_Basicos", "Viv_Sin_Electricidad", "Viv_Sin_Agua", "Viv_Sin_Drenaje", "Pob_Est_Sin_IMSS_Y_Servicios", "Viv_Con_Internet", "Viv_Con_Celular", "Viv_Con_Auto"
       ];
 
       const rows = items.map(c => [
@@ -6210,12 +6655,20 @@
         c.pder_imss || 0,
         c.pder_iste || 0,
         c.psinder || 0,
+        c.sin_imss !== undefined ? c.sin_imss : Math.max(0, (c.pobtot || 0) - (c.pder_imss || 0)),
         c.vivtot || 0,
         c.vivpar_hab || 0,
         (Number(c.prom_ocup) || 0).toFixed(2),
         c.vph_c_elec || 0,
         c.vph_aguadv || 0,
         c.vph_drenaj || 0,
+        c.vph_c_serv || 0,
+        c.sin_serv_viv || 0,
+        c.sin_serv_pob || 0,
+        c.vph_s_elec || 0,
+        c.vph_aguafv || 0,
+        c.vph_nodren || 0,
+        c.sin_imss_y_serv_pob || 0,
         c.vph_inter || 0,
         c.vph_cel || 0,
         c.vph_autom || 0
@@ -6630,6 +7083,8 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
     window.cambiarPaginaCenso = cambiarPaginaCenso;
     window.abrirFichaColonia = abrirFichaColonia;
     window.cerrarFichaColonia = cerrarFichaColonia;
+    window.abrirFichaDelegacion = abrirFichaDelegacion;
+    window.cerrarFichaDelegacion = cerrarFichaDelegacion;
     window.exportarCensoCSV = exportarCensoCSV;
     window.ejecutarBusqueda = ejecutarBusqueda;
     window.abrirModalInfografia = abrirModalInfografia;
