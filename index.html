@@ -171,27 +171,27 @@
 
   <!-- Header Principal Translúcido sobre el Fondo de Imágenes Rotativas de Aguascalientes -->
   <header class="sticky top-0 z-50 glass-header-dark border-b border-white/15 shadow-lg transition-all duration-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-20">
+    <div class="max-w-[1440px] mx-auto px-3 sm:px-5 lg:px-6">
+      <div class="flex items-center justify-between gap-2 h-20">
         
         <!-- Logotipo Oficial PIMAGS (Versión Blanca de Alta Nitidez Vectorial) -->
-        <a href="#inicio" onclick="cambiarSeccion('inicio')" class="flex items-center gap-3 group focus:outline-none shrink-0">
-          <div class="h-14 w-auto flex items-center">
-            <img src="assets/img/logos/logo-pimags-white.svg" alt="PIMAGS - Plataforma de Información Municipal" class="h-12 sm:h-14 w-auto object-contain transition group-hover:scale-[1.02] drop-shadow-sm" />
+        <a href="#inicio" onclick="cambiarSeccion('inicio')" class="flex items-center gap-2 group focus:outline-none shrink-0">
+          <div class="h-11 xl:h-12 w-auto flex items-center">
+            <img src="assets/img/logos/logo-pimags-white.svg" alt="PIMAGS - Plataforma de Información Municipal" class="h-10 xl:h-11 w-auto object-contain transition group-hover:scale-[1.02] drop-shadow-sm" />
           </div>
         </a>
 
         <!-- Buscador Global en Header con Fondo Translúcido -->
-        <div class="hidden xl:flex items-center flex-1 max-w-[210px] 2xl:max-w-xs mx-3 2xl:mx-5">
+        <div class="hidden xl:flex items-center w-36 2xl:w-56 mx-1 2xl:mx-3 shrink-0">
           <div class="relative w-full">
-            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-300">
+            <div class="absolute inset-y-0 left-0 pl-2.5 flex items-center pointer-events-none text-slate-300">
               <i data-lucide="search" class="w-3.5 h-3.5"></i>
             </div>
             <input 
               type="text" 
               id="headerSearch" 
               placeholder="Buscar en PIMAgs..." 
-              class="w-full pl-9 pr-3 py-1.5 bg-black/40 border border-white/20 rounded-full text-xs text-white placeholder-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-cyan focus:bg-black/60 transition shadow-inner"
+              class="w-full pl-8 pr-2.5 py-1.5 bg-black/40 border border-white/20 rounded-full text-xs text-white placeholder-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-cyan focus:bg-black/60 transition shadow-inner"
               onkeyup="ejecutarBusqueda(this.value)"
             />
             <div id="searchResults" class="hidden absolute top-full mt-2 left-0 right-0 bg-white text-slate-800 rounded-xl shadow-2xl border border-slate-200 p-2 z-50 max-h-72 overflow-y-auto"></div>
@@ -199,47 +199,47 @@
         </div>
 
         <!-- Navegación Horizontal de Escritorio con Alto Contraste -->
-        <nav class="hidden lg:flex items-center gap-2.5 xl:gap-3.5 text-xs xl:text-[13px] font-medium text-slate-200">
-          <button onclick="cambiarSeccion('inicio')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap active-nav-link" data-target="inicio">
+        <nav class="hidden lg:flex items-center gap-1.5 xl:gap-2.5 2xl:gap-3.5 text-[11px] xl:text-xs font-medium text-slate-200">
+          <button onclick="cambiarSeccion('inicio')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1 whitespace-nowrap active-nav-link" data-target="inicio">
             <i data-lucide="home" class="w-3.5 h-3.5 text-amber-300 shrink-0"></i>
             <span>Inicio</span>
           </button>
-          <button onclick="cambiarSeccion('censal')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="censal">
+          <button onclick="cambiarSeccion('censal')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1 whitespace-nowrap" data-target="censal">
             <i data-lucide="users" class="w-3.5 h-3.5 text-emerald-400 shrink-0"></i>
             <span>Censal</span>
           </button>
-          <button onclick="cambiarSeccion('equipamiento')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="equipamiento">
+          <button onclick="cambiarSeccion('equipamiento')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1 whitespace-nowrap" data-target="equipamiento">
             <i data-lucide="building-2" class="w-3.5 h-3.5 text-violet-400 shrink-0"></i>
             <span>Equipamiento</span>
           </button>
-          <button onclick="cambiarSeccion('obra')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="obra">
+          <button onclick="cambiarSeccion('obra')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1 whitespace-nowrap" data-target="obra">
             <i data-lucide="hard-hat" class="w-3.5 h-3.5 text-orange-400 shrink-0"></i>
             <span>Obra Pública</span>
           </button>
-          <button onclick="cambiarSeccion('movilidad')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="movilidad">
+          <button onclick="cambiarSeccion('movilidad')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1 whitespace-nowrap" data-target="movilidad">
             <i data-lucide="bus" class="w-3.5 h-3.5 text-lime-400 shrink-0"></i>
             <span>Movilidad</span>
           </button>
-          <button onclick="cambiarSeccion('agua')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="agua">
+          <button onclick="cambiarSeccion('agua')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1 whitespace-nowrap" data-target="agua">
             <i data-lucide="droplet" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i>
             <span>Agua Potable</span>
             <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
           </button>
-          <button onclick="cambiarSeccion('politico')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="politico">
+          <button onclick="cambiarSeccion('politico')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1 whitespace-nowrap" data-target="politico">
             <i data-lucide="vote" class="w-3.5 h-3.5 text-sky-400 shrink-0"></i>
             <span>Simpatía Política</span>
             <span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>
           </button>
-          <button onclick="cambiarSeccion('visor')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="visor">
+          <button onclick="cambiarSeccion('visor')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1 whitespace-nowrap" data-target="visor">
             <i data-lucide="map" class="w-3.5 h-3.5 text-teal-300 shrink-0"></i>
             <span>Visor IDEAgs</span>
           </button>
-          <button onclick="cambiarSeccion('infografias')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="infografias">
+          <button onclick="cambiarSeccion('infografias')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1 whitespace-nowrap" data-target="infografias">
             <i data-lucide="bar-chart-3" class="w-3.5 h-3.5 text-rose-400 shrink-0"></i>
             <span>Infografías</span>
           </button>
           
-          <button onclick="cambiarSeccion('solicitudes')" class="px-3.5 py-1.5 bg-brand-magenta hover:bg-pink-600 text-white rounded-xl text-xs font-bold shadow-md shadow-pink-950/40 transition flex items-center gap-1.5 whitespace-nowrap">
+          <button onclick="cambiarSeccion('solicitudes')" class="px-2.5 xl:px-3 py-1.5 bg-brand-magenta hover:bg-pink-600 text-white rounded-xl text-[11px] xl:text-xs font-bold shadow-md shadow-pink-950/40 transition flex items-center gap-1 whitespace-nowrap">
             <i data-lucide="mail" class="w-3.5 h-3.5 text-pink-100 shrink-0"></i>
             <span>Solicitudes</span>
           </button>
