@@ -996,7 +996,7 @@
     </section>
 
     <!-- MODAL FICHA DETALLADA DE COLONIA -->
-    <div id="modalFichaColonia" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div id="modalFichaColonia" class="hidden fixed inset-0 z-[70] bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
       <div class="bg-white rounded-3xl max-w-3xl w-full shadow-2xl border border-slate-200 overflow-hidden my-8 transform transition-all">
         <!-- Cabecera de Ficha -->
         <div class="bg-gradient-to-r from-[#072B4B] to-brand-navy p-6 text-white flex items-start justify-between">
@@ -1029,7 +1029,7 @@
     </div>
 
     <!-- MODAL FICHA COMPLETA DE DELEGACIÓN -->
-    <div id="modalFichaDelegacion" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div id="modalFichaCompletaDelegacion" class="hidden fixed inset-0 z-[70] bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto" style="display: none;">
       <div class="bg-white rounded-3xl max-w-4xl w-full shadow-2xl border border-slate-200 overflow-hidden my-8 transform transition-all">
         <div class="bg-gradient-to-r from-[#072B4B] via-brand-navy to-sky-900 p-6 text-white flex items-start justify-between">
           <div class="space-y-1">
@@ -6061,7 +6061,7 @@
     }
 
     function abrirFichaDelegacion(delKey) {
-      const modal = document.getElementById('modalFichaDelegacion');
+      const modal = document.getElementById('modalFichaCompletaDelegacion');
       const elNom = document.getElementById('modalDelNombre');
       const elCnt = document.getElementById('modalDelColoniasCount');
       const elBody = document.getElementById('modalDelCuerpo');
@@ -6078,13 +6078,17 @@
       if (elCnt) elCnt.textContent = `${numCol} colonias / localidades • INEGI 2020`;
       elBody.innerHTML = construirHtmlFichaDelegacionCompleta(titulo, dObj, numCol);
 
+      modal.style.display = 'flex';
       modal.classList.remove('hidden');
       if (window.lucide) lucide.createIcons();
     }
 
     function cerrarFichaDelegacion() {
-      const modal = document.getElementById('modalFichaDelegacion');
-      if (modal) modal.classList.add('hidden');
+      const modal = document.getElementById('modalFichaCompletaDelegacion');
+      if (modal) {
+        modal.style.display = 'none';
+        modal.classList.add('hidden');
+      }
     }
 
     function renderizarGraficasCensales(delKey) {
