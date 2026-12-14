@@ -45,7 +45,25 @@ const CENSO_MUNICIPAL = {
     "sin_imss": 374978,
     "sin_serv_viv": 2155,
     "sin_serv_pob": 8346,
-    "sin_imss_y_serv_pob": 3952
+    "sin_imss_y_serv_pob": 3952,
+    "distritos_l": [
+        5,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+    ],
+    "distritos_f": [
+        2,
+        3
+    ]
 };
 
 const CENSO_DELEGACIONES = {
@@ -90,7 +108,15 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 5147,
         "sin_serv_viv": 97,
         "sin_serv_pob": 407,
-        "sin_imss_y_serv_pob": 217
+        "sin_imss_y_serv_pob": 217,
+        "distritos_l": [
+            16,
+            18
+        ],
+        "distritos_f": [
+            2,
+            3
+        ]
     },
     "Cañada Honda": {
         "nombre": "Cañada Honda",
@@ -133,7 +159,16 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 12544,
         "sin_serv_viv": 203,
         "sin_serv_pob": 889,
-        "sin_imss_y_serv_pob": 600
+        "sin_imss_y_serv_pob": 600,
+        "distritos_l": [
+            12,
+            16,
+            18
+        ],
+        "distritos_f": [
+            2,
+            3
+        ]
     },
     "Centro Oriente": {
         "nombre": "Centro Oriente",
@@ -176,7 +211,17 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 24055,
         "sin_serv_viv": 78,
         "sin_serv_pob": 252,
-        "sin_imss_y_serv_pob": 104
+        "sin_imss_y_serv_pob": 104,
+        "distritos_l": [
+            6,
+            11,
+            14,
+            17
+        ],
+        "distritos_f": [
+            2,
+            3
+        ]
     },
     "Centro Poniente": {
         "nombre": "Centro Poniente",
@@ -219,7 +264,14 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 20585,
         "sin_serv_viv": 57,
         "sin_serv_pob": 181,
-        "sin_imss_y_serv_pob": 72
+        "sin_imss_y_serv_pob": 72,
+        "distritos_l": [
+            10,
+            17
+        ],
+        "distritos_f": [
+            3
+        ]
     },
     "Guadalupe Peralta": {
         "nombre": "Guadalupe Peralta",
@@ -262,7 +314,18 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 34726,
         "sin_serv_viv": 141,
         "sin_serv_pob": 566,
-        "sin_imss_y_serv_pob": 292
+        "sin_imss_y_serv_pob": 292,
+        "distritos_l": [
+            12,
+            13,
+            15,
+            16,
+            18
+        ],
+        "distritos_f": [
+            2,
+            3
+        ]
     },
     "Insurgentes": {
         "nombre": "Insurgentes",
@@ -305,7 +368,15 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 32696,
         "sin_serv_viv": 110,
         "sin_serv_pob": 453,
-        "sin_imss_y_serv_pob": 191
+        "sin_imss_y_serv_pob": 191,
+        "distritos_l": [
+            9,
+            10,
+            17
+        ],
+        "distritos_f": [
+            3
+        ]
     },
     "Morelos": {
         "nombre": "Morelos",
@@ -348,7 +419,15 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 23434,
         "sin_serv_viv": 41,
         "sin_serv_pob": 143,
-        "sin_imss_y_serv_pob": 55
+        "sin_imss_y_serv_pob": 55,
+        "distritos_l": [
+            11,
+            14
+        ],
+        "distritos_f": [
+            2,
+            3
+        ]
     },
     "Mujeres Ilustres": {
         "nombre": "Mujeres Ilustres",
@@ -391,7 +470,17 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 28355,
         "sin_serv_viv": 189,
         "sin_serv_pob": 782,
-        "sin_imss_y_serv_pob": 422
+        "sin_imss_y_serv_pob": 422,
+        "distritos_l": [
+            9,
+            14,
+            17,
+            18
+        ],
+        "distritos_f": [
+            2,
+            3
+        ]
     },
     "Ojocaliente": {
         "nombre": "Ojocaliente",
@@ -434,7 +523,17 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 25167,
         "sin_serv_viv": 58,
         "sin_serv_pob": 221,
-        "sin_imss_y_serv_pob": 89
+        "sin_imss_y_serv_pob": 89,
+        "distritos_l": [
+            14,
+            15,
+            16,
+            18
+        ],
+        "distritos_f": [
+            2,
+            3
+        ]
     },
     "Peñuelas": {
         "nombre": "Peñuelas",
@@ -477,7 +576,14 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 5430,
         "sin_serv_viv": 167,
         "sin_serv_pob": 716,
-        "sin_imss_y_serv_pob": 216
+        "sin_imss_y_serv_pob": 216,
+        "distritos_l": [
+            9,
+            18
+        ],
+        "distritos_f": [
+            3
+        ]
     },
     "Pocitos": {
         "nombre": "Pocitos",
@@ -520,7 +626,17 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 31946,
         "sin_serv_viv": 78,
         "sin_serv_pob": 273,
-        "sin_imss_y_serv_pob": 130
+        "sin_imss_y_serv_pob": 130,
+        "distritos_l": [
+            5,
+            6,
+            10,
+            13
+        ],
+        "distritos_f": [
+            2,
+            3
+        ]
     },
     "Pozo Bravo": {
         "nombre": "Pozo Bravo",
@@ -563,7 +679,15 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 32156,
         "sin_serv_viv": 240,
         "sin_serv_pob": 872,
-        "sin_imss_y_serv_pob": 351
+        "sin_imss_y_serv_pob": 351,
+        "distritos_l": [
+            5,
+            12,
+            13
+        ],
+        "distritos_f": [
+            2
+        ]
     },
     "Salto de los Salado": {
         "nombre": "Salto de los Salado",
@@ -606,7 +730,14 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 6468,
         "sin_serv_viv": 69,
         "sin_serv_pob": 264,
-        "sin_imss_y_serv_pob": 163
+        "sin_imss_y_serv_pob": 163,
+        "distritos_l": [
+            9,
+            10
+        ],
+        "distritos_f": [
+            3
+        ]
     },
     "San Marcos": {
         "nombre": "San Marcos",
@@ -649,7 +780,15 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 28732,
         "sin_serv_viv": 244,
         "sin_serv_pob": 806,
-        "sin_imss_y_serv_pob": 333
+        "sin_imss_y_serv_pob": 333,
+        "distritos_l": [
+            6,
+            10,
+            17
+        ],
+        "distritos_f": [
+            3
+        ]
     },
     "Santa Anita": {
         "nombre": "Santa Anita",
@@ -692,7 +831,15 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 27829,
         "sin_serv_viv": 121,
         "sin_serv_pob": 472,
-        "sin_imss_y_serv_pob": 201
+        "sin_imss_y_serv_pob": 201,
+        "distritos_l": [
+            11,
+            13,
+            15
+        ],
+        "distritos_f": [
+            2
+        ]
     },
     "Villas de Nuestra Señora de la Asunción": {
         "nombre": "Villas de Nuestra Señora de la Asunción",
@@ -735,7 +882,15 @@ const CENSO_DELEGACIONES = {
         "sin_imss": 32118,
         "sin_serv_viv": 262,
         "sin_serv_pob": 1049,
-        "sin_imss_y_serv_pob": 516
+        "sin_imss_y_serv_pob": 516,
+        "distritos_l": [
+            5,
+            12,
+            13
+        ],
+        "distritos_f": [
+            2
+        ]
     }
 };
 
@@ -788,7 +943,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2485,
         "sin_serv_viv": 43,
         "sin_serv_pob": 193,
-        "sin_imss_y_serv_pob": 131
+        "sin_imss_y_serv_pob": 131,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            573,
+            575,
+            574
+        ]
     },
     {
         "nombre": "TIERRA Y LIBERTAD",
@@ -838,7 +1006,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1120,
         "sin_serv_viv": 18,
         "sin_serv_pob": 76,
-        "sin_imss_y_serv_pob": 52
+        "sin_imss_y_serv_pob": 52,
+        "distrito_l": 16,
+        "distritos_l": [
+            16,
+            18
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            577,
+            679,
+            576
+        ]
     },
     {
         "nombre": "VILLAS DEL RIO",
@@ -888,7 +1071,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1263,
         "sin_serv_viv": 18,
         "sin_serv_pob": 61,
-        "sin_imss_y_serv_pob": 24
+        "sin_imss_y_serv_pob": 24,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            609,
+            610
+        ]
     },
     {
         "nombre": "2 DE OCTUBRE",
@@ -938,7 +1133,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 521,
         "sin_serv_viv": 3,
         "sin_serv_pob": 14,
-        "sin_imss_y_serv_pob": 10
+        "sin_imss_y_serv_pob": 10,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            575
+        ]
     },
     {
         "nombre": "NORIAS DE PASO HONDO",
@@ -988,7 +1194,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1021,
         "sin_serv_viv": 53,
         "sin_serv_pob": 251,
-        "sin_imss_y_serv_pob": 184
+        "sin_imss_y_serv_pob": 184,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            576,
+            589,
+            577
+        ]
     },
     {
         "nombre": "VALLE DEL BICENTENARIO",
@@ -1038,7 +1257,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 261,
         "sin_serv_viv": 18,
         "sin_serv_pob": 75,
-        "sin_imss_y_serv_pob": 60
+        "sin_imss_y_serv_pob": 60,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            577,
+            576
+        ]
     },
     {
         "nombre": "VISTA HERMOSA",
@@ -1088,7 +1319,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 1,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            616
+        ]
     },
     {
         "nombre": "JALTOMATE",
@@ -1138,7 +1380,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1167,
         "sin_serv_viv": 8,
         "sin_serv_pob": 34,
-        "sin_imss_y_serv_pob": 14
+        "sin_imss_y_serv_pob": 14,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            317
+        ]
     },
     {
         "nombre": "LAS CAÑADAS",
@@ -1188,7 +1441,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 561,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            316
+        ]
     },
     {
         "nombre": "LA HUERTA",
@@ -1238,7 +1502,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1323,
         "sin_serv_viv": 10,
         "sin_serv_pob": 38,
-        "sin_imss_y_serv_pob": 20
+        "sin_imss_y_serv_pob": 20,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            316
+        ]
     },
     {
         "nombre": "AMBROSIA",
@@ -1288,7 +1563,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 15,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589,
+            575
+        ]
     },
     {
         "nombre": "COLINAS DE SAN PATRICIO",
@@ -1338,7 +1625,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 96,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            572,
+            555
+        ]
     },
     {
         "nombre": "REAL DEL SOL",
@@ -1388,7 +1687,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2096,
         "sin_serv_viv": 5,
         "sin_serv_pob": 16,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            555
+        ]
     },
     {
         "nombre": "VILLA DE LAS NORIAS II",
@@ -1438,7 +1748,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 27,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589
+        ]
     },
     {
         "nombre": "CAMINO REAL",
@@ -1488,7 +1809,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 210,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            573
+        ]
     },
     {
         "nombre": "CUMBRES III",
@@ -1538,7 +1870,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2227,
         "sin_serv_viv": 84,
         "sin_serv_pob": 347,
-        "sin_imss_y_serv_pob": 206
+        "sin_imss_y_serv_pob": 206,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            663,
+            666,
+            667
+        ]
     },
     {
         "nombre": "RESIDENCIAL ASTURIAS",
@@ -1588,7 +1933,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 33,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589
+        ]
     },
     {
         "nombre": "POZO EL TRIGO",
@@ -1638,7 +1994,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 87,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            616
+        ]
     },
     {
         "nombre": "SAN ANTONIO PRIMERO DE LOS PEDROZA [CONGREGACION]",
@@ -1688,7 +2055,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 94,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            608
+        ]
     },
     {
         "nombre": "AMPLIACION DE CALVILLITO (COLONIA LA HERRADA)",
@@ -1738,7 +2116,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 85,
         "sin_serv_viv": 2,
         "sin_serv_pob": 9,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            608
+        ]
     },
     {
         "nombre": "EJIDO SAN ANTONIO DE LOS PEDROZA",
@@ -1788,7 +2177,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 161,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            608
+        ]
     },
     {
         "nombre": "TANQUE EL TRIGO",
@@ -1838,7 +2238,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 258,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            616
+        ]
     },
     {
         "nombre": "PARQUE INDUSTRIAL MICROPRODUCTIVO RAFAEL MEDINA",
@@ -1888,7 +2299,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 258,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            616
+        ]
     },
     {
         "nombre": "CHE GUEVARA [COLONIA]",
@@ -1938,7 +2360,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 318,
         "sin_serv_viv": 2,
         "sin_serv_pob": 9,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            575
+        ]
     },
     {
         "nombre": "SAN JOSE DE LA ORDEÑA",
@@ -1988,7 +2421,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 415,
         "sin_serv_viv": 4,
         "sin_serv_pob": 18,
-        "sin_imss_y_serv_pob": 15
+        "sin_imss_y_serv_pob": 15,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            608
+        ]
     },
     {
         "nombre": "EL COLORADO (EL SOYATAL)",
@@ -2038,7 +2482,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 336,
         "sin_serv_viv": 7,
         "sin_serv_pob": 28,
-        "sin_imss_y_serv_pob": 20
+        "sin_imss_y_serv_pob": 20,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            616
+        ]
     },
     {
         "nombre": "BORROTES",
@@ -2088,7 +2543,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 269,
         "sin_serv_viv": 3,
         "sin_serv_pob": 12,
-        "sin_imss_y_serv_pob": 6
+        "sin_imss_y_serv_pob": 6,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            316
+        ]
     },
     {
         "nombre": "CAÑADA HONDA [ESTACION]",
@@ -2138,7 +2604,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 269,
         "sin_serv_viv": 3,
         "sin_serv_pob": 12,
-        "sin_imss_y_serv_pob": 6
+        "sin_imss_y_serv_pob": 6,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            316
+        ]
     },
     {
         "nombre": "EL CONEJAL",
@@ -2188,7 +2665,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 741,
         "sin_serv_viv": 4,
         "sin_serv_pob": 18,
-        "sin_imss_y_serv_pob": 12
+        "sin_imss_y_serv_pob": 12,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            608
+        ]
     },
     {
         "nombre": "SANTA MARIA DE GALLARDO",
@@ -2238,7 +2726,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 526,
         "sin_serv_viv": 10,
         "sin_serv_pob": 43,
-        "sin_imss_y_serv_pob": 21
+        "sin_imss_y_serv_pob": 21,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            317
+        ]
     },
     {
         "nombre": "AMAPOLAS DEL RIO",
@@ -2288,7 +2787,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 526,
         "sin_serv_viv": 10,
         "sin_serv_pob": 43,
-        "sin_imss_y_serv_pob": 21
+        "sin_imss_y_serv_pob": 21,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            317
+        ]
     },
     {
         "nombre": "REVOLUCION",
@@ -2338,7 +2848,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 311,
         "sin_serv_viv": 14,
         "sin_serv_pob": 56,
-        "sin_imss_y_serv_pob": 28
+        "sin_imss_y_serv_pob": 28,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            315
+        ]
     },
     {
         "nombre": "MERCADITO II",
@@ -2388,7 +2909,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 68,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            315
+        ]
     },
     {
         "nombre": "DE LOS RUELAS",
@@ -2438,7 +2970,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 188,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            315
+        ]
     },
     {
         "nombre": "GUANAJUATO",
@@ -2488,7 +3031,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 360,
         "sin_serv_viv": 2,
         "sin_serv_pob": 9,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            315
+        ]
     },
     {
         "nombre": "IGLESIA",
@@ -2538,7 +3092,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 291,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            315
+        ]
     },
     {
         "nombre": "TISCAREÑO",
@@ -2588,7 +3153,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 496,
         "sin_serv_viv": 4,
         "sin_serv_pob": 18,
-        "sin_imss_y_serv_pob": 10
+        "sin_imss_y_serv_pob": 10,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            315
+        ]
     },
     {
         "nombre": "LA ESCUELA",
@@ -2638,7 +3214,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 224,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            315
+        ]
     },
     {
         "nombre": "LOS GAMEZ",
@@ -2688,7 +3275,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 356,
         "sin_serv_viv": 9,
         "sin_serv_pob": 38,
-        "sin_imss_y_serv_pob": 22
+        "sin_imss_y_serv_pob": 22,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            315
+        ]
     },
     {
         "nombre": "LOS RUELAS",
@@ -2738,7 +3336,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 76,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            315
+        ]
     },
     {
         "nombre": "LOS VALDEZ",
@@ -2788,7 +3397,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 168,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            315
+        ]
     },
     {
         "nombre": "MERCADITO",
@@ -2838,7 +3458,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 149,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            315
+        ]
     },
     {
         "nombre": "VILLA LAS PALMAS",
@@ -2888,7 +3519,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2089,
         "sin_serv_viv": 2,
         "sin_serv_pob": 8,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 16,
+        "distritos_l": [
+            16,
+            18
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            589,
+            678
+        ]
     },
     {
         "nombre": "COBOS",
@@ -2938,7 +3583,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            679
+        ]
     },
     {
         "nombre": "LOS DURON",
@@ -2988,7 +3644,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 110,
         "sin_serv_viv": 2,
         "sin_serv_pob": 8,
-        "sin_imss_y_serv_pob": 6
+        "sin_imss_y_serv_pob": 6,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            324
+        ]
     },
     {
         "nombre": "SOLEDAD DE ABAJO",
@@ -3038,7 +3705,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 87,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            324
+        ]
     },
     {
         "nombre": "EL RELICARIO",
@@ -3088,7 +3766,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 120,
         "sin_serv_viv": 7,
         "sin_serv_pob": 33,
-        "sin_imss_y_serv_pob": 21
+        "sin_imss_y_serv_pob": 21,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            679
+        ]
     },
     {
         "nombre": "LOMAS DE ARELLANO",
@@ -3138,7 +3827,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 86,
         "sin_serv_viv": 11,
         "sin_serv_pob": 44,
-        "sin_imss_y_serv_pob": 17
+        "sin_imss_y_serv_pob": 17,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            629
+        ]
     },
     {
         "nombre": "LOS GUERRERO",
@@ -3188,7 +3888,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 167,
         "sin_serv_viv": 9,
         "sin_serv_pob": 39,
-        "sin_imss_y_serv_pob": 27
+        "sin_imss_y_serv_pob": 27,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            681
+        ]
     },
     {
         "nombre": "EL MALACATE",
@@ -3238,7 +3949,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 194,
         "sin_serv_viv": 12,
         "sin_serv_pob": 48,
-        "sin_imss_y_serv_pob": 32
+        "sin_imss_y_serv_pob": 32,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            679
+        ]
     },
     {
         "nombre": "MATAMOROS [CONGREGACION]",
@@ -3288,7 +4010,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 173,
         "sin_serv_viv": 4,
         "sin_serv_pob": 16,
-        "sin_imss_y_serv_pob": 10
+        "sin_imss_y_serv_pob": 10,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            324
+        ]
     },
     {
         "nombre": "EL GUARDA",
@@ -3338,7 +4071,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 135,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            681
+        ]
     },
     {
         "nombre": "EL DURAZNILLO",
@@ -3388,7 +4132,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 282,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            324
+        ]
     },
     {
         "nombre": "LOMAS DE NUEVA YORK",
@@ -3438,7 +4193,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 234,
         "sin_serv_viv": 53,
         "sin_serv_pob": 243,
-        "sin_imss_y_serv_pob": 138
+        "sin_imss_y_serv_pob": 138,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            629
+        ]
     },
     {
         "nombre": "LOS CUERVOS (LOS OJOS DE AGUA)",
@@ -3488,7 +4254,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 304,
         "sin_serv_viv": 2,
         "sin_serv_pob": 8,
-        "sin_imss_y_serv_pob": 6
+        "sin_imss_y_serv_pob": 6,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            324
+        ]
     },
     {
         "nombre": "CAÑADA GRANDE DE COTORINA",
@@ -3538,7 +4315,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 196,
         "sin_serv_viv": 7,
         "sin_serv_pob": 30,
-        "sin_imss_y_serv_pob": 12
+        "sin_imss_y_serv_pob": 12,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            629
+        ]
     },
     {
         "nombre": "LOS ARELLANO",
@@ -3588,7 +4376,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 481,
         "sin_serv_viv": 37,
         "sin_serv_pob": 170,
-        "sin_imss_y_serv_pob": 130
+        "sin_imss_y_serv_pob": 130,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            631,
+            630
+        ]
     },
     {
         "nombre": "COTORINA (COYOTES)",
@@ -3638,7 +4438,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 346,
         "sin_serv_viv": 7,
         "sin_serv_pob": 33,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            332
+        ]
     },
     {
         "nombre": "SAN ANTONIO DE PEÑUELAS",
@@ -3688,7 +4499,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 729,
         "sin_serv_viv": 30,
         "sin_serv_pob": 133,
-        "sin_imss_y_serv_pob": 39
+        "sin_imss_y_serv_pob": 39,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            334
+        ]
     },
     {
         "nombre": "SAN GERARDO [CONDOMINIO]",
@@ -3738,7 +4560,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1779,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            682,
+            326
+        ]
     },
     {
         "nombre": "EDEN LOS SABINOS",
@@ -3788,7 +4622,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 31,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            330,
+            335
+        ]
     },
     {
         "nombre": "NORIAS DE CEDAZO (CEDAZO NORIAS DE MONTORO)",
@@ -3838,7 +4684,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 193,
         "sin_serv_viv": 4,
         "sin_serv_pob": 18,
-        "sin_imss_y_serv_pob": 13
+        "sin_imss_y_serv_pob": 13,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            683
+        ]
     },
     {
         "nombre": "EL CEDAZO (CEDAZO DE SAN ANTONIO)",
@@ -3888,7 +4745,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 80,
         "sin_serv_viv": 7,
         "sin_serv_pob": 33,
-        "sin_imss_y_serv_pob": 8
+        "sin_imss_y_serv_pob": 8,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            333
+        ]
     },
     {
         "nombre": "EL GIGANTE (ARELLANO)",
@@ -3938,7 +4806,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 152,
         "sin_serv_viv": 6,
         "sin_serv_pob": 28,
-        "sin_imss_y_serv_pob": 12
+        "sin_imss_y_serv_pob": 12,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            683
+        ]
     },
     {
         "nombre": "NUEVAS GRANJAS FATIMA",
@@ -3988,7 +4867,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 323,
         "sin_serv_viv": 3,
         "sin_serv_pob": 12,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            330
+        ]
     },
     {
         "nombre": "EL TANQUE DE LOS JIMENEZ",
@@ -4038,7 +4928,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 339,
         "sin_serv_viv": 2,
         "sin_serv_pob": 8,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            335
+        ]
     },
     {
         "nombre": "BUENAVISTA DE PEÑUELAS",
@@ -4088,7 +4989,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 304,
         "sin_serv_viv": 27,
         "sin_serv_pob": 112,
-        "sin_imss_y_serv_pob": 32
+        "sin_imss_y_serv_pob": 32,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            333
+        ]
     },
     {
         "nombre": "PARQUE INDUSTRIAL DE LOGISTICA AUTOMOTRIZ (PILA)",
@@ -4138,7 +5050,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 304,
         "sin_serv_viv": 27,
         "sin_serv_pob": 112,
-        "sin_imss_y_serv_pob": 32
+        "sin_imss_y_serv_pob": 32,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            333
+        ]
     },
     {
         "nombre": "NISSAN MEXICANA [PLANTA NISSAN II]",
@@ -4188,7 +5111,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 304,
         "sin_serv_viv": 27,
         "sin_serv_pob": 112,
-        "sin_imss_y_serv_pob": 32
+        "sin_imss_y_serv_pob": 32,
+        "distrito_l": 18,
+        "distritos_l": [
+            9,
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            332,
+            683
+        ]
     },
     {
         "nombre": "PARQUE FUNERAL LA ASUNCION",
@@ -4238,7 +5174,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 346,
         "sin_serv_viv": 7,
         "sin_serv_pob": 33,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            683
+        ]
     },
     {
         "nombre": "EL REFUGIO DE PEÑUELAS",
@@ -4288,7 +5235,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 432,
         "sin_serv_viv": 7,
         "sin_serv_pob": 27,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            333
+        ]
     },
     {
         "nombre": "PARQUE INDUSTRIAL DOUKI SEISAN PARK (DSP)",
@@ -4338,7 +5296,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 493,
         "sin_serv_viv": 5,
         "sin_serv_pob": 23,
-        "sin_imss_y_serv_pob": 6
+        "sin_imss_y_serv_pob": 6,
+        "distrito_l": 18,
+        "distritos_l": [
+            9,
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            332,
+            683
+        ]
     },
     {
         "nombre": "PARQUE INDUSTRIAL FINSA",
@@ -4388,7 +5359,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 493,
         "sin_serv_viv": 5,
         "sin_serv_pob": 23,
-        "sin_imss_y_serv_pob": 6
+        "sin_imss_y_serv_pob": 6,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            683
+        ]
     },
     {
         "nombre": "MONTORO (MESA DEL SALTO)",
@@ -4438,7 +5420,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 493,
         "sin_serv_viv": 5,
         "sin_serv_pob": 23,
-        "sin_imss_y_serv_pob": 6
+        "sin_imss_y_serv_pob": 6,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            683
+        ]
     },
     {
         "nombre": "PEÑUELAS (EL CIENEGAL)",
@@ -4488,7 +5481,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 445,
         "sin_serv_viv": 5,
         "sin_serv_pob": 19,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            332
+        ]
     },
     {
         "nombre": "EL REFUGIO DE LOS ARQUITOS",
@@ -4538,7 +5542,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 98,
         "sin_serv_viv": 15,
         "sin_serv_pob": 58,
-        "sin_imss_y_serv_pob": 35
+        "sin_imss_y_serv_pob": 35,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            321
+        ]
     },
     {
         "nombre": "CIUDAD DE LOS NIÑOS",
@@ -4588,7 +5603,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 128,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327
+        ]
     },
     {
         "nombre": "EL LUCERO DE LA CRUZ",
@@ -4638,7 +5664,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 98,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327,
+            328
+        ]
     },
     {
         "nombre": "CABECITA 3 MARIAS (RANCHO NUEVO)",
@@ -4688,7 +5726,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 99,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            330
+        ]
     },
     {
         "nombre": "EL OCOTE",
@@ -4738,7 +5787,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 210,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            337
+        ]
     },
     {
         "nombre": "EL CARIÑAN",
@@ -4788,7 +5848,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 33,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            321
+        ]
     },
     {
         "nombre": "EJIDO LOS NEGRITOS",
@@ -4838,7 +5909,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 95,
         "sin_serv_viv": 28,
         "sin_serv_pob": 122,
-        "sin_imss_y_serv_pob": 43
+        "sin_imss_y_serv_pob": 43,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            328
+        ]
     },
     {
         "nombre": "LA NUEVA TERESA",
@@ -4888,7 +5970,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 105,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            328
+        ]
     },
     {
         "nombre": "SANTA CRUZ DE LA PRESA (LA TACUACHA)",
@@ -4938,7 +6031,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 131,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            328
+        ]
     },
     {
         "nombre": "EL NIÁGARA",
@@ -4988,7 +6092,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 262,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            330
+        ]
     },
     {
         "nombre": "LOMAS DEL PICACHO",
@@ -5038,7 +6153,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 161,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            328
+        ]
     },
     {
         "nombre": "SAN PEDRO CIENEGUILLA",
@@ -5088,7 +6214,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 259,
         "sin_serv_viv": 3,
         "sin_serv_pob": 12,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            336
+        ]
     },
     {
         "nombre": "LA PRIMAVERA",
@@ -5138,7 +6275,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 179,
         "sin_serv_viv": 4,
         "sin_serv_pob": 17,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            321
+        ]
     },
     {
         "nombre": "CUAUHTEMOC (LAS PALOMAS)",
@@ -5188,7 +6336,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 224,
         "sin_serv_viv": 9,
         "sin_serv_pob": 34,
-        "sin_imss_y_serv_pob": 16
+        "sin_imss_y_serv_pob": 16,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            330
+        ]
     },
     {
         "nombre": "CIENEGUILLA (LA LUMBRERA)",
@@ -5238,7 +6397,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 613,
         "sin_serv_viv": 9,
         "sin_serv_pob": 36,
-        "sin_imss_y_serv_pob": 22
+        "sin_imss_y_serv_pob": 22,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            336
+        ]
     },
     {
         "nombre": "CENTRO DE ARRIBA (EL TARAY)",
@@ -5288,7 +6458,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1037,
         "sin_serv_viv": 5,
         "sin_serv_pob": 19,
-        "sin_imss_y_serv_pob": 17
+        "sin_imss_y_serv_pob": 17,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            337
+        ]
     },
     {
         "nombre": "LOS CAÑOS",
@@ -5338,7 +6519,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 743,
         "sin_serv_viv": 11,
         "sin_serv_pob": 40,
-        "sin_imss_y_serv_pob": 24
+        "sin_imss_y_serv_pob": 24,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            329
+        ]
     },
     {
         "nombre": "RESERVA DE CRECIMIENTO SALTO DE LOS SALADO",
@@ -5388,7 +6580,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1045,
         "sin_serv_viv": 5,
         "sin_serv_pob": 18,
-        "sin_imss_y_serv_pob": 14
+        "sin_imss_y_serv_pob": 14,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            330
+        ]
     },
     {
         "nombre": "EL SALTO DE LOS SALADO",
@@ -5438,7 +6641,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1045,
         "sin_serv_viv": 5,
         "sin_serv_pob": 18,
-        "sin_imss_y_serv_pob": 14
+        "sin_imss_y_serv_pob": 14,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            330
+        ]
     },
     {
         "nombre": "BULEVAR",
@@ -5488,7 +6702,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 82,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            200
+        ]
     },
     {
         "nombre": "LA ESTACION",
@@ -5538,7 +6763,24 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 694,
         "sin_serv_viv": 2,
         "sin_serv_pob": 6,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            110,
+            185,
+            187,
+            186,
+            79,
+            184
+        ]
     },
     {
         "nombre": "GREMIAL",
@@ -5588,7 +6830,26 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2876,
         "sin_serv_viv": 7,
         "sin_serv_pob": 23,
-        "sin_imss_y_serv_pob": 9
+        "sin_imss_y_serv_pob": 9,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            107,
+            106,
+            69,
+            64,
+            108,
+            109,
+            63,
+            68
+        ]
     },
     {
         "nombre": "HEROES",
@@ -5638,7 +6899,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 536,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            123,
+            124,
+            125
+        ]
     },
     {
         "nombre": "JARDINES DE LA LUZ",
@@ -5688,7 +6962,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 143,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            208
+        ]
     },
     {
         "nombre": "RESIDENCIAL EL ENCINO",
@@ -5738,7 +7023,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 140,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            195
+        ]
     },
     {
         "nombre": "LAS VIÑAS",
@@ -5788,7 +7084,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 728,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            111,
+            105,
+            104,
+            112
+        ]
     },
     {
         "nombre": "LUIS GOMEZ ZEPEDA (FERRONALES)",
@@ -5838,7 +7148,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 26,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            110
+        ]
     },
     {
         "nombre": "ALMACENES",
@@ -5888,7 +7209,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 163,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            142
+        ]
     },
     {
         "nombre": "PARA BUROCRATAS",
@@ -5938,7 +7270,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 17,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            188
+        ]
     },
     {
         "nombre": "TRIANA I",
@@ -5988,7 +7331,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 45,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            196
+        ]
     },
     {
         "nombre": "SAN FERNANDO",
@@ -6038,7 +7392,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 26,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            194
+        ]
     },
     {
         "nombre": "LAZARO CARDENAS",
@@ -6088,7 +7453,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 286,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            191,
+            142,
+            190,
+            141
+        ]
     },
     {
         "nombre": "BARRIO DEL ENCINO",
@@ -6138,7 +7518,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            196
+        ]
     },
     {
         "nombre": "GAMEZ",
@@ -6188,7 +7579,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 90,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            187,
+            190
+        ]
     },
     {
         "nombre": "CONDOMINIO HORNEDO",
@@ -6238,7 +7641,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            181
+        ]
     },
     {
         "nombre": "EL CAMINERO",
@@ -6288,7 +7702,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 44,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            201
+        ]
     },
     {
         "nombre": "LOS CEDROS",
@@ -6338,7 +7763,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 196,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            197,
+            200
+        ]
     },
     {
         "nombre": "EL ENCINO",
@@ -6388,7 +7825,24 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 804,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 11,
+        "distritos_l": [
+            11,
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            197,
+            195,
+            196,
+            180,
+            181,
+            179
+        ]
     },
     {
         "nombre": "FERRONALES",
@@ -6438,7 +7892,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 62,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            110
+        ]
     },
     {
         "nombre": "LA HUERTA",
@@ -6488,7 +7953,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 203,
         "sin_serv_viv": 3,
         "sin_serv_pob": 10,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            187,
+            190,
+            191
+        ]
     },
     {
         "nombre": "INDUSTRIAL I",
@@ -6538,7 +8016,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 851,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 11,
+        "distritos_l": [
+            6,
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            43,
+            57,
+            58,
+            63
+        ]
     },
     {
         "nombre": "JARDINES DE LA ASUNCION",
@@ -6588,7 +8081,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 323,
         "sin_serv_viv": 2,
         "sin_serv_pob": 6,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            210
+        ]
     },
     {
         "nombre": "JARDINES DE AGUASCALIENTES",
@@ -6638,7 +8142,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 369,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            11,
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            209,
+            201,
+            210,
+            208
+        ]
     },
     {
         "nombre": "JARDINES DE LAS FUENTES",
@@ -6688,7 +8207,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 362,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            209,
+            208,
+            210
+        ]
     },
     {
         "nombre": "LINDAVISTA",
@@ -6738,7 +8270,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 335,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            200,
+            201
+        ]
     },
     {
         "nombre": "LA PURISIMA",
@@ -6788,7 +8332,25 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1581,
         "sin_serv_viv": 9,
         "sin_serv_pob": 25,
-        "sin_imss_y_serv_pob": 11
+        "sin_imss_y_serv_pob": 11,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            184,
+            79,
+            78,
+            77,
+            76,
+            70,
+            185
+        ]
     },
     {
         "nombre": "OJO DE AGUA I",
@@ -6838,7 +8400,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 857,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 11,
+        "distritos_l": [
+            11,
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            207,
+            208,
+            213,
+            206
+        ]
     },
     {
         "nombre": "PRIMAVERA",
@@ -6888,7 +8465,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 580,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            67,
+            65
+        ]
     },
     {
         "nombre": "SAN PABLO",
@@ -6938,7 +8527,25 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1758,
         "sin_serv_viv": 11,
         "sin_serv_pob": 40,
-        "sin_imss_y_serv_pob": 19
+        "sin_imss_y_serv_pob": 19,
+        "distrito_l": 6,
+        "distritos_l": [
+            6,
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            60,
+            61,
+            59,
+            54,
+            25,
+            62,
+            27
+        ]
     },
     {
         "nombre": "EL SOL",
@@ -6988,7 +8595,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 377,
         "sin_serv_viv": 6,
         "sin_serv_pob": 18,
-        "sin_imss_y_serv_pob": 9
+        "sin_imss_y_serv_pob": 9,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            59
+        ]
     },
     {
         "nombre": "DEL TRABAJO",
@@ -7038,7 +8656,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1055,
         "sin_serv_viv": 3,
         "sin_serv_pob": 10,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            122,
+            121,
+            120,
+            119,
+            112
+        ]
     },
     {
         "nombre": "LA FE",
@@ -7088,7 +8721,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 280,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 11,
+        "distritos_l": [
+            6,
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            66,
+            62
+        ]
     },
     {
         "nombre": "FUENTES DE LA ASUNCION",
@@ -7138,7 +8784,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 163,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            208
+        ]
     },
     {
         "nombre": "ANTONIO GARZA ELIZONDO",
@@ -7188,7 +8845,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 24,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            210
+        ]
     },
     {
         "nombre": "VIVIENDA MILITAR",
@@ -7238,7 +8906,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 131,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            190
+        ]
     },
     {
         "nombre": "HEROES DE AGUASCALIENTES",
@@ -7288,7 +8967,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 48,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            190
+        ]
     },
     {
         "nombre": "SAN LUIS",
@@ -7338,7 +9028,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 204,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            141
+        ]
     },
     {
         "nombre": "IV CENTENARIO",
@@ -7388,7 +9089,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1009,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            192,
+            205,
+            204,
+            203
+        ]
     },
     {
         "nombre": "LA LUNA",
@@ -7438,7 +9153,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            190
+        ]
     },
     {
         "nombre": "TRIANA II",
@@ -7488,7 +9214,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 29,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            196
+        ]
     },
     {
         "nombre": "BUGAMBILIAS",
@@ -7538,7 +9275,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 146,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            62
+        ]
     },
     {
         "nombre": "RINCONADA DE LA ASUNCION",
@@ -7588,7 +9336,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 27,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            190
+        ]
     },
     {
         "nombre": "VILLAS DEL ACUEDUCTO",
@@ -7638,7 +9397,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 77,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            194
+        ]
     },
     {
         "nombre": "RINCONADA DEL CEDAZO",
@@ -7688,7 +9458,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 153,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            202
+        ]
     },
     {
         "nombre": "MOLINO SAN MARCOS",
@@ -7738,7 +9519,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            141
+        ]
     },
     {
         "nombre": "JOYAS DEL SUR",
@@ -7788,7 +9580,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            194
+        ]
     },
     {
         "nombre": "TRES CENTURIAS",
@@ -7838,7 +9641,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            110
+        ]
     },
     {
         "nombre": "EL LLANITO",
@@ -7888,7 +9702,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 740,
         "sin_serv_viv": 4,
         "sin_serv_pob": 12,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            188,
+            189,
+            183,
+            194
+        ]
     },
     {
         "nombre": "OJO DE AGUA III",
@@ -7938,7 +9766,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 126,
         "sin_serv_viv": 5,
         "sin_serv_pob": 22,
-        "sin_imss_y_serv_pob": 10
+        "sin_imss_y_serv_pob": 10,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            202
+        ]
     },
     {
         "nombre": "LA SALUD",
@@ -7988,7 +9827,26 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1209,
         "sin_serv_viv": 4,
         "sin_serv_pob": 13,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 11,
+        "distritos_l": [
+            11,
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            194,
+            190,
+            193,
+            203,
+            202,
+            189,
+            196,
+            208
+        ]
     },
     {
         "nombre": "ZONA CENTRO",
@@ -8038,7 +9896,27 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 3865,
         "sin_serv_viv": 9,
         "sin_serv_pob": 25,
-        "sin_imss_y_serv_pob": 12
+        "sin_imss_y_serv_pob": 12,
+        "distrito_l": 11,
+        "distritos_l": [
+            11,
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            74,
+            177,
+            71,
+            73,
+            75,
+            179,
+            180,
+            181
+        ]
     },
     {
         "nombre": "DE GUADALUPE",
@@ -8088,7 +9966,24 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2160,
         "sin_serv_viv": 13,
         "sin_serv_pob": 37,
-        "sin_imss_y_serv_pob": 17
+        "sin_imss_y_serv_pob": 17,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            33,
+            174,
+            173,
+            172,
+            171,
+            30,
+            28
+        ]
     },
     {
         "nombre": "SANTA ANITA",
@@ -8138,7 +10033,23 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1942,
         "sin_serv_viv": 5,
         "sin_serv_pob": 16,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 11,
+        "distritos_l": [
+            11,
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            113,
+            96,
+            112,
+            101,
+            114
+        ]
     },
     {
         "nombre": "LA ESTRELLA",
@@ -8188,7 +10099,24 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2065,
         "sin_serv_viv": 8,
         "sin_serv_pob": 30,
-        "sin_imss_y_serv_pob": 12
+        "sin_imss_y_serv_pob": 12,
+        "distrito_l": 13,
+        "distritos_l": [
+            11,
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            103,
+            96,
+            102,
+            95,
+            94,
+            93
+        ]
     },
     {
         "nombre": "FRANCISCO GUEL JIMENEZ",
@@ -8238,7 +10166,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 65,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            93
+        ]
     },
     {
         "nombre": "EX-EJIDO OJOCALIENTE",
@@ -8288,7 +10227,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 13,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            125
+        ]
     },
     {
         "nombre": "JESUS TERAN PEREDO",
@@ -8338,7 +10288,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1298,
         "sin_serv_viv": 4,
         "sin_serv_pob": 13,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            145,
+            143,
+            159,
+            142,
+            144
+        ]
     },
     {
         "nombre": "JARDINES DE LA CRUZ",
@@ -8388,7 +10353,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 792,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            140,
+            125,
+            141
+        ]
     },
     {
         "nombre": "EJIDO OJOCALIENTE",
@@ -8438,7 +10416,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 423,
         "sin_serv_viv": 3,
         "sin_serv_pob": 12,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            126
+        ]
     },
     {
         "nombre": "JARDINES DE LAS BUGAMBILIAS",
@@ -8488,7 +10477,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 21,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            649
+        ]
     },
     {
         "nombre": "JARDINES DEL PARQUE",
@@ -8538,7 +10538,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 336,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            649
+        ]
     },
     {
         "nombre": "MEXICO",
@@ -8588,7 +10599,23 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1449,
         "sin_serv_viv": 6,
         "sin_serv_pob": 21,
-        "sin_imss_y_serv_pob": 8
+        "sin_imss_y_serv_pob": 8,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            162,
+            163,
+            211,
+            212,
+            213,
+            650
+        ]
     },
     {
         "nombre": "PARQUE RODOLFO LANDEROS GALLEGOS",
@@ -8638,7 +10665,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 109,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            649
+        ]
     },
     {
         "nombre": "ALTAVISTA",
@@ -8688,7 +10726,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2167,
         "sin_serv_viv": 6,
         "sin_serv_pob": 22,
-        "sin_imss_y_serv_pob": 11
+        "sin_imss_y_serv_pob": 11,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            21,
+            23,
+            17,
+            24,
+            22
+        ]
     },
     {
         "nombre": "DEL CARMEN",
@@ -8738,7 +10791,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1126,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            26,
+            27,
+            25,
+            29
+        ]
     },
     {
         "nombre": "ANTIGUA ESTACION DE PEMEX",
@@ -8788,7 +10855,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            43
+        ]
     },
     {
         "nombre": "CIRCUNVALACION NORTE",
@@ -8838,7 +10916,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1876,
         "sin_serv_viv": 10,
         "sin_serv_pob": 34,
-        "sin_imss_y_serv_pob": 14
+        "sin_imss_y_serv_pob": 14,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            52,
+            51,
+            56,
+            55,
+            54
+        ]
     },
     {
         "nombre": "MORELOS",
@@ -8888,7 +10981,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 180,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            92
+        ]
     },
     {
         "nombre": "MACIAS ARELLANO",
@@ -8938,7 +11042,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1466,
         "sin_serv_viv": 6,
         "sin_serv_pob": 24,
-        "sin_imss_y_serv_pob": 11
+        "sin_imss_y_serv_pob": 11,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            90,
+            89,
+            93,
+            88
+        ]
     },
     {
         "nombre": "JARDINES DE TRIANA",
@@ -8988,7 +11106,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 24,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            189
+        ]
     },
     {
         "nombre": "VIRREYES",
@@ -9038,7 +11167,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 165,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            190
+        ]
     },
     {
         "nombre": "LAUREL",
@@ -9088,7 +11228,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 26,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            193
+        ]
     },
     {
         "nombre": "LOS FRESNOS",
@@ -9138,7 +11289,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            193
+        ]
     },
     {
         "nombre": "SAN MARCOS II",
@@ -9188,7 +11350,26 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1993,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            10,
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            40,
+            277,
+            39,
+            274,
+            275,
+            36,
+            273,
+            37
+        ]
     },
     {
         "nombre": "LAS FLORES",
@@ -9238,7 +11419,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 900,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            288,
+            287,
+            289,
+            290
+        ]
     },
     {
         "nombre": "MODELO",
@@ -9288,7 +11483,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 86,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            277
+        ]
     },
     {
         "nombre": "MONTEBELLO",
@@ -9338,7 +11544,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 138,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            220
+        ]
     },
     {
         "nombre": "VERSALLES",
@@ -9388,7 +11605,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1936,
         "sin_serv_viv": 8,
         "sin_serv_pob": 26,
-        "sin_imss_y_serv_pob": 11
+        "sin_imss_y_serv_pob": 11,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            231,
+            222,
+            224,
+            223,
+            232
+        ]
     },
     {
         "nombre": "HERMANOS CARREON",
@@ -9438,7 +11670,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 99,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            291
+        ]
     },
     {
         "nombre": "VIVIENDA POPULAR",
@@ -9488,7 +11731,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 191,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            286,
+            285
+        ]
     },
     {
         "nombre": "LAS AMERICAS",
@@ -9538,7 +11793,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 895,
         "sin_serv_viv": 8,
         "sin_serv_pob": 24,
-        "sin_imss_y_serv_pob": 10
+        "sin_imss_y_serv_pob": 10,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            217,
+            218,
+            216,
+            214
+        ]
     },
     {
         "nombre": "BARRANCA DE GUADALUPE",
@@ -9588,7 +11857,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 322,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            291,
+            292
+        ]
     },
     {
         "nombre": "CIRCUNVALACION PONIENTE",
@@ -9638,7 +11919,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 277,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            285
+        ]
     },
     {
         "nombre": "EL DORADO",
@@ -9688,7 +11980,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1152,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            222,
+            220,
+            221,
+            218,
+            225
+        ]
     },
     {
         "nombre": "ESPAÑA",
@@ -9738,7 +12045,26 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 3323,
         "sin_serv_viv": 8,
         "sin_serv_pob": 29,
-        "sin_imss_y_serv_pob": 12
+        "sin_imss_y_serv_pob": 12,
+        "distrito_l": 17,
+        "distritos_l": [
+            10,
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            299,
+            298,
+            296,
+            295,
+            294,
+            291,
+            297,
+            292
+        ]
     },
     {
         "nombre": "LA FUENTE",
@@ -9788,7 +12114,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 274,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            214,
+            216
+        ]
     },
     {
         "nombre": "AGRICULTURA",
@@ -9838,7 +12176,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 268,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            218
+        ]
     },
     {
         "nombre": "JARDINES DE SANTA ELENA SEGUNDA SECCION",
@@ -9888,7 +12237,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 564,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            219,
+            218,
+            220
+        ]
     },
     {
         "nombre": "JARDINES DEL SUR",
@@ -9938,7 +12300,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 62,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            225,
+            226
+        ]
     },
     {
         "nombre": "MARTINEZ DOMINGUEZ",
@@ -9988,7 +12362,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 902,
         "sin_serv_viv": 7,
         "sin_serv_pob": 25,
-        "sin_imss_y_serv_pob": 8
+        "sin_imss_y_serv_pob": 8,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            227,
+            228,
+            243,
+            229,
+            226
+        ]
     },
     {
         "nombre": "OBRAJE",
@@ -10038,7 +12427,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 871,
         "sin_serv_viv": 2,
         "sin_serv_pob": 6,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            198,
+            179,
+            178,
+            199,
+            217
+        ]
     },
     {
         "nombre": "PRADOS DEL SUR",
@@ -10088,7 +12492,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 373,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            226,
+            218
+        ]
     },
     {
         "nombre": "SAN MARCOS I",
@@ -10138,7 +12554,24 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1312,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            175,
+            276,
+            176,
+            40,
+            287,
+            177,
+            286
+        ]
     },
     {
         "nombre": "SANTA ELENA",
@@ -10188,7 +12621,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 410,
         "sin_serv_viv": 2,
         "sin_serv_pob": 6,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            215,
+            214
+        ]
     },
     {
         "nombre": "LAS TORRES",
@@ -10238,7 +12683,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 126,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            290
+        ]
     },
     {
         "nombre": "VALLE DORADO",
@@ -10288,7 +12744,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 165,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            220,
+            218
+        ]
     },
     {
         "nombre": "VILLA JARDIN",
@@ -10338,7 +12806,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 79,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            218
+        ]
     },
     {
         "nombre": "DESARROLLO ESPECIAL VILLASUNCION",
@@ -10388,7 +12867,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 81,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            227,
+            218
+        ]
     },
     {
         "nombre": "BOULEVARES",
@@ -10438,7 +12929,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1413,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            230,
+            229,
+            225,
+            224,
+            222
+        ]
     },
     {
         "nombre": "PRADOS DE VILLASUNCION",
@@ -10488,7 +12994,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 102,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9,
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            260,
+            227,
+            226
+        ]
     },
     {
         "nombre": "JOSE LOPEZ PORTILLO",
@@ -10538,7 +13058,25 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 5269,
         "sin_serv_viv": 12,
         "sin_serv_pob": 46,
-        "sin_imss_y_serv_pob": 17
+        "sin_imss_y_serv_pob": 17,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            314,
+            300,
+            306,
+            309,
+            310,
+            307,
+            312,
+            311
+        ]
     },
     {
         "nombre": "INSURGENTES",
@@ -10588,7 +13126,26 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 9300,
         "sin_serv_viv": 49,
         "sin_serv_pob": 222,
-        "sin_imss_y_serv_pob": 106
+        "sin_imss_y_serv_pob": 106,
+        "distrito_l": 17,
+        "distritos_l": [
+            9,
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            253,
+            249,
+            236,
+            254,
+            257,
+            233,
+            246,
+            248
+        ]
     },
     {
         "nombre": "PILAR BLANCO",
@@ -10638,7 +13195,26 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 3355,
         "sin_serv_viv": 16,
         "sin_serv_pob": 58,
-        "sin_imss_y_serv_pob": 17
+        "sin_imss_y_serv_pob": 17,
+        "distrito_l": 9,
+        "distritos_l": [
+            9,
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            258,
+            244,
+            263,
+            242,
+            243,
+            261,
+            260,
+            245
+        ]
     },
     {
         "nombre": "NUEVA ESPAÑA",
@@ -10688,7 +13264,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 174,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            300
+        ]
     },
     {
         "nombre": "DEL VALLE PRIMERA SECCION",
@@ -10738,7 +13325,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 567,
         "sin_serv_viv": 5,
         "sin_serv_pob": 15,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 17,
+        "distritos_l": [
+            10,
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            278,
+            279,
+            283,
+            273
+        ]
     },
     {
         "nombre": "PIRULES",
@@ -10788,7 +13390,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 55,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            300
+        ]
     },
     {
         "nombre": "RINCONADA DE GUADALUPE",
@@ -10838,7 +13451,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 105,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            172
+        ]
     },
     {
         "nombre": "RINCONADA CRISTO NEGRO",
@@ -10888,7 +13512,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            198
+        ]
     },
     {
         "nombre": "COTO LUNA",
@@ -10938,7 +13573,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 108,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            171
+        ]
     },
     {
         "nombre": "HEROES INSURGENTES",
@@ -10988,7 +13634,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 86,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            249,
+            236
+        ]
     },
     {
         "nombre": "C.T.M.",
@@ -11038,7 +13696,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 164,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 13,
+        "distritos_l": [
+            11,
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            93,
+            95,
+            103
+        ]
     },
     {
         "nombre": "LUIS ORTEGA DOUGLAS",
@@ -11088,7 +13760,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 774,
         "sin_serv_viv": 3,
         "sin_serv_pob": 13,
-        "sin_imss_y_serv_pob": 6
+        "sin_imss_y_serv_pob": 6,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            97,
+            86
+        ]
     },
     {
         "nombre": "LOMA DEL COBANO",
@@ -11138,7 +13822,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 336,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            96
+        ]
     },
     {
         "nombre": "BENITO JUAREZ",
@@ -11188,7 +13883,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 358,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            101,
+            113
+        ]
     },
     {
         "nombre": "C.N.O.P. ORIENTE",
@@ -11238,7 +13945,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 204,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            100,
+            99
+        ]
     },
     {
         "nombre": "FIDEL VELAZQUEZ",
@@ -11288,7 +14007,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1426,
         "sin_serv_viv": 7,
         "sin_serv_pob": 26,
-        "sin_imss_y_serv_pob": 8
+        "sin_imss_y_serv_pob": 8,
+        "distrito_l": 15,
+        "distritos_l": [
+            13,
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            118,
+            117,
+            116
+        ]
     },
     {
         "nombre": "HACIENDA EL COBANO",
@@ -11338,7 +14071,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 77,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            96
+        ]
     },
     {
         "nombre": "LOMAS DE SANTA ANITA",
@@ -11388,7 +14132,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1338,
         "sin_serv_viv": 4,
         "sin_serv_pob": 13,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 11,
+        "distritos_l": [
+            11,
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            119,
+            118
+        ]
     },
     {
         "nombre": "NAZARIO ORTIZ GARZA",
@@ -11438,7 +14195,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1150,
         "sin_serv_viv": 8,
         "sin_serv_pob": 30,
-        "sin_imss_y_serv_pob": 14
+        "sin_imss_y_serv_pob": 14,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            99,
+            100,
+            489,
+            490,
+            491
+        ]
     },
     {
         "nombre": "PROGRESO",
@@ -11488,7 +14260,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1054,
         "sin_serv_viv": 5,
         "sin_serv_pob": 22,
-        "sin_imss_y_serv_pob": 13
+        "sin_imss_y_serv_pob": 13,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            97,
+            99,
+            100
+        ]
     },
     {
         "nombre": "RODOLFO LANDEROS GALLEGOS",
@@ -11538,7 +14323,25 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 5848,
         "sin_serv_viv": 28,
         "sin_serv_pob": 113,
-        "sin_imss_y_serv_pob": 44
+        "sin_imss_y_serv_pob": 44,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            501,
+            506,
+            498,
+            511,
+            499,
+            505,
+            508,
+            507
+        ]
     },
     {
         "nombre": "S.T.E.M.A. I",
@@ -11588,7 +14391,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 285,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            115,
+            113
+        ]
     },
     {
         "nombre": "EL MAGUEY",
@@ -11638,7 +14453,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 40,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            100,
+            97
+        ]
     },
     {
         "nombre": "VILLA BONITA",
@@ -11688,7 +14515,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 170,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            99,
+            489
+        ]
     },
     {
         "nombre": "COLINAS DE ORIENTE",
@@ -11738,7 +14577,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 471,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 13,
+        "distritos_l": [
+            13,
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            502,
+            503,
+            118
+        ]
     },
     {
         "nombre": "ALAMEDA",
@@ -11788,7 +14641,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 175,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            119
+        ]
     },
     {
         "nombre": "RINCONADA ALAMEDA",
@@ -11838,7 +14702,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 30,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            118
+        ]
     },
     {
         "nombre": "DESARROLLO ESPECIAL PARQUE LA PONA",
@@ -11888,7 +14763,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            119,
+            122
+        ]
     },
     {
         "nombre": "MUNICIPIO LIBRE",
@@ -11938,7 +14825,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 5451,
         "sin_serv_viv": 18,
         "sin_serv_pob": 63,
-        "sin_imss_y_serv_pob": 21
+        "sin_imss_y_serv_pob": 21,
+        "distrito_l": 13,
+        "distritos_l": [
+            13,
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            116,
+            118
+        ]
     },
     {
         "nombre": "NUEVA ALAMEDA",
@@ -11988,7 +14888,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 266,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            119
+        ]
     },
     {
         "nombre": "BOSQUES DE LA ALAMEDA",
@@ -12038,7 +14949,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 158,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            119
+        ]
     },
     {
         "nombre": "XIV ZONA MILITAR",
@@ -12088,7 +15010,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 288,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            99
+        ]
     },
     {
         "nombre": "EJIDO LAS CUMBRES",
@@ -12138,7 +15071,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 3694,
         "sin_serv_viv": 30,
         "sin_serv_pob": 129,
-        "sin_imss_y_serv_pob": 68
+        "sin_imss_y_serv_pob": 68,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            85,
+            492,
+            491,
+            490,
+            489
+        ]
     },
     {
         "nombre": "EL RIEGO",
@@ -12188,7 +15136,25 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1104,
         "sin_serv_viv": 13,
         "sin_serv_pob": 53,
-        "sin_imss_y_serv_pob": 27
+        "sin_imss_y_serv_pob": 27,
+        "distrito_l": 15,
+        "distritos_l": [
+            13,
+            15,
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            549,
+            548,
+            116,
+            128,
+            555,
+            130
+        ]
     },
     {
         "nombre": "LOS PERICOS",
@@ -12238,7 +15204,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 3583,
         "sin_serv_viv": 45,
         "sin_serv_pob": 194,
-        "sin_imss_y_serv_pob": 114
+        "sin_imss_y_serv_pob": 114,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            509,
+            493,
+            617
+        ]
     },
     {
         "nombre": "OJOCALIENTE I",
@@ -12288,7 +15267,25 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 4802,
         "sin_serv_viv": 12,
         "sin_serv_pob": 41,
-        "sin_imss_y_serv_pob": 18
+        "sin_imss_y_serv_pob": 18,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            127,
+            133,
+            136,
+            130,
+            132,
+            128,
+            131,
+            129
+        ]
     },
     {
         "nombre": "TROJES DEL COBANO",
@@ -12338,7 +15335,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 530,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            87,
+            90
+        ]
     },
     {
         "nombre": "PARQUE ECOLOGICO MEXICO",
@@ -12388,7 +15397,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            636
+        ]
     },
     {
         "nombre": "EL COBANO",
@@ -12438,7 +15458,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 333,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            87
+        ]
     },
     {
         "nombre": "JARDIN GUADALUPANO",
@@ -12488,7 +15519,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            90
+        ]
     },
     {
         "nombre": "J. REFUGIO ESPARZA REYES",
@@ -12538,7 +15580,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 62,
         "sin_serv_viv": 2,
         "sin_serv_pob": 10,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            85
+        ]
     },
     {
         "nombre": "EJIDO CUMBRES II",
@@ -12588,7 +15641,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 24,
         "sin_serv_viv": 1,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 12,
+        "distritos_l": [
+            12,
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            85,
+            494,
+            493,
+            667
+        ]
     },
     {
         "nombre": "LOMAS DEL GACHUPIN",
@@ -12638,7 +15706,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 252,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            593
+        ]
     },
     {
         "nombre": "LA LOMITA",
@@ -12688,7 +15767,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 412,
         "sin_serv_viv": 9,
         "sin_serv_pob": 35,
-        "sin_imss_y_serv_pob": 23
+        "sin_imss_y_serv_pob": 23,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            593,
+            591
+        ]
     },
     {
         "nombre": "PASEOS DEL SOL",
@@ -12738,7 +15829,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 681,
         "sin_serv_viv": 6,
         "sin_serv_pob": 20,
-        "sin_imss_y_serv_pob": 8
+        "sin_imss_y_serv_pob": 8,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            549,
+            573
+        ]
     },
     {
         "nombre": "OJO DE AGUA DE PALMITAS II",
@@ -12788,7 +15891,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 22,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589
+        ]
     },
     {
         "nombre": "BAJIO DE LAS PALMAS",
@@ -12838,7 +15952,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 759,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            590,
+            592,
+            591
+        ]
     },
     {
         "nombre": "REAL DE HACIENDAS",
@@ -12888,7 +16015,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2211,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            555
+        ]
     },
     {
         "nombre": "J. GUADALUPE PERALTA GAMEZ",
@@ -12938,7 +16076,25 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 6683,
         "sin_serv_viv": 16,
         "sin_serv_pob": 67,
-        "sin_imss_y_serv_pob": 28
+        "sin_imss_y_serv_pob": 28,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            587,
+            584,
+            588,
+            578,
+            583,
+            581,
+            585,
+            586
+        ]
     },
     {
         "nombre": "VISTA DE LAS CUMBRES",
@@ -12988,7 +16144,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 831,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            549
+        ]
     },
     {
         "nombre": "VISTAS DE ORIENTE",
@@ -13038,7 +16205,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1907,
         "sin_serv_viv": 3,
         "sin_serv_pob": 10,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            572
+        ]
     },
     {
         "nombre": "VALLE DE LOS CACTUS",
@@ -13088,7 +16266,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 3822,
         "sin_serv_viv": 2,
         "sin_serv_pob": 8,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589
+        ]
     },
     {
         "nombre": "TEPAME",
@@ -13138,7 +16327,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 45,
         "sin_serv_viv": 5,
         "sin_serv_pob": 22,
-        "sin_imss_y_serv_pob": 14
+        "sin_imss_y_serv_pob": 14,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589,
+            593
+        ]
     },
     {
         "nombre": "BALCONES DE ORIENTE",
@@ -13188,7 +16389,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1473,
         "sin_serv_viv": 3,
         "sin_serv_pob": 10,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            572
+        ]
     },
     {
         "nombre": "JARDINES DE LAS PALMAS",
@@ -13238,7 +16450,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 131,
         "sin_serv_viv": 2,
         "sin_serv_pob": 9,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589
+        ]
     },
     {
         "nombre": "JOSE GUADALUPE POSADA",
@@ -13288,7 +16511,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 289,
         "sin_serv_viv": 5,
         "sin_serv_pob": 21,
-        "sin_imss_y_serv_pob": 11
+        "sin_imss_y_serv_pob": 11,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            573,
+            572
+        ]
     },
     {
         "nombre": "SAN ANGEL",
@@ -13338,7 +16573,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 162,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            590
+        ]
     },
     {
         "nombre": "HACIENDAS DE AGUASCALIENTES",
@@ -13388,7 +16634,25 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 3288,
         "sin_serv_viv": 5,
         "sin_serv_pob": 18,
-        "sin_imss_y_serv_pob": 6
+        "sin_imss_y_serv_pob": 6,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            553,
+            558,
+            557,
+            551,
+            550,
+            552,
+            554,
+            556
+        ]
     },
     {
         "nombre": "SAN JORGE",
@@ -13438,7 +16702,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 181,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            591
+        ]
     },
     {
         "nombre": "SOLIDARIDAD I",
@@ -13488,7 +16763,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1092,
         "sin_serv_viv": 3,
         "sin_serv_pob": 12,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 15,
+        "distritos_l": [
+            15,
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            152,
+            580
+        ]
     },
     {
         "nombre": "SOLIDARIDAD II",
@@ -13538,7 +16826,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1528,
         "sin_serv_viv": 3,
         "sin_serv_pob": 12,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 15,
+        "distritos_l": [
+            15,
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            155
+        ]
     },
     {
         "nombre": "LOMAS DEL CHAPULIN",
@@ -13588,7 +16888,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 968,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            155
+        ]
     },
     {
         "nombre": "OJOCALIENTE III",
@@ -13638,7 +16949,26 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 4162,
         "sin_serv_viv": 15,
         "sin_serv_pob": 58,
-        "sin_imss_y_serv_pob": 23
+        "sin_imss_y_serv_pob": 23,
+        "distrito_l": 15,
+        "distritos_l": [
+            15,
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            570,
+            152,
+            564,
+            568,
+            569,
+            562,
+            566,
+            567
+        ]
     },
     {
         "nombre": "VILLERIAS",
@@ -13688,7 +17018,23 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 767,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 15,
+        "distritos_l": [
+            15,
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            560,
+            561,
+            559,
+            563,
+            555
+        ]
     },
     {
         "nombre": "VILLALTA",
@@ -13738,7 +17084,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 438,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 15,
+        "distritos_l": [
+            15,
+            18
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            530,
+            534
+        ]
     },
     {
         "nombre": "MIRADOR DE LAS CULTURAS",
@@ -13788,7 +17147,24 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 4365,
         "sin_serv_viv": 13,
         "sin_serv_pob": 47,
-        "sin_imss_y_serv_pob": 15
+        "sin_imss_y_serv_pob": 15,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            496,
+            670,
+            667,
+            495,
+            497,
+            669,
+            494
+        ]
     },
     {
         "nombre": "LOS LAURELES",
@@ -13838,7 +17214,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1296,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            617
+        ]
     },
     {
         "nombre": "PASEO DE LOS CACTUS",
@@ -13888,7 +17275,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 416,
         "sin_serv_viv": 2,
         "sin_serv_pob": 8,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589
+        ]
     },
     {
         "nombre": "COMUNIDAD EL ROCIO",
@@ -13938,7 +17336,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 52,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            572
+        ]
     },
     {
         "nombre": "BALCONES DEL VALLE",
@@ -13988,7 +17397,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 147,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589
+        ]
     },
     {
         "nombre": "SOL NACIENTE",
@@ -14038,7 +17458,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 655,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589
+        ]
     },
     {
         "nombre": "RIBERA DEL SOL",
@@ -14088,7 +17519,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 9,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589
+        ]
     },
     {
         "nombre": "VILLA DE LAS NORIAS",
@@ -14138,7 +17580,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 698,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589
+        ]
     },
     {
         "nombre": "PROYECTO VILLA NOVA",
@@ -14188,7 +17641,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 85,
         "sin_serv_viv": 2,
         "sin_serv_pob": 9,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            617
+        ]
     },
     {
         "nombre": "OJO DE AGUA DE PALMITAS",
@@ -14238,7 +17702,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 103,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589
+        ]
     },
     {
         "nombre": "EL POLVORIN (MIRADOR TV AZTECA)",
@@ -14288,7 +17763,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 122,
         "sin_serv_viv": 5,
         "sin_serv_pob": 20,
-        "sin_imss_y_serv_pob": 13
+        "sin_imss_y_serv_pob": 13,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589
+        ]
     },
     {
         "nombre": "BALCONES DEL VALLE II",
@@ -14338,7 +17824,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 122,
         "sin_serv_viv": 5,
         "sin_serv_pob": 20,
-        "sin_imss_y_serv_pob": 13
+        "sin_imss_y_serv_pob": 13,
+        "distrito_l": 16,
+        "distritos_l": [
+            16
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            589
+        ]
     },
     {
         "nombre": "OJOCALIENTE FOVISSSTE II",
@@ -14388,7 +17885,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1375,
         "sin_serv_viv": 2,
         "sin_serv_pob": 6,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            149
+        ]
     },
     {
         "nombre": "JARDINES DEL SOL",
@@ -14438,7 +17946,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 292,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            643,
+            642
+        ]
     },
     {
         "nombre": "MORELOS INFONAVIT",
@@ -14488,7 +18008,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            149
+        ]
     },
     {
         "nombre": "OJO DE AGUA IV",
@@ -14538,7 +18069,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 257,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            160
+        ]
     },
     {
         "nombre": "JESUS GOMEZ PORTUGAL",
@@ -14588,7 +18130,23 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1893,
         "sin_serv_viv": 9,
         "sin_serv_pob": 36,
-        "sin_imss_y_serv_pob": 13
+        "sin_imss_y_serv_pob": 13,
+        "distrito_l": 14,
+        "distritos_l": [
+            11,
+            14
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            146,
+            157,
+            147,
+            148,
+            149
+        ]
     },
     {
         "nombre": "BONA GENS",
@@ -14638,7 +18196,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 394,
         "sin_serv_viv": 2,
         "sin_serv_pob": 6,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            138,
+            139,
+            148
+        ]
     },
     {
         "nombre": "CASA BLANCA",
@@ -14688,7 +18259,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2460,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            164,
+            168
+        ]
     },
     {
         "nombre": "JARDINES DE LA CONVENCION",
@@ -14738,7 +18321,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 153,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            160
+        ]
     },
     {
         "nombre": "MISION DE SANTA FE",
@@ -14788,7 +18382,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 336,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            642
+        ]
     },
     {
         "nombre": "MORELOS I",
@@ -14838,7 +18443,26 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 9492,
         "sin_serv_viv": 11,
         "sin_serv_pob": 39,
-        "sin_imss_y_serv_pob": 13
+        "sin_imss_y_serv_pob": 13,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            169,
+            170,
+            516,
+            641,
+            165,
+            644,
+            528,
+            164
+        ]
     },
     {
         "nombre": "OJOCALIENTE LAS TORRES",
@@ -14888,7 +18512,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 304,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            149
+        ]
     },
     {
         "nombre": "JARDINES DE CASA BLANCA",
@@ -14938,7 +18573,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 109,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            168
+        ]
     },
     {
         "nombre": "VISTA DEL SOL",
@@ -14988,7 +18634,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1869,
         "sin_serv_viv": 3,
         "sin_serv_pob": 10,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            640,
+            642
+        ]
     },
     {
         "nombre": "PARQUE EL CEDAZO",
@@ -15038,7 +18696,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            641,
+            157
+        ]
     },
     {
         "nombre": "JARDINES DE CASA NUEVA SEGUNDA SECCION",
@@ -15088,7 +18758,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 292,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            164
+        ]
     },
     {
         "nombre": "SENSATA TECHNOLOGIES",
@@ -15138,7 +18819,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            641
+        ]
     },
     {
         "nombre": "VILLAS DE OJOCALIENTE",
@@ -15188,7 +18880,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 52,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            149
+        ]
     },
     {
         "nombre": "OJOCALIENTE II",
@@ -15238,7 +18941,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 273,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            149
+        ]
     },
     {
         "nombre": "OJO DE AGUA II",
@@ -15288,7 +19002,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 197,
         "sin_serv_viv": 5,
         "sin_serv_pob": 17,
-        "sin_imss_y_serv_pob": 9
+        "sin_imss_y_serv_pob": 9,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            643
+        ]
     },
     {
         "nombre": "LA CRUZ",
@@ -15338,7 +19063,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 104,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            643
+        ]
     },
     {
         "nombre": "VALLE DEL CEDAZO",
@@ -15388,7 +19124,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 137,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            515
+        ]
     },
     {
         "nombre": "LA HACIENDA",
@@ -15438,7 +19185,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 40,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            125
+        ]
     },
     {
         "nombre": "LA MANCHA",
@@ -15488,7 +19246,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 19,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            125
+        ]
     },
     {
         "nombre": "PRIMO VERDAD INEGI",
@@ -15538,7 +19307,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 225,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            158,
+            160,
+            642,
+            643
+        ]
     },
     {
         "nombre": "S.T.E.M.A. II",
@@ -15588,7 +19371,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 95,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            160
+        ]
     },
     {
         "nombre": "LOS VOLCANES",
@@ -15638,7 +19432,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 571,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 11,
+        "distritos_l": [
+            11
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            138,
+            139,
+            125
+        ]
     },
     {
         "nombre": "HORIZONTAL PLAZA ABASTOS EL CERRITO",
@@ -15688,7 +19495,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            146
+        ]
     },
     {
         "nombre": "SOLIDARIDAD IV",
@@ -15738,7 +19556,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 397,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 15,
+        "distritos_l": [
+            14,
+            15
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            524,
+            529
+        ]
     },
     {
         "nombre": "INSTITUTO DE EDUCACION DE AGUASCALIENTES",
@@ -15788,7 +19619,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 4,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            154
+        ]
     },
     {
         "nombre": "EMILIANO ZAPATA",
@@ -15838,7 +19680,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1082,
         "sin_serv_viv": 2,
         "sin_serv_pob": 9,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 14,
+        "distritos_l": [
+            14,
+            15
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            525,
+            522,
+            524,
+            529
+        ]
     },
     {
         "nombre": "EL CEDAZO",
@@ -15888,7 +19745,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 139,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            155,
+            154
+        ]
     },
     {
         "nombre": "EX-HACIENDA OJOCALIENTE",
@@ -15938,7 +19807,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 516,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            126
+        ]
     },
     {
         "nombre": "SALTO DE OJOCALIENTE",
@@ -15988,7 +19868,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1640,
         "sin_serv_viv": 2,
         "sin_serv_pob": 9,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            154,
+            155
+        ]
     },
     {
         "nombre": "CIELO CLARO",
@@ -16038,7 +19930,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 172,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            155
+        ]
     },
     {
         "nombre": "LA TERRAZA",
@@ -16088,7 +19991,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 168,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            516
+        ]
     },
     {
         "nombre": "MUJERES ILUSTRES",
@@ -16138,7 +20052,23 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1605,
         "sin_serv_viv": 8,
         "sin_serv_pob": 32,
-        "sin_imss_y_serv_pob": 12
+        "sin_imss_y_serv_pob": 12,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            536,
+            537,
+            543,
+            539,
+            538,
+            545
+        ]
     },
     {
         "nombre": "MISION DE SANTA LUCIA",
@@ -16188,7 +20118,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1354,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            618
+        ]
     },
     {
         "nombre": "LOMAS DEL MIRADOR",
@@ -16238,7 +20179,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2871,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            14,
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            620,
+            619,
+            538,
+            539
+        ]
     },
     {
         "nombre": "JARDINES DE CASA NUEVA PRIMERA SECCION",
@@ -16288,7 +20244,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 199,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            164
+        ]
     },
     {
         "nombre": "VILLAS DE MORELOS",
@@ -16338,7 +20305,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 193,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            165
+        ]
     },
     {
         "nombre": "LOS CONOS",
@@ -16388,7 +20366,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 49,
         "sin_serv_viv": 12,
         "sin_serv_pob": 58,
-        "sin_imss_y_serv_pob": 30
+        "sin_imss_y_serv_pob": 30,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            619
+        ]
     },
     {
         "nombre": "CIMA DEL CHAPULIN",
@@ -16438,7 +20427,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 203,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            155
+        ]
     },
     {
         "nombre": "AGUA CLARA",
@@ -16488,7 +20488,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 242,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            155
+        ]
     },
     {
         "nombre": "BALCONES DE OJOCALIENTE",
@@ -16538,7 +20549,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 449,
         "sin_serv_viv": 2,
         "sin_serv_pob": 8,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            155
+        ]
     },
     {
         "nombre": "VILLA TAURINA",
@@ -16588,7 +20610,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 476,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            155
+        ]
     },
     {
         "nombre": "SOLIDARIDAD III",
@@ -16638,7 +20671,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 885,
         "sin_serv_viv": 3,
         "sin_serv_pob": 13,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            530,
+            523,
+            155,
+            524
+        ]
     },
     {
         "nombre": "TIERRA BUENA",
@@ -16688,7 +20736,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 209,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            155
+        ]
     },
     {
         "nombre": "PERIODISTAS",
@@ -16738,7 +20797,25 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2090,
         "sin_serv_viv": 5,
         "sin_serv_pob": 20,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 18,
+        "distritos_l": [
+            15,
+            18
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            530,
+            533,
+            531,
+            532,
+            524,
+            534
+        ]
     },
     {
         "nombre": "DESARROLLO ESPECIAL PARQUE MUNICIPAL",
@@ -16788,7 +20865,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 25,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            152
+        ]
     },
     {
         "nombre": "MISION LA ALAMEDA",
@@ -16838,7 +20926,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 140,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            126
+        ]
     },
     {
         "nombre": "OJOCALIENTE INEGI",
@@ -16888,7 +20987,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2086,
         "sin_serv_viv": 4,
         "sin_serv_pob": 12,
-        "sin_imss_y_serv_pob": 6
+        "sin_imss_y_serv_pob": 6,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            137,
+            153,
+            150,
+            151,
+            152
+        ]
     },
     {
         "nombre": "RINCONADA SAN ANTONIO I",
@@ -16938,7 +21052,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 64,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            155
+        ]
     },
     {
         "nombre": "FUNDADORES",
@@ -16988,7 +21113,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1715,
         "sin_serv_viv": 3,
         "sin_serv_pob": 12,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            544,
+            535,
+            534,
+            545
+        ]
     },
     {
         "nombre": "DEL RIO",
@@ -17038,7 +21178,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 15,
+        "distritos_l": [
+            15
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            155
+        ]
     },
     {
         "nombre": "UNIVERSIDAD BONATERRA",
@@ -17088,7 +21239,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            651
+        ]
     },
     {
         "nombre": "CIUDAD INDUSTRIAL",
@@ -17138,7 +21300,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            651
+        ]
     },
     {
         "nombre": "RESIDENCIAL DEL PARQUE",
@@ -17188,7 +21361,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 926,
         "sin_serv_viv": 2,
         "sin_serv_pob": 6,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            649
+        ]
     },
     {
         "nombre": "PIRAMIDES",
@@ -17238,7 +21422,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 772,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            650
+        ]
     },
     {
         "nombre": "RUSTICOS CALPULLI",
@@ -17288,7 +21483,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 121,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            651
+        ]
     },
     {
         "nombre": "TROJES DEL SUR",
@@ -17338,7 +21544,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 332,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            260
+        ]
     },
     {
         "nombre": "LOMAS DEL AJEDREZ",
@@ -17388,7 +21605,25 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2674,
         "sin_serv_viv": 10,
         "sin_serv_pob": 40,
-        "sin_imss_y_serv_pob": 13
+        "sin_imss_y_serv_pob": 13,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            546,
+            547,
+            541,
+            542,
+            545,
+            540,
+            539,
+            543
+        ]
     },
     {
         "nombre": "LOMAS DE VISTABELLA",
@@ -17438,7 +21673,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1363,
         "sin_serv_viv": 4,
         "sin_serv_pob": 15,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            621
+        ]
     },
     {
         "nombre": "LOMAS DE SAN JORGE",
@@ -17488,7 +21734,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 649,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            678,
+            534
+        ]
     },
     {
         "nombre": "REENCUENTRO",
@@ -17538,7 +21797,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1564,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            680,
+            545
+        ]
     },
     {
         "nombre": "RINCONADA DEL PARQUE",
@@ -17588,7 +21859,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 83,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            649,
+            650
+        ]
     },
     {
         "nombre": "MUJERES DIVINAS",
@@ -17638,7 +21921,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 38,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            535
+        ]
     },
     {
         "nombre": "VILLAS DE BONATERRA",
@@ -17688,7 +21982,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 758,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            651
+        ]
     },
     {
         "nombre": "SAN PEDRO",
@@ -17738,7 +22043,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 412,
         "sin_serv_viv": 4,
         "sin_serv_pob": 16,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            269,
+            270,
+            260
+        ]
     },
     {
         "nombre": "ZONA INDUSTRIAL CHIMEX",
@@ -17788,7 +22106,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 200,
         "sin_serv_viv": 2,
         "sin_serv_pob": 6,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "POTREROS DEL OESTE",
@@ -17838,7 +22167,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1556,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            267,
+            265,
+            264,
+            266,
+            268
+        ]
     },
     {
         "nombre": "VILLAS DEL AJEDREZ",
@@ -17888,7 +22232,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 343,
         "sin_serv_viv": 2,
         "sin_serv_pob": 8,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            541
+        ]
     },
     {
         "nombre": "VISTA ALEGRE",
@@ -17938,7 +22293,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 178,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            631
+        ]
     },
     {
         "nombre": "LAURELES DEL SUR",
@@ -17988,7 +22354,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 184,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            622
+        ]
     },
     {
         "nombre": "LOMAS DEL SUR [FRACCIONAMIENTO]",
@@ -18038,7 +22415,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 636,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            623
+        ]
     },
     {
         "nombre": "HACIENDA SAN MARCOS [FRACCIONAMIENTO]",
@@ -18088,7 +22476,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1533,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            627,
+            628,
+            630
+        ]
     },
     {
         "nombre": "SAN SEBASTIAN",
@@ -18138,7 +22539,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 678,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            624
+        ]
     },
     {
         "nombre": "SAN JAVIER",
@@ -18188,7 +22600,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 379,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            624
+        ]
     },
     {
         "nombre": "VILLA SUR",
@@ -18238,7 +22661,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 347,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            14,
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            624,
+            622
+        ]
     },
     {
         "nombre": "SAN FRANCISCO DE LOS ARTEAGA",
@@ -18288,7 +22724,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 542,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 14,
+        "distritos_l": [
+            14
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            622
+        ]
     },
     {
         "nombre": "PASEOS DE SAN ANTONIO",
@@ -18338,7 +22785,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1916,
         "sin_serv_viv": 18,
         "sin_serv_pob": 61,
-        "sin_imss_y_serv_pob": 22
+        "sin_imss_y_serv_pob": 22,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            625,
+            626
+        ]
     },
     {
         "nombre": "LUNARIA",
@@ -18388,7 +22847,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 193,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            680
+        ]
     },
     {
         "nombre": "VIÑEDOS DEL SUR",
@@ -18438,7 +22908,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 904,
         "sin_serv_viv": 2,
         "sin_serv_pob": 6,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            625
+        ]
     },
     {
         "nombre": "HACIENDA SAN MARTIN",
@@ -18488,7 +22969,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 340,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            631
+        ]
     },
     {
         "nombre": "PARQUE INDUSTRIAL I",
@@ -18538,7 +23030,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            631
+        ]
     },
     {
         "nombre": "PARQUE INDUSTRIAL II",
@@ -18588,7 +23091,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            631
+        ]
     },
     {
         "nombre": "SIGLO XXI",
@@ -18638,7 +23152,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            682
+        ]
     },
     {
         "nombre": "LAS VIOLETAS",
@@ -18688,7 +23213,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 6,
         "sin_serv_viv": 8,
         "sin_serv_pob": 8,
-        "sin_imss_y_serv_pob": 6
+        "sin_imss_y_serv_pob": 6,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            623
+        ]
     },
     {
         "nombre": "LOMAS DE LA MANDARINA",
@@ -18738,7 +23274,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 49,
         "sin_serv_viv": 12,
         "sin_serv_pob": 58,
-        "sin_imss_y_serv_pob": 30
+        "sin_imss_y_serv_pob": 30,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            680
+        ]
     },
     {
         "nombre": "ARELLANO",
@@ -18788,7 +23335,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 519,
         "sin_serv_viv": 6,
         "sin_serv_pob": 25,
-        "sin_imss_y_serv_pob": 11
+        "sin_imss_y_serv_pob": 11,
+        "distrito_l": 18,
+        "distritos_l": [
+            18
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            630,
+            631
+        ]
     },
     {
         "nombre": "CONJUNTO SAN FRANCISCO (SUBDIVISION)",
@@ -18838,7 +23397,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 72,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "SAN FRANCISCO DEL ARENAL I",
@@ -18888,7 +23458,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 137,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            326
+        ]
     },
     {
         "nombre": "CENTRAL DE ABASTOS",
@@ -18938,7 +23519,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "VILLAS DE SANTA ROSA",
@@ -18988,7 +23580,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 100,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "VICENTE GUERRERO",
@@ -19038,7 +23641,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1941,
         "sin_serv_viv": 10,
         "sin_serv_pob": 46,
-        "sin_imss_y_serv_pob": 21
+        "sin_imss_y_serv_pob": 21,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            257,
+            256,
+            255
+        ]
     },
     {
         "nombre": "VISTAS DEL SUR",
@@ -19088,7 +23704,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 363,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "VILLAS DEL OESTE",
@@ -19138,7 +23765,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 304,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "RINCONADA DEL SUR",
@@ -19188,7 +23826,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 105,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "VILLAS DEL PILAR",
@@ -19238,7 +23887,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 562,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            257,
+            270
+        ]
     },
     {
         "nombre": "RANCHO SANTA MONICA",
@@ -19288,7 +23949,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2748,
         "sin_serv_viv": 4,
         "sin_serv_pob": 12,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            326
+        ]
     },
     {
         "nombre": "RINCONADA SANTA MONICA",
@@ -19338,7 +24010,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 477,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            326
+        ]
     },
     {
         "nombre": "PROVIDENCIA",
@@ -19388,7 +24071,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 786,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            326
+        ]
     },
     {
         "nombre": "LA ESTANCIA",
@@ -19438,7 +24132,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 303,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "LA CASITA",
@@ -19488,7 +24193,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 239,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "TORRES DE SAN FRANCISCO",
@@ -19538,7 +24254,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 70,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "SAN FRANCISCO DEL ARENAL II",
@@ -19588,7 +24315,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 97,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270,
+            326
+        ]
     },
     {
         "nombre": "CASASOLIDA",
@@ -19638,7 +24377,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 636,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "TORRES DE SAN FRANCISCO I",
@@ -19688,7 +24438,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 17,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "GRANJA SAN JUAN",
@@ -19738,7 +24499,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 87,
         "sin_serv_viv": 4,
         "sin_serv_pob": 13,
-        "sin_imss_y_serv_pob": 6
+        "sin_imss_y_serv_pob": 6,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            326,
+            270
+        ]
     },
     {
         "nombre": "TORRES DE SAN FRANCISCO II",
@@ -19788,7 +24561,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "PASEOS DE SANTA MONICA",
@@ -19838,7 +24622,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 632,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            326
+        ]
     },
     {
         "nombre": "TORRES DE SAN FRANCISCO III",
@@ -19888,7 +24683,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 55,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "OLINDA",
@@ -19938,7 +24744,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 237,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            326
+        ]
     },
     {
         "nombre": "VILLAS DE SAN JOSE",
@@ -19988,7 +24805,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 384,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            270
+        ]
     },
     {
         "nombre": "VILLAS DEL MEDITERRANEO",
@@ -20038,7 +24866,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 299,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            326
+        ]
     },
     {
         "nombre": "PARQUE INDUSTRIAL III",
@@ -20088,7 +24927,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            682
+        ]
     },
     {
         "nombre": "PARQUE INDUSTRIAL IV",
@@ -20138,7 +24988,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            682
+        ]
     },
     {
         "nombre": "PARQUE INDUSTRIAL V",
@@ -20188,7 +25049,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            326
+        ]
     },
     {
         "nombre": "JARDINES DE LA ESPERANZA",
@@ -20238,7 +25110,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 10,
         "sin_serv_viv": 1,
         "sin_serv_pob": 6,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            326
+        ]
     },
     {
         "nombre": "BARANDALES DE SAN JOSE",
@@ -20288,7 +25171,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 76,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 9,
+        "distritos_l": [
+            9
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            326
+        ]
     },
     {
         "nombre": "DEL VALLE SEGUNDA SECCION",
@@ -20338,7 +25232,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 611,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            283,
+            281,
+            280
+        ]
     },
     {
         "nombre": "PUESTA DEL SOL",
@@ -20388,7 +25295,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 594,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            674,
+            675
+        ]
     },
     {
         "nombre": "EL QUELITE",
@@ -20438,7 +25357,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 10,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327
+        ]
     },
     {
         "nombre": "COLINAS DEL PONIENTE",
@@ -20488,7 +25418,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 197,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            6,
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            19,
+            14
+        ]
     },
     {
         "nombre": "RESIDENCIAL LOS PIRULES",
@@ -20538,7 +25481,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 50,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            284
+        ]
     },
     {
         "nombre": "LIC. MANUEL GOMEZ MORIN",
@@ -20588,7 +25542,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 332,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            301
+        ]
     },
     {
         "nombre": "VILLAS DE LA CANTERA",
@@ -20638,7 +25603,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1168,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            301
+        ]
     },
     {
         "nombre": "SANTA IMELDA",
@@ -20688,7 +25664,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 237,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            301
+        ]
     },
     {
         "nombre": "EX-HACIENDA LA CANTERA",
@@ -20738,7 +25725,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 66,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327
+        ]
     },
     {
         "nombre": "RESIDENCIAL GUADALUPE",
@@ -20788,7 +25786,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 62,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            20
+        ]
     },
     {
         "nombre": "LA RIOJA",
@@ -20838,7 +25847,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 719,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            674,
+            675
+        ]
     },
     {
         "nombre": "COTO DEL RIO",
@@ -20888,7 +25909,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            34
+        ]
     },
     {
         "nombre": "GUADALUPE",
@@ -20938,7 +25970,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            34
+        ]
     },
     {
         "nombre": "CANTERAS DE SANTA IMELDA",
@@ -20988,7 +26031,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 41,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            301
+        ]
     },
     {
         "nombre": "LOS EUCALIPTOS",
@@ -21038,7 +26092,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 310,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            301,
+            282
+        ]
     },
     {
         "nombre": "JOSE VASCONCELOS CALDERON",
@@ -21088,7 +26154,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 183,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327
+        ]
     },
     {
         "nombre": "ISLA SAN MARCOS",
@@ -21138,7 +26215,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 21,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            301
+        ]
     },
     {
         "nombre": "CANTERAS DE SAN JAVIER",
@@ -21188,7 +26276,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 302,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            301
+        ]
     },
     {
         "nombre": "CANTERAS DE SAN JOSE",
@@ -21238,7 +26337,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 779,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            301
+        ]
     },
     {
         "nombre": "EDUCACION ALAMOS",
@@ -21288,7 +26398,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 250,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            300
+        ]
     },
     {
         "nombre": "FRANCISCO VILLA",
@@ -21338,7 +26459,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 117,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            282,
+            672
+        ]
     },
     {
         "nombre": "HELIODORO GARCIA",
@@ -21388,7 +26521,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 125,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10,
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            34,
+            33
+        ]
     },
     {
         "nombre": "LA SOLEDAD",
@@ -21438,7 +26584,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1848,
         "sin_serv_viv": 6,
         "sin_serv_pob": 25,
-        "sin_imss_y_serv_pob": 11
+        "sin_imss_y_serv_pob": 11,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            677,
+            676,
+            672
+        ]
     },
     {
         "nombre": "GOMEZ",
@@ -21488,7 +26647,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 596,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10,
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            34,
+            37,
+            38,
+            36
+        ]
     },
     {
         "nombre": "EL EDEN",
@@ -21538,7 +26712,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 251,
         "sin_serv_viv": 5,
         "sin_serv_pob": 21,
-        "sin_imss_y_serv_pob": 9
+        "sin_imss_y_serv_pob": 9,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            282
+        ]
     },
     {
         "nombre": "MODERNO",
@@ -21588,7 +26773,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 376,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            37,
+            36
+        ]
     },
     {
         "nombre": "MIRAVALLE",
@@ -21638,7 +26835,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1358,
         "sin_serv_viv": 7,
         "sin_serv_pob": 25,
-        "sin_imss_y_serv_pob": 12
+        "sin_imss_y_serv_pob": 12,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            32,
+            17,
+            31
+        ]
     },
     {
         "nombre": "PANORAMA",
@@ -21688,7 +26898,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 329,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            20
+        ]
     },
     {
         "nombre": "LOS PIRULES",
@@ -21738,7 +26959,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 587,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            293,
+            284
+        ]
     },
     {
         "nombre": "SAN MARCOS III",
@@ -21788,7 +27021,25 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1289,
         "sin_serv_viv": 5,
         "sin_serv_pob": 19,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 10,
+        "distritos_l": [
+            10,
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            272,
+            271,
+            35,
+            36,
+            273,
+            281,
+            280
+        ]
     },
     {
         "nombre": "EL VERGEL",
@@ -21838,7 +27089,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 100,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            282
+        ]
     },
     {
         "nombre": "DEL VALLE RIO SAN PEDRO",
@@ -21888,7 +27150,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 799,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            35
+        ]
     },
     {
         "nombre": "VERGEL DE LA CANTERA",
@@ -21938,7 +27211,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 42,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            301
+        ]
     },
     {
         "nombre": "JARDINES ETERNOS",
@@ -21988,7 +27272,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 70,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            19
+        ]
     },
     {
         "nombre": "ALBERIA",
@@ -22038,7 +27333,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 105,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            672
+        ]
     },
     {
         "nombre": "SEDENA",
@@ -22088,7 +27394,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 155,
         "sin_serv_viv": 2,
         "sin_serv_pob": 8,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 10,
+        "distritos_l": [
+            6,
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            19,
+            14
+        ]
     },
     {
         "nombre": "CAPITAL CITY",
@@ -22138,7 +27457,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 19,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            301
+        ]
     },
     {
         "nombre": "RINCONADA DE SAN JOSE",
@@ -22188,7 +27518,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            301
+        ]
     },
     {
         "nombre": "LA CONCORDIA",
@@ -22238,7 +27579,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 76,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 10,
+        "distritos_l": [
+            6,
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            20,
+            31
+        ]
     },
     {
         "nombre": "J. GUADALUPE POSADA",
@@ -22288,7 +27642,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 220,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            38
+        ]
     },
     {
         "nombre": "JARDINES DEL LAGO",
@@ -22338,7 +27703,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 600,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327
+        ]
     },
     {
         "nombre": "TROJES DE SAN AGUSTIN",
@@ -22388,7 +27764,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 97,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327
+        ]
     },
     {
         "nombre": "PORTA CANTERAS",
@@ -22438,7 +27825,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 201,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            302
+        ]
     },
     {
         "nombre": "LOMA BONITA",
@@ -22488,7 +27886,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1080,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            302,
+            303
+        ]
     },
     {
         "nombre": "CANTERAS DE SAN AGUSTIN",
@@ -22538,7 +27948,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 473,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327
+        ]
     },
     {
         "nombre": "FUENTES DEL LAGO",
@@ -22588,7 +28009,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1030,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            303,
+            302,
+            327
+        ]
     },
     {
         "nombre": "CURTIDORES",
@@ -22638,7 +28072,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 441,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            34,
+            35,
+            19
+        ]
     },
     {
         "nombre": "BUENOS AIRES",
@@ -22688,7 +28135,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 472,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            16,
+            10,
+            17
+        ]
     },
     {
         "nombre": "COLINAS DEL RIO",
@@ -22738,7 +28198,26 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2065,
         "sin_serv_viv": 3,
         "sin_serv_pob": 9,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 6,
+        "distritos_l": [
+            6,
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            13,
+            14,
+            5,
+            12,
+            6,
+            7,
+            19,
+            4
+        ]
     },
     {
         "nombre": "OLIVARES SANTANA",
@@ -22788,7 +28267,23 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1089,
         "sin_serv_viv": 8,
         "sin_serv_pob": 28,
-        "sin_imss_y_serv_pob": 13
+        "sin_imss_y_serv_pob": 13,
+        "distrito_l": 6,
+        "distritos_l": [
+            6,
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            18,
+            15,
+            11,
+            3,
+            20
+        ]
     },
     {
         "nombre": "SOLEDAD LARREATEGUI",
@@ -22838,7 +28333,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 67,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 17,
+        "distritos_l": [
+            17
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            30
+        ]
     },
     {
         "nombre": "VALLE DE SAN IGNACIO (EL FILSO)",
@@ -22888,7 +28394,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 43,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            671,
+            321
+        ]
     },
     {
         "nombre": "XENIA RESIDENCIAL [CONDOMINIO]",
@@ -22938,7 +28456,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 54,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327
+        ]
     },
     {
         "nombre": "MISION DE SAN JERONIMO",
@@ -22988,7 +28517,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 150,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            672
+        ]
     },
     {
         "nombre": "LA AURORA [FRACCIONAMIENTO]",
@@ -23038,7 +28578,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 920,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            671
+        ]
     },
     {
         "nombre": "RESIDENCIAL SAN NICOLAS [BAÑOS LA CANTERA]",
@@ -23088,7 +28639,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 921,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327
+        ]
     },
     {
         "nombre": "TECNOPOLO POCITOS II",
@@ -23138,7 +28700,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 1,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            321
+        ]
     },
     {
         "nombre": "JARDINES ETERNOS II",
@@ -23188,7 +28761,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            672
+        ]
     },
     {
         "nombre": "MISION DE JUAN PABLO II",
@@ -23238,7 +28822,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 13,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            282
+        ]
     },
     {
         "nombre": "SAN IGNACIO III",
@@ -23288,7 +28883,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 1,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            673
+        ]
     },
     {
         "nombre": "SAN MARTIN (LA CANTERA)",
@@ -23338,7 +28944,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327
+        ]
     },
     {
         "nombre": "SAN IGNACIO II",
@@ -23388,7 +29005,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 1,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            673
+        ]
     },
     {
         "nombre": "RESERVA SEMENIC BOSQUE SERENO",
@@ -23438,7 +29066,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 405,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            672
+        ]
     },
     {
         "nombre": "RESIDENCIAL BOSQUE SERENO",
@@ -23488,7 +29127,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 676,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            672
+        ]
     },
     {
         "nombre": "TAHONA RESIDENCIAL",
@@ -23538,7 +29188,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 6,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            328
+        ]
     },
     {
         "nombre": "LOS FRESNOS [RESIDENCIAL CAMPESTRE]",
@@ -23588,7 +29249,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 539,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 6,
+        "distritos_l": [
+            6,
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320,
+            321
+        ]
     },
     {
         "nombre": "LA AURORA 2",
@@ -23638,7 +29312,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 112,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6,
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320,
+            671
+        ]
     },
     {
         "nombre": "RINCONADA DE SAN IGNACIO",
@@ -23688,7 +29375,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 8,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            671
+        ]
     },
     {
         "nombre": "VETERANOS DE LA REVOLUCIÓN",
@@ -23738,7 +29436,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 45,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327
+        ]
     },
     {
         "nombre": "PLAYAS DE GUADALUPE",
@@ -23788,7 +29497,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 43,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            321,
+            674
+        ]
     },
     {
         "nombre": "LOS NEGRITOS",
@@ -23838,7 +29559,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 65,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327
+        ]
     },
     {
         "nombre": "LOS OLIVOS [QUINTA]",
@@ -23888,7 +29620,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 107,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            321
+        ]
     },
     {
         "nombre": "RESIDENCIAL DENALI",
@@ -23938,7 +29681,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 75,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            672
+        ]
     },
     {
         "nombre": "COYOTES",
@@ -23988,7 +29742,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 132,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327
+        ]
     },
     {
         "nombre": "SAN FELIPE [VIÑEDOS]",
@@ -24038,7 +29803,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 124,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            328
+        ]
     },
     {
         "nombre": "LA PERLA",
@@ -24088,7 +29864,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 163,
         "sin_serv_viv": 12,
         "sin_serv_pob": 51,
-        "sin_imss_y_serv_pob": 21
+        "sin_imss_y_serv_pob": 21,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            671
+        ]
     },
     {
         "nombre": "HACIENDA NUEVA",
@@ -24138,7 +29925,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 272,
         "sin_serv_viv": 5,
         "sin_serv_pob": 23,
-        "sin_imss_y_serv_pob": 11
+        "sin_imss_y_serv_pob": 11,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            321
+        ]
     },
     {
         "nombre": "PUNTA DEL CIELO",
@@ -24188,7 +29986,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 272,
         "sin_serv_viv": 5,
         "sin_serv_pob": 23,
-        "sin_imss_y_serv_pob": 11
+        "sin_imss_y_serv_pob": 11,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            321
+        ]
     },
     {
         "nombre": "PUNTA DEL CIELO [FRACCIONAMIENTO RESIDENCIAL]",
@@ -24238,7 +30047,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 199,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            321
+        ]
     },
     {
         "nombre": "SAN IGNACIO",
@@ -24288,7 +30108,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 748,
         "sin_serv_viv": 83,
         "sin_serv_pob": 345,
-        "sin_imss_y_serv_pob": 142
+        "sin_imss_y_serv_pob": 142,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            673,
+            671,
+            672
+        ]
     },
     {
         "nombre": "LA LOMA DE LOS NEGRITOS",
@@ -24338,7 +30171,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 734,
         "sin_serv_viv": 9,
         "sin_serv_pob": 36,
-        "sin_imss_y_serv_pob": 14
+        "sin_imss_y_serv_pob": 14,
+        "distrito_l": 10,
+        "distritos_l": [
+            10
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            327
+        ]
     },
     {
         "nombre": "LOMAS DEL CAMPESTRE",
@@ -24388,7 +30232,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 362,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44,
+            45
+        ]
     },
     {
         "nombre": "CAMPESTRE PRIMERA SECCION",
@@ -24438,7 +30294,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 110,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            2
+        ]
     },
     {
         "nombre": "CALICANTOS II",
@@ -24488,7 +30355,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 224,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            648
+        ]
     },
     {
         "nombre": "LOS ARCOS",
@@ -24538,7 +30416,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 339,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            91,
+            92
+        ]
     },
     {
         "nombre": "BOSQUES DEL PRADO SUR",
@@ -24588,7 +30478,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 536,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            46,
+            48
+        ]
     },
     {
         "nombre": "COLINAS DE SAN IGNACIO",
@@ -24638,7 +30540,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 33,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            4
+        ]
     },
     {
         "nombre": "LA RINCONADA",
@@ -24688,7 +30601,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 111,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            50,
+            51
+        ]
     },
     {
         "nombre": "PRIMO VERDAD",
@@ -24738,7 +30663,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 218,
         "sin_serv_viv": 6,
         "sin_serv_pob": 22,
-        "sin_imss_y_serv_pob": 11
+        "sin_imss_y_serv_pob": 11,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            2
+        ]
     },
     {
         "nombre": "TROJES DEL SOL",
@@ -24788,7 +30724,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 85,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "UGASA",
@@ -24838,7 +30785,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            2,
+            3
+        ]
     },
     {
         "nombre": "MISION DEL CAMPANARIO",
@@ -24888,7 +30847,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 292,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "CENTRO COMERCIAL AGROPECUARIO",
@@ -24938,7 +30908,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 9,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            43
+        ]
     },
     {
         "nombre": "CERRADA DE LA MISION",
@@ -24988,7 +30969,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            648
+        ]
     },
     {
         "nombre": "EJIDO SAN JOSE DE LOS POCITO",
@@ -25038,7 +31030,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 244,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320
+        ]
     },
     {
         "nombre": "LOMAS DE SAN JOSE DE LOS POCITOS",
@@ -25088,7 +31091,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 329,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320
+        ]
     },
     {
         "nombre": "JARDINES DEL CAMPESTRE",
@@ -25138,7 +31152,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 295,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            1
+        ]
     },
     {
         "nombre": "LA HERRADURA",
@@ -25188,7 +31213,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 395,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            1
+        ]
     },
     {
         "nombre": "VALLE REAL",
@@ -25238,7 +31274,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 211,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "TROJES DE ALONSO I",
@@ -25288,7 +31335,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1357,
         "sin_serv_viv": 6,
         "sin_serv_pob": 22,
-        "sin_imss_y_serv_pob": 11
+        "sin_imss_y_serv_pob": 11,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            646,
+            648
+        ]
     },
     {
         "nombre": "COTO SAN XAVIER",
@@ -25338,7 +31397,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 42,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            3
+        ]
     },
     {
         "nombre": "TROJES DE ALONSO II",
@@ -25388,7 +31458,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 13,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            43
+        ]
     },
     {
         "nombre": "FUNDICION",
@@ -25438,7 +31519,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 53,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            3
+        ]
     },
     {
         "nombre": "TROJES DE CRISTAL",
@@ -25488,7 +31580,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 138,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "SANTA FE",
@@ -25538,7 +31641,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 99,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            646
+        ]
     },
     {
         "nombre": "CAMPESTRE SEGUNDA SECCION",
@@ -25588,7 +31702,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 171,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            1
+        ]
     },
     {
         "nombre": "CAMPESTRE CUARTA SECCION",
@@ -25638,7 +31763,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 65,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            2
+        ]
     },
     {
         "nombre": "BALDIO CALICANTOS I",
@@ -25688,7 +31824,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "CALICANTOS III",
@@ -25738,7 +31885,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 39,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "LAS ARBOLEDAS",
@@ -25788,7 +31946,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 777,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            53,
+            52
+        ]
     },
     {
         "nombre": "BOSQUES DEL PRADO NORTE",
@@ -25838,7 +32008,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 406,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            46,
+            47,
+            45
+        ]
     },
     {
         "nombre": "LOS BOSQUES",
@@ -25888,7 +32071,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 613,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            45,
+            46,
+            44
+        ]
     },
     {
         "nombre": "LAS BRISAS",
@@ -25938,7 +32134,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 873,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            11,
+            3,
+            7,
+            12,
+            15
+        ]
     },
     {
         "nombre": "GRANJAS CAMPESTRE",
@@ -25988,7 +32199,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 162,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "LOS CALICANTOS",
@@ -26038,7 +32260,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 124,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "FATIMA",
@@ -26088,7 +32321,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 882,
         "sin_serv_viv": 4,
         "sin_serv_pob": 13,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            47,
+            48,
+            46
+        ]
     },
     {
         "nombre": "LA FUNDICION",
@@ -26138,7 +32384,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 317,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            3,
+            8,
+            4
+        ]
     },
     {
         "nombre": "LAS HADAS",
@@ -26188,7 +32447,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 186,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            91,
+            92
+        ]
     },
     {
         "nombre": "INDEPENDENCIA",
@@ -26238,7 +32509,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 376,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            50
+        ]
     },
     {
         "nombre": "INDUSTRIAL II",
@@ -26288,7 +32570,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            6,
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            92,
+            43
+        ]
     },
     {
         "nombre": "JARDINES DE LA CONCEPCION II",
@@ -26338,7 +32634,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 806,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            47
+        ]
     },
     {
         "nombre": "JARDINES DE LA CONCEPCION I",
@@ -26388,7 +32695,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 260,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "EL PLATEADO",
@@ -26438,7 +32756,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 476,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            43
+        ]
     },
     {
         "nombre": "VILLAS DE LAS TROJES",
@@ -26488,7 +32817,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 39,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "SAN JOSE DEL ARENAL I",
@@ -26538,7 +32878,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1216,
         "sin_serv_viv": 8,
         "sin_serv_pob": 28,
-        "sin_imss_y_serv_pob": 12
+        "sin_imss_y_serv_pob": 12,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            48,
+            49,
+            53
+        ]
     },
     {
         "nombre": "LOS SAUCES",
@@ -26588,7 +32941,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 592,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            4
+        ]
     },
     {
         "nombre": "TROJES DE ORIENTE II",
@@ -26638,7 +33002,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 293,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "VALLE DE LAS TROJES",
@@ -26688,7 +33063,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 191,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "VALLE DEL CAMPESTRE",
@@ -26738,7 +33124,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 230,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "LOS VERGELES",
@@ -26788,7 +33185,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 318,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            1,
+            2
+        ]
     },
     {
         "nombre": "VILLAS DE LA UNIVERSIDAD",
@@ -26838,7 +33247,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 109,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            53
+        ]
     },
     {
         "nombre": "VILLAS DE MONTENEGRO",
@@ -26888,7 +33308,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 32,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "VILLAS DE SAN NICOLAS",
@@ -26938,7 +33369,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 270,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "TROJES DE ALONSO III",
@@ -26988,7 +33430,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 13,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            5,
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            42,
+            80
+        ]
     },
     {
         "nombre": "UNIVERSIDAD AUTONOMA DE AGUASCALIENTES I",
@@ -27038,7 +33494,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            2
+        ]
     },
     {
         "nombre": "AGROPECUARIO",
@@ -27088,7 +33555,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            43
+        ]
     },
     {
         "nombre": "VALLE DEL CAMPANARIO",
@@ -27138,7 +33616,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 63,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647,
+            648
+        ]
     },
     {
         "nombre": "LA ENRAMADA",
@@ -27188,7 +33678,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 132,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            43,
+            42
+        ]
     },
     {
         "nombre": "LAS CAVAS",
@@ -27238,7 +33740,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 189,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            42
+        ]
     },
     {
         "nombre": "MARAVILLAS",
@@ -27288,7 +33801,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 12,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5,
+            6
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2,
+            3
+        ],
+        "secciones": [
+            80,
+            42
+        ]
     },
     {
         "nombre": "CAMPESTRE TERCERA SECCION",
@@ -27338,7 +33865,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 146,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            1
+        ]
     },
     {
         "nombre": "EL PUENTE",
@@ -27388,7 +33926,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 71,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            4
+        ]
     },
     {
         "nombre": "SAN TELMO NORTE",
@@ -27438,7 +33987,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 209,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            646
+        ]
     },
     {
         "nombre": "TROJES DE ORIENTE III",
@@ -27488,7 +34048,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            648
+        ]
     },
     {
         "nombre": "DOMINIUM",
@@ -27538,7 +34109,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 69,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            8
+        ]
     },
     {
         "nombre": "ZONA INDUSTRIAL CALHIDRA",
@@ -27588,7 +34170,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 80,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            91,
+            92
+        ]
     },
     {
         "nombre": "LA GRASA",
@@ -27638,7 +34232,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 213,
         "sin_serv_viv": 3,
         "sin_serv_pob": 9,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            3,
+            2,
+            4
+        ]
     },
     {
         "nombre": "TROJES DE ORIENTE (SUBDIVISION)",
@@ -27688,7 +34295,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "UNIVERSIDAD AUTONOMA DE AGUASCALIENTES II",
@@ -27738,7 +34356,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            2
+        ]
     },
     {
         "nombre": "VALLE DE SANTA TERESA",
@@ -27788,7 +34417,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 25,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "RESIDENCIAL SAN PEDRO",
@@ -27838,7 +34478,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 131,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "LOS POCITOS",
@@ -27888,7 +34539,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1137,
         "sin_serv_viv": 5,
         "sin_serv_pob": 24,
-        "sin_imss_y_serv_pob": 12
+        "sin_imss_y_serv_pob": 12,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320
+        ]
     },
     {
         "nombre": "LAS QUINTAS",
@@ -27938,7 +34600,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 64,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320
+        ]
     },
     {
         "nombre": "CERRADA DEL VALLE",
@@ -27988,7 +34661,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            648
+        ]
     },
     {
         "nombre": "SANTA MARIA",
@@ -28038,7 +34722,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 162,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320
+        ]
     },
     {
         "nombre": "CLUB CAMPESTRE",
@@ -28088,7 +34783,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 77,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            2
+        ]
     },
     {
         "nombre": "EL ROBLE",
@@ -28138,7 +34844,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 55,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            50
+        ]
     },
     {
         "nombre": "VILLA DE LAS TROJES",
@@ -28188,7 +34905,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 72,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "VILLAS DE SAN FRANCISCO",
@@ -28238,7 +34966,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 114,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            43
+        ]
     },
     {
         "nombre": "PALMA REAL",
@@ -28288,7 +35027,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 56,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            3
+        ]
     },
     {
         "nombre": "LA TROJE",
@@ -28338,7 +35088,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 25,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            646
+        ]
     },
     {
         "nombre": "LAS MISIONES",
@@ -28388,7 +35149,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 39,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "TROJES DE ORIENTE I",
@@ -28438,7 +35210,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "PRIVADA BENJAMIN MENDEZ",
@@ -28488,7 +35271,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            3
+        ]
     },
     {
         "nombre": "PALMAS DEL PEDREGAL",
@@ -28538,7 +35332,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 130,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            50
+        ]
     },
     {
         "nombre": "NUEVA RINCONADA",
@@ -28588,7 +35393,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 84,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            50
+        ]
     },
     {
         "nombre": "LA JOYA",
@@ -28638,7 +35454,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 61,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320
+        ]
     },
     {
         "nombre": "TECNOPOLO POCITOS",
@@ -28688,7 +35515,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320
+        ]
     },
     {
         "nombre": "LOS JARALES",
@@ -28738,7 +35576,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "CALICANTOS I",
@@ -28788,7 +35637,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 43,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "VILLAS DEL VERGEL",
@@ -28838,7 +35698,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 13,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            50
+        ]
     },
     {
         "nombre": "RINCONADA DE LOS ALAMOS",
@@ -28888,7 +35759,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            3
+        ]
     },
     {
         "nombre": "CERRADA EL CAMPANARIO I",
@@ -28938,7 +35820,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            3
+        ]
     },
     {
         "nombre": "LINEA DE FUEGO",
@@ -28988,7 +35881,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            4
+        ]
     },
     {
         "nombre": "LA QUERENCIA",
@@ -29038,7 +35942,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 393,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320
+        ]
     },
     {
         "nombre": "CERRADA EL MOLINO",
@@ -29088,7 +36003,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            648
+        ]
     },
     {
         "nombre": "MARSELLA",
@@ -29138,7 +36064,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 13,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "RESIDENCIAL CEDROS",
@@ -29188,7 +36125,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 34,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            646
+        ]
     },
     {
         "nombre": "PUERTO LAS HADAS",
@@ -29238,7 +36186,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 63,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "PULGAS PANDAS SUR",
@@ -29288,7 +36247,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 561,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            47
+        ]
     },
     {
         "nombre": "RINCONADA LOS BOSQUES",
@@ -29338,7 +36308,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 193,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            45
+        ]
     },
     {
         "nombre": "MISION DE SANTIAGO",
@@ -29388,7 +36369,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 10,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "TERZETTO",
@@ -29438,7 +36430,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 59,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "RESIDENCIAL PULGAS PANDAS NORTE",
@@ -29488,7 +36491,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 456,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            47
+        ]
     },
     {
         "nombre": "SAN JOSE DEL ARENAL II",
@@ -29538,7 +36552,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 137,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            50
+        ]
     },
     {
         "nombre": "CENTRO COMERCIAL DISTRIBUIDOR DE BASICOS",
@@ -29588,7 +36613,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            43
+        ]
     },
     {
         "nombre": "RANCHO SAN ANTONIO",
@@ -29638,7 +36674,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 130,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            1
+        ]
     },
     {
         "nombre": "PORTON DE SANTA CLARA",
@@ -29688,7 +36735,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 30,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "PUERTA NAVARRA",
@@ -29738,7 +36796,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 18,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            3
+        ]
     },
     {
         "nombre": "TROJES DE SAN CRISTOBAL II",
@@ -29788,7 +36857,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 90,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            646
+        ]
     },
     {
         "nombre": "ANDREA",
@@ -29838,7 +36918,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 21,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            91
+        ]
     },
     {
         "nombre": "VALLE DEL MEZQUITAL",
@@ -29888,7 +36979,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 11,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            42
+        ]
     },
     {
         "nombre": "CONTADERO",
@@ -29938,7 +37040,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 127,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320
+        ]
     },
     {
         "nombre": "LA PUNTA CAMPESTRE",
@@ -29988,7 +37101,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 122,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320
+        ]
     },
     {
         "nombre": "RINCON ANDALUZ",
@@ -30038,7 +37162,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 171,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320
+        ]
     },
     {
         "nombre": "RINCONADA CUAHUTHEMOC",
@@ -30088,7 +37223,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 66,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            646
+        ]
     },
     {
         "nombre": "MAMPOSTEO",
@@ -30138,7 +37284,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "RAMON ROMO FRANCO",
@@ -30188,7 +37345,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 129,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            18
+        ]
     },
     {
         "nombre": "DIAMANTE",
@@ -30238,7 +37406,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            8
+        ]
     },
     {
         "nombre": "VILLAS DEL CAMPESTRE",
@@ -30288,7 +37467,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 107,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "RISCO",
@@ -30338,7 +37528,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "LA PALOMA",
@@ -30388,7 +37589,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 360,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            648
+        ]
     },
     {
         "nombre": "BARRIO DE SANTIAGO",
@@ -30438,7 +37650,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 49,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            648
+        ]
     },
     {
         "nombre": "PLAZA SAN MARCOS",
@@ -30488,7 +37711,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            10
+        ]
     },
     {
         "nombre": "RESIDENCIAL CAMPESTRE CLUB DE GOLF NORTE",
@@ -30538,7 +37772,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 575,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320
+        ]
     },
     {
         "nombre": "SANTIAGO DE COMPOSTELA",
@@ -30588,7 +37833,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 154,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "RINCONADA TABACHINES",
@@ -30638,7 +37894,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 10,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "LA PLAZUELA",
@@ -30688,7 +37955,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 124,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320
+        ]
     },
     {
         "nombre": "SAN TELMO",
@@ -30738,7 +38016,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 217,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            648
+        ]
     },
     {
         "nombre": "RESIDENCIAL DEL REAL",
@@ -30788,7 +38077,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 36,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            3
+        ]
     },
     {
         "nombre": "SAN CAYETANO",
@@ -30838,7 +38138,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1582,
         "sin_serv_viv": 3,
         "sin_serv_pob": 10,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            9,
+            8,
+            10,
+            3
+        ]
     },
     {
         "nombre": "VILLAS DE SAN ALONSO",
@@ -30888,7 +38202,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            646
+        ]
     },
     {
         "nombre": "CERRADA LA MEZQUITERA",
@@ -30938,7 +38263,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            648
+        ]
     },
     {
         "nombre": "ANTIGUA HACIENDA DE CARDONA",
@@ -30988,7 +38324,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 48,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            44
+        ]
     },
     {
         "nombre": "CERRADA EL CAMPANARIO II",
@@ -31038,7 +38385,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "ANDORA RESIDENCIAL",
@@ -31088,7 +38446,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            647
+        ]
     },
     {
         "nombre": "PRIVILLEGE",
@@ -31138,7 +38507,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 23,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            47
+        ]
     },
     {
         "nombre": "ARROYO EL MOLINO",
@@ -31188,7 +38568,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 374,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            80
+        ]
     },
     {
         "nombre": "TALAMANTES PONCE",
@@ -31238,7 +38629,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 484,
         "sin_serv_viv": 6,
         "sin_serv_pob": 23,
-        "sin_imss_y_serv_pob": 10
+        "sin_imss_y_serv_pob": 10,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            80
+        ]
     },
     {
         "nombre": "LAS TROJES",
@@ -31288,7 +38690,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            637
+        ]
     },
     {
         "nombre": "RESIDENCIAL ALTARIA",
@@ -31338,7 +38751,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 107,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            637
+        ]
     },
     {
         "nombre": "ANDALUZ",
@@ -31388,7 +38812,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 645,
         "sin_serv_viv": 2,
         "sin_serv_pob": 8,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            320
+        ]
     },
     {
         "nombre": "ARROYO DE LA HACIENDA",
@@ -31438,7 +38873,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 44,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 6,
+        "distritos_l": [
+            6
+        ],
+        "distrito_f": 3,
+        "distritos_f": [
+            3
+        ],
+        "secciones": [
+            43,
+            42
+        ]
     },
     {
         "nombre": "ALIANZA FERROCARRILERA",
@@ -31488,7 +38935,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 540,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            88,
+            90
+        ]
     },
     {
         "nombre": "LAS CUMBRES II",
@@ -31538,7 +38997,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1846,
         "sin_serv_viv": 4,
         "sin_serv_pob": 14,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            86
+        ]
     },
     {
         "nombre": "VILLA DE NUESTRA SEÑORA DE LA ASUNCION SECTOR SAN MARCOS",
@@ -31588,7 +39058,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1421,
         "sin_serv_viv": 5,
         "sin_serv_pob": 19,
-        "sin_imss_y_serv_pob": 6
+        "sin_imss_y_serv_pob": 6,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            635,
+            601,
+            614,
+            596
+        ]
     },
     {
         "nombre": "AURRERA CUMBRES",
@@ -31638,7 +39122,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 109,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            86
+        ]
     },
     {
         "nombre": "LIBERTAD",
@@ -31688,7 +39183,23 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1075,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            595,
+            599,
+            607,
+            600,
+            605,
+            606
+        ]
     },
     {
         "nombre": "SOBERANA CONVENCION REVOLUCIONARIA",
@@ -31738,7 +39249,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1312,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            80
+        ]
     },
     {
         "nombre": "POZO BRAVO SUR",
@@ -31788,7 +39310,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 623,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            638
+        ]
     },
     {
         "nombre": "RINCONADA POZO BRAVO",
@@ -31838,7 +39371,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 72,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            605
+        ]
     },
     {
         "nombre": "CONSTITUCION",
@@ -31888,7 +39432,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1911,
         "sin_serv_viv": 5,
         "sin_serv_pob": 20,
-        "sin_imss_y_serv_pob": 8
+        "sin_imss_y_serv_pob": 8,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            80,
+            598,
+            637
+        ]
     },
     {
         "nombre": "PARRAS",
@@ -31938,7 +39495,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 854,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            5,
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            90,
+            639
+        ]
     },
     {
         "nombre": "PENSADORES MEXICANOS",
@@ -31988,7 +39558,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1130,
         "sin_serv_viv": 3,
         "sin_serv_pob": 11,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            86
+        ]
     },
     {
         "nombre": "PINTORES MEXICANOS",
@@ -32038,7 +39619,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1444,
         "sin_serv_viv": 8,
         "sin_serv_pob": 34,
-        "sin_imss_y_serv_pob": 13
+        "sin_imss_y_serv_pob": 13,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            86
+        ]
     },
     {
         "nombre": "CONJUNTO LOS NARANJOS",
@@ -32088,7 +39680,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 307,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            595,
+            600,
+            599
+        ]
     },
     {
         "nombre": "VILLAS DE LA CONVENCION",
@@ -32138,7 +39743,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 140,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            599,
+            600,
+            80
+        ]
     },
     {
         "nombre": "VILLAS DEL COBANO",
@@ -32188,7 +39806,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 181,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            88
+        ]
     },
     {
         "nombre": "BOSQUES DEL PRADO ORIENTE",
@@ -32238,7 +39867,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 435,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            90
+        ]
     },
     {
         "nombre": "LOMAS DE ORIENTE",
@@ -32288,7 +39928,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1283,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            86,
+            85
+        ]
     },
     {
         "nombre": "LOMA DE LA ASUNCION",
@@ -32338,7 +39990,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 122,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            86
+        ]
     },
     {
         "nombre": "VILLA DE NUESTRA SEÑORA DE LA ASUNCION SECTOR ENCINO",
@@ -32388,7 +40051,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1379,
         "sin_serv_viv": 4,
         "sin_serv_pob": 13,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            636,
+            595
+        ]
     },
     {
         "nombre": "EL ROSEDAL",
@@ -32438,7 +40113,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 256,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            638,
+            636
+        ]
     },
     {
         "nombre": "CERRO ALTO",
@@ -32488,7 +40175,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 362,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            86
+        ]
     },
     {
         "nombre": "VILLA DE NUESTRA SEÑORA DE LA ASUNCION SECTOR ALAMEDA",
@@ -32538,7 +40236,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1688,
         "sin_serv_viv": 9,
         "sin_serv_pob": 34,
-        "sin_imss_y_serv_pob": 12
+        "sin_imss_y_serv_pob": 12,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            601,
+            603,
+            602
+        ]
     },
     {
         "nombre": "VILLA TERESA",
@@ -32588,7 +40299,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1320,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            637,
+            639,
+            638
+        ]
     },
     {
         "nombre": "INSTITUTO CUMBRES",
@@ -32638,7 +40362,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            639
+        ]
     },
     {
         "nombre": "SANTA MARGARITA",
@@ -32688,7 +40423,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 64,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            86
+        ]
     },
     {
         "nombre": "SAN JOSE DE POZO BRAVO",
@@ -32738,7 +40484,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 348,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            595,
+            80
+        ]
     },
     {
         "nombre": "POZO BRAVO",
@@ -32788,7 +40546,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 733,
         "sin_serv_viv": 3,
         "sin_serv_pob": 10,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            606,
+            605,
+            607,
+            595
+        ]
     },
     {
         "nombre": "BENITO PALOMINO DENA",
@@ -32838,7 +40610,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 2751,
         "sin_serv_viv": 20,
         "sin_serv_pob": 86,
-        "sin_imss_y_serv_pob": 41
+        "sin_imss_y_serv_pob": 41,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            668,
+            84
+        ]
     },
     {
         "nombre": "VILLA DE NUESTRA SEÑORA DE LA ASUNCION SECTOR ESTACION",
@@ -32888,7 +40672,22 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 3501,
         "sin_serv_viv": 18,
         "sin_serv_pob": 68,
-        "sin_imss_y_serv_pob": 23
+        "sin_imss_y_serv_pob": 23,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            594,
+            597,
+            602,
+            604,
+            603
+        ]
     },
     {
         "nombre": "VILLA DE NUESTRA SEÑORA DE LA ASUNCION SECTOR GUADALUPE",
@@ -32938,7 +40737,23 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 4521,
         "sin_serv_viv": 21,
         "sin_serv_pob": 78,
-        "sin_imss_y_serv_pob": 27
+        "sin_imss_y_serv_pob": 27,
+        "distrito_l": 5,
+        "distritos_l": [
+            5,
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            614,
+            613,
+            611,
+            615,
+            612
+        ]
     },
     {
         "nombre": "BONAFORTUNA",
@@ -32988,7 +40803,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 11,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            638
+        ]
     },
     {
         "nombre": "VILLA ITALIANA",
@@ -33038,7 +40864,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 18,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            638
+        ]
     },
     {
         "nombre": "RINCONADA DEL PUERTECITO",
@@ -33088,7 +40925,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 499,
         "sin_serv_viv": 3,
         "sin_serv_pob": 10,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            596,
+            594
+        ]
     },
     {
         "nombre": "CARTAGENA",
@@ -33138,7 +40987,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1262,
         "sin_serv_viv": 5,
         "sin_serv_pob": 17,
-        "sin_imss_y_serv_pob": 5
+        "sin_imss_y_serv_pob": 5,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            80
+        ]
     },
     {
         "nombre": "LAS PLAZAS [CONDOMINIO]",
@@ -33188,7 +41048,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 665,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            80
+        ]
     },
     {
         "nombre": "MONTEBELLO DELLA STANZA",
@@ -33238,7 +41109,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 865,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            596
+        ]
     },
     {
         "nombre": "VILLA MONTAÑA",
@@ -33288,7 +41170,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 4310,
         "sin_serv_viv": 121,
         "sin_serv_pob": 428,
-        "sin_imss_y_serv_pob": 158
+        "sin_imss_y_serv_pob": 158,
+        "distrito_l": 5,
+        "distritos_l": [
+            5,
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            594,
+            609
+        ]
     },
     {
         "nombre": "SANTA REGINA",
@@ -33338,7 +41233,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 120,
         "sin_serv_viv": 1,
         "sin_serv_pob": 3,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            86
+        ]
     },
     {
         "nombre": "PROYECTO LOMAS DE ORIENTE",
@@ -33388,7 +41294,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            12,
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            86,
+            668
+        ]
     },
     {
         "nombre": "JESUS MARIA",
@@ -33438,7 +41357,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 29,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            80
+        ]
     },
     {
         "nombre": "PREDIO BALDIO",
@@ -33488,7 +41418,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 5,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            12,
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            86,
+            665
+        ]
     },
     {
         "nombre": "PARQUE INDUSTRIAL DEL VALLE DE AGUASCALIENTES (PIVA)",
@@ -33538,7 +41481,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 121,
         "sin_serv_viv": 43,
         "sin_serv_pob": 164,
-        "sin_imss_y_serv_pob": 91
+        "sin_imss_y_serv_pob": 91,
+        "distrito_l": 5,
+        "distritos_l": [
+            5
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            80
+        ]
     },
     {
         "nombre": "EL PUERTECITO",
@@ -33588,7 +41542,23 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1439,
         "sin_serv_viv": 7,
         "sin_serv_pob": 25,
-        "sin_imss_y_serv_pob": 9
+        "sin_imss_y_serv_pob": 9,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            610,
+            609,
+            662,
+            612,
+            664,
+            611
+        ]
     },
     {
         "nombre": "VILLA LOMA DORADA",
@@ -33638,7 +41608,21 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1331,
         "sin_serv_viv": 5,
         "sin_serv_pob": 18,
-        "sin_imss_y_serv_pob": 6
+        "sin_imss_y_serv_pob": 6,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            664,
+            662,
+            665,
+            615
+        ]
     },
     {
         "nombre": "EL GUADALUPANO (SUBDIVISION)",
@@ -33688,7 +41672,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 40,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 13,
+        "distritos_l": [
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            85
+        ]
     },
     {
         "nombre": "LOS LAURELES II",
@@ -33738,7 +41733,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 74,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            617
+        ]
     },
     {
         "nombre": "LOMAS DE BELLAVISTA",
@@ -33788,7 +41794,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 477,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            667
+        ]
     },
     {
         "nombre": "CLAUSTROS LOMA DORADA",
@@ -33838,7 +41855,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 399,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            662
+        ]
     },
     {
         "nombre": "VILLAS DE LA LOMA",
@@ -33888,7 +41916,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 473,
         "sin_serv_viv": 2,
         "sin_serv_pob": 8,
-        "sin_imss_y_serv_pob": 3
+        "sin_imss_y_serv_pob": 3,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            494,
+            667,
+            495
+        ]
     },
     {
         "nombre": "MIRADORES DE SANTA ELENA",
@@ -33938,7 +41979,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 548,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            667,
+            666
+        ]
     },
     {
         "nombre": "NATURALEZA",
@@ -33988,7 +42041,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 201,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            612
+        ]
     },
     {
         "nombre": "BALDIO LAS CUMBRES I",
@@ -34038,7 +42102,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            667
+        ]
     },
     {
         "nombre": "VILLAS DE LAS FUENTES",
@@ -34088,7 +42163,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1475,
         "sin_serv_viv": 5,
         "sin_serv_pob": 18,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            669,
+            670,
+            666
+        ]
     },
     {
         "nombre": "NATURA",
@@ -34138,7 +42226,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1734,
         "sin_serv_viv": 8,
         "sin_serv_pob": 29,
-        "sin_imss_y_serv_pob": 9
+        "sin_imss_y_serv_pob": 9,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            612,
+            611
+        ]
     },
     {
         "nombre": "LA HOJARASCA",
@@ -34188,7 +42288,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 527,
         "sin_serv_viv": 1,
         "sin_serv_pob": 4,
-        "sin_imss_y_serv_pob": 1
+        "sin_imss_y_serv_pob": 1,
+        "distrito_l": 13,
+        "distritos_l": [
+            12,
+            13
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            85,
+            84
+        ]
     },
     {
         "nombre": "LA FLORIDA II",
@@ -34238,7 +42351,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 69,
         "sin_serv_viv": 2,
         "sin_serv_pob": 7,
-        "sin_imss_y_serv_pob": 2
+        "sin_imss_y_serv_pob": 2,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            662
+        ]
     },
     {
         "nombre": "LOMAS DE LAS FUENTES",
@@ -34288,7 +42412,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 0,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            666
+        ]
     },
     {
         "nombre": "VILLAS DE DON ANTONIO",
@@ -34338,7 +42473,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 696,
         "sin_serv_viv": 4,
         "sin_serv_pob": 14,
-        "sin_imss_y_serv_pob": 4
+        "sin_imss_y_serv_pob": 4,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            665,
+            664
+        ]
     },
     {
         "nombre": "VILLA LOMA DORADA II",
@@ -34388,7 +42535,20 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 25,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            665,
+            664,
+            662
+        ]
     },
     {
         "nombre": "LA FLORIDA l",
@@ -34438,7 +42598,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 361,
         "sin_serv_viv": 0,
         "sin_serv_pob": 0,
-        "sin_imss_y_serv_pob": 0
+        "sin_imss_y_serv_pob": 0,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            662
+        ]
     },
     {
         "nombre": "ANEXO BENITO PALOMINO DENA",
@@ -34488,7 +42659,19 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 1328,
         "sin_serv_viv": 38,
         "sin_serv_pob": 168,
-        "sin_imss_y_serv_pob": 101
+        "sin_imss_y_serv_pob": 101,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            665,
+            662
+        ]
     },
     {
         "nombre": "VISTAS DEL VALLE",
@@ -34538,7 +42721,18 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 85,
         "sin_serv_viv": 2,
         "sin_serv_pob": 9,
-        "sin_imss_y_serv_pob": 7
+        "sin_imss_y_serv_pob": 7,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            666
+        ]
     },
     {
         "nombre": "VILLAS DE SANTA TERESITA",
@@ -34588,6 +42782,17 @@ const CENSO_LOCALIDADES = [
         "sin_imss": 741,
         "sin_serv_viv": 4,
         "sin_serv_pob": 18,
-        "sin_imss_y_serv_pob": 12
+        "sin_imss_y_serv_pob": 12,
+        "distrito_l": 12,
+        "distritos_l": [
+            12
+        ],
+        "distrito_f": 2,
+        "distritos_f": [
+            2
+        ],
+        "secciones": [
+            662
+        ]
     }
 ];

@@ -3289,7 +3289,7 @@
   </footer>
 
   <!-- SCRIPTS Y CONTROL -->
-  <script src="assets/js/censo_data.js?v=20261214_censo_carencias"></script>
+  <script src="assets/js/censo_data.js?v=20261214_censo_distritos_v2"></script>
   <script src="assets/js/data.js?v=20261002_infografias_13"></script>
   <script src="assets/js/equipamiento_data.js?v=20261119_v5_solid_lines"></script>
   <script src="assets/js/equipamiento.js?v=20261119_v5_solid_lines"></script>
@@ -5732,7 +5732,123 @@
       if (elInternetPct) elInternetPct.textContent = `${formatPct(d.pct_inter)} Internet`;
     }
 
-    function construirHtmlFichaDelegacionCompleta(nombreDel, d, numColonias) {
+    function construirFilasColoniasFicha(delKeyRaw, filtroDistrito, modoFiltro, textoFiltro) {
+      if (typeof CENSO_LOCALIDADES === 'undefined') return '';
+      const esMun = (!delKeyRaw || delKeyRaw === 'todas');
+      let lista = esMun ? CENSO_LOCALIDADES : CENSO_LOCALIDADES.filter(c => c.delegacion === delKeyRaw);
+
+      if (filtroDistrito && filtroDistrito !== 'todos') {
+        const dlTarget = parseInt(filtroDistrito, 10);
+        lista = lista.filter(c => c.distrito_l === dlTarget || (Array.isArray(c.distritos_l) && c.distritos_l.includes(dlTarget)));
+      }
+      if (modoFiltro === 'sin_servicios') {
+        lista = lista.filter(c => (Number(c.sin_serv_viv) || 0) > 0 || (Number(c.sin_serv_pob) || 0) > 0);
+      }
+      if (textoFiltro && textoFiltro.trim()) {
+        const q = textoFiltro.trim().toLowerCase();
+        lista = lista.filter(c => (c.nombre || '').toLowerCase().includes(q) || (c.delegacion || '').toLowerCase().includes(q));
+      }
+
+      if (modoFiltro === 'sin_servicios') {
+        lista.sort((a, b) => (Number(b.sin_serv_pob) || 0) - (Number(a.sin_serv_pob) || 0) || (Number(b.sin_imss) || 0) - (Number(a.sin_imss) || 0));
+      } else {
+        lista.sort((a, b) => (Number(b.sin_imss_y_serv_pob) || 0) - (Number(a.sin_imss_y_serv_pob) || 0) || (Number(b.sin_imss) || 0) - (Number(a.sin_imss) || 0));
+      }
+
+      if (lista.length === 0) {
+        return `
+          <tr>
+            <td colspan="6" class="px-4 py-6 text-center text-xs text-slate-400">
+              No se encontraron colonias con los criterios seleccionados en esta vista.
+            </td>
+          </tr>
+        `;
+      }
+
+      const maxMostrar = 120;
+      const slice = lista.slice(0, maxMostrar);
+      let html = slice.map(c => {
+        const pob = Number(c.pobtot) || 0;
+        const sinImss = (c.sin_imss !== undefined) ? Number(c.sin_imss) : Math.max(0, pob - (Number(c.pder_imss) || 0));
+        const pctSinImss = pob > 0 ? (sinImss / pob * 100).toFixed(0) : '0';
+        const sinServViv = Number(c.sin_serv_viv) || 0;
+        const sinServPob = Number(c.sin_serv_pob) || 0;
+        const sinImssYServ = Number(c.sin_imss_y_serv_pob) || 0;
+
+        const dls = (Array.isArray(c.distritos_l) && c.distritos_l.length > 0) ? c.distritos_l : (c.distrito_l ? [c.distrito_l] : []);
+        const dfs = (Array.isArray(c.distritos_f) && c.distritos_f.length > 0) ? c.distritos_f : (c.distrito_f ? [c.distrito_f] : []);
+        const secsTxt = (Array.isArray(c.secciones) && c.secciones.length > 0) ? `Sec. ${c.secciones.slice(0, 4).join(', ')}${c.secciones.length > 4 ? '…' : ''}` : '';
+
+        const carenciasTags = [];
+        if ((c.vph_aguafv || 0) > 0) carenciasTags.push(`<span class="px-1.5 py-0.5 rounded bg-sky-50 text-sky-800 border border-sky-200">💧 Agua: ${c.vph_aguafv} viv.</span>`);
+        if ((c.vph_nodren || 0) > 0) carenciasTags.push(`<span class="px-1.5 py-0.5 rounded bg-orange-50 text-orange-800 border border-orange-200">🚰 Drenaje: ${c.vph_nodren} viv.</span>`);
+        if ((c.vph_s_elec || 0) > 0) carenciasTags.push(`<span class="px-1.5 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">⚡ Luz: ${c.vph_s_elec} viv.</span>`);
+
+        return `
+          <tr class="hover:bg-slate-50 transition border-b border-slate-100 text-[11px]">
+            <td class="px-3 py-2.5">
+              <button onclick="abrirFichaColonia('${(c.nombre || '').replace(/'/g, "\\'")}')" class="font-bold text-brand-navy hover:underline text-left cursor-pointer block">${c.nombre}</button>
+              <span class="text-[10px] text-slate-400">${esMun ? c.delegacion + ' &bull; ' : ''}${c.tipo || 'Urbano'}</span>
+            </td>
+            <td class="px-3 py-2.5">
+              <div class="flex flex-wrap gap-1">
+                ${dls.map(dl => `<span class="px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-800 font-bold text-[10px] border border-indigo-200">D.L. ${dl}</span>`).join('')}
+                ${dfs.map(df => `<span class="px-1.5 py-0.5 rounded bg-cyan-50 text-cyan-800 font-bold text-[10px] border border-cyan-200">D.F. ${df}</span>`).join('')}
+              </div>
+              ${secsTxt ? `<span class="text-[9px] text-slate-400 block mt-0.5">${secsTxt}</span>` : ''}
+            </td>
+            <td class="px-3 py-2.5 text-right font-semibold text-slate-700">${formatNum(pob)}</td>
+            <td class="px-3 py-2.5 text-right">
+              <strong class="text-rose-700 font-extrabold block">${formatNum(sinImss)}</strong>
+              <span class="text-[9px] text-slate-400">${pctSinImss}%</span>
+            </td>
+            <td class="px-3 py-2.5 text-right">
+              <strong class="text-amber-900 font-extrabold block">${formatNum(sinServPob)} hab.</strong>
+              <span class="text-[10px] text-amber-700">${formatNum(sinServViv)} viv.</span>
+              ${carenciasTags.length > 0 ? `<div class="flex flex-wrap justify-end gap-1 mt-1 text-[9px]">${carenciasTags.join('')}</div>` : ''}
+            </td>
+            <td class="px-3 py-2.5 text-right">
+              <strong class="text-purple-800 font-extrabold">${formatNum(sinImssYServ)} hab.*</strong>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      if (lista.length > maxMostrar) {
+        html += `
+          <tr>
+            <td colspan="6" class="px-3 py-2 bg-slate-50 text-center text-[10px] text-slate-500 font-medium">
+              Mostrando las primeras ${maxMostrar} colonias de ${lista.length}. Usa el filtro por Distrito Local o el buscador para consultar colonias específicas.
+            </td>
+          </tr>
+        `;
+      }
+      return html;
+    }
+
+    function filtrarColoniasFicha(scopeKey, delKeyRaw) {
+      const selDist = document.getElementById(`fichaFiltroDist_${scopeKey}`);
+      const selModo = document.getElementById(`fichaFiltroModo_${scopeKey}`);
+      const inpTxt = document.getElementById(`fichaFiltroTxt_${scopeKey}`);
+      const tbody = document.getElementById(`fichaTablaBody_${scopeKey}`);
+      if (!tbody) return;
+      const distVal = selDist ? selDist.value : 'todos';
+      const modoVal = selModo ? selModo.value : 'sin_servicios';
+      const txtVal = inpTxt ? inpTxt.value : '';
+      tbody.innerHTML = construirFilasColoniasFicha(delKeyRaw, distVal, modoVal, txtVal);
+    }
+
+    function seleccionarDistritoEnFicha(scopeKey, delKeyRaw, dlVal) {
+      const selDist = document.getElementById(`fichaFiltroDist_${scopeKey}`);
+      if (selDist) {
+        selDist.value = String(dlVal);
+        filtrarColoniasFicha(scopeKey, delKeyRaw);
+      }
+    }
+
+    function construirHtmlFichaDelegacionCompleta(nombreDel, d, numColonias, scopeKey, delKeyRaw) {
+      const scope = scopeKey || 'modal';
+      const rawKey = (delKeyRaw !== undefined) ? delKeyRaw : 'todas';
       const pob = Number(d.pobtot) || 0;
       const imss = Number(d.pder_imss) || 0;
       const iste = Number(d.pder_iste) || 0;
@@ -5767,6 +5883,35 @@
       const pctMas = pob > 0 ? (Number(d.pobmas) / pob * 100).toFixed(1) : '0.0';
       const pctOcup = Number(d.pea) > 0 ? (Number(d.pocupada) / Number(d.pea) * 100).toFixed(1) : '0.0';
       const pctInter = Number(d.vivpar_hab) > 0 ? (Number(d.vph_inter) / Number(d.vivpar_hab) * 100).toFixed(1) : '0.0';
+
+      // Agrupar colonias por Distrito Local dentro de la delegación/municipio
+      const esMun = (!rawKey || rawKey === 'todas');
+      const colsDeDel = (typeof CENSO_LOCALIDADES !== 'undefined')
+        ? (esMun ? CENSO_LOCALIDADES : CENSO_LOCALIDADES.filter(c => c.delegacion === rawKey))
+        : [];
+      const distMap = {};
+      colsDeDel.forEach(c => {
+        const dl = c.distrito_l || 'N/D';
+        if (!distMap[dl]) {
+          distMap[dl] = { dl, dfs: new Set(), cols: 0, pob: 0, sinImss: 0, sinServViv: 0, sinServPob: 0, sinImssYServ: 0, aguaViv: 0, drenViv: 0, luzViv: 0 };
+        }
+        const entry = distMap[dl];
+        if (c.distrito_f) entry.dfs.add(c.distrito_f);
+        entry.cols += 1;
+        entry.pob += (Number(c.pobtot) || 0);
+        entry.sinImss += (c.sin_imss !== undefined ? Number(c.sin_imss) : Math.max(0, (Number(c.pobtot) || 0) - (Number(c.pder_imss) || 0)));
+        entry.sinServViv += (Number(c.sin_serv_viv) || 0);
+        entry.sinServPob += (Number(c.sin_serv_pob) || 0);
+        entry.sinImssYServ += (Number(c.sin_imss_y_serv_pob) || 0);
+        entry.aguaViv += (Number(c.vph_aguafv) || 0);
+        entry.drenViv += (Number(c.vph_nodren) || 0);
+        entry.luzViv += (Number(c.vph_s_elec) || 0);
+      });
+      const distList = Object.values(distMap).sort((a, b) => (Number(a.dl) || 999) - (Number(b.dl) || 999));
+      const allDlsDel = (Array.isArray(d.distritos_l) && d.distritos_l.length > 0) ? d.distritos_l : distList.map(x => x.dl).filter(x => x !== 'N/D');
+      const allDfsDel = (Array.isArray(d.distritos_f) && d.distritos_f.length > 0) ? d.distritos_f : [];
+      const colsConCarenciaCount = colsDeDel.filter(c => (Number(c.sin_serv_viv) || 0) > 0 || (Number(c.sin_serv_pob) || 0) > 0).length;
+      const escapedRawKey = String(rawKey).replace(/'/g, "\\'");
 
       return `
         <div class="space-y-4">
@@ -5878,7 +6023,99 @@
             </p>
           </div>
 
-          <!-- Bloque 3: Demografía, Empleo y Conectividad -->
+          <!-- Bloque 3: Desglose Exacto por Distritos y Colonias -->
+          <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+                <i data-lucide="map-pinned" class="w-4 h-4 text-indigo-600"></i>
+                <span>Desglose Territorial Exacto: Distritos y Colonias con Carencias</span>
+              </h4>
+              <div class="flex flex-wrap items-center gap-1.5 text-[10px]">
+                ${allDlsDel.map(dl => `<span class="px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-900 font-bold border border-indigo-200">Distrito Local ${dl}</span>`).join('')}
+                ${allDfsDel.map(df => `<span class="px-2 py-0.5 rounded-full bg-cyan-100 text-cyan-900 font-bold border border-cyan-200">Dist. Federal ${df}</span>`).join('')}
+              </div>
+            </div>
+
+            <!-- Tabla por Distrito dentro de la Delegación -->
+            <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+              <div class="px-3 py-2 bg-slate-100/80 border-b border-slate-200 flex items-center justify-between text-[11px] font-bold text-slate-700">
+                <span>Resumen por Distrito Local dentro de ${esMun ? 'el Municipio' : 'la Delegación'}</span>
+                <span class="text-[10px] font-medium text-slate-500">Haz clic en un distrito para filtrar sus colonias</span>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="min-w-full text-left text-[11px]">
+                  <thead class="bg-slate-50 text-[10px] uppercase font-bold text-slate-500 border-b border-slate-200">
+                    <tr>
+                      <th class="px-3 py-2">Distrito Local / Federal</th>
+                      <th class="px-3 py-2 text-right">Colonias</th>
+                      <th class="px-3 py-2 text-right">Población</th>
+                      <th class="px-3 py-2 text-right">Sin IMSS</th>
+                      <th class="px-3 py-2 text-right">Sin Serv. Básicos</th>
+                      <th class="px-3 py-2 text-right">Sin IMSS y Serv.*</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-100">
+                    ${distList.map(dl => {
+                      const pctIm = dl.pob > 0 ? (dl.sinImss / dl.pob * 100).toFixed(1) : '0.0';
+                      const dfsStr = Array.from(dl.dfs).sort((a,b) => a-b).map(df => `D.F. ${df}`).join(', ');
+                      return `
+                        <tr onclick="seleccionarDistritoEnFicha('${scope}', '${escapedRawKey}', '${dl.dl}')" class="hover:bg-indigo-50/60 transition cursor-pointer">
+                          <td class="px-3 py-2 font-bold text-indigo-900">
+                            <span>Distrito Local ${dl.dl}</span>
+                            ${dfsStr ? `<span class="ml-1.5 text-[9px] px-1.5 py-0.5 rounded bg-cyan-50 text-cyan-800 border border-cyan-200 font-bold">${dfsStr}</span>` : ''}
+                          </td>
+                          <td class="px-3 py-2 text-right text-slate-600 font-semibold">${dl.cols}</td>
+                          <td class="px-3 py-2 text-right text-slate-700 font-semibold">${formatNum(dl.pob)}</td>
+                          <td class="px-3 py-2 text-right text-rose-700 font-bold">${formatNum(dl.sinImss)} <span class="text-[9px] text-slate-400">(${pctIm}%)</span></td>
+                          <td class="px-3 py-2 text-right text-amber-900 font-extrabold">${formatNum(dl.sinServPob)} hab. <span class="text-[9px] font-normal text-amber-700">(${formatNum(dl.sinServViv)} viv.)</span></td>
+                          <td class="px-3 py-2 text-right text-purple-800 font-extrabold">${formatNum(dl.sinImssYServ)} hab.</td>
+                        </tr>
+                      `;
+                    }).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Tabla exacta por Colonia y Distrito -->
+            <div class="bg-white rounded-xl border border-slate-200 overflow-hidden space-y-0">
+              <div class="p-3 bg-slate-100/70 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div class="text-[11px] font-bold text-slate-800">
+                  Colonias y Localidades Exactas <span class="text-amber-800">(${colsConCarenciaCount} con carencia de servicios básicos)</span>
+                </div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <select id="fichaFiltroModo_${scope}" onchange="filtrarColoniasFicha('${scope}', '${escapedRawKey}')" class="px-2 py-1 bg-white border border-slate-300 rounded-lg text-[11px] font-bold text-slate-700">
+                    <option value="sin_servicios" ${colsConCarenciaCount > 0 ? 'selected' : ''}>Solo con carencia de serv. básicos (${colsConCarenciaCount})</option>
+                    <option value="todas" ${colsConCarenciaCount === 0 ? 'selected' : ''}>Todas las colonias (Sin IMSS y Serv.) (${colsDeDel.length})</option>
+                  </select>
+                  <select id="fichaFiltroDist_${scope}" onchange="filtrarColoniasFicha('${scope}', '${escapedRawKey}')" class="px-2 py-1 bg-white border border-slate-300 rounded-lg text-[11px] font-bold text-indigo-800">
+                    <option value="todos">Todos los distritos</option>
+                    ${distList.map(dl => `<option value="${dl.dl}">Distrito Local ${dl.dl}</option>`).join('')}
+                  </select>
+                  <input id="fichaFiltroTxt_${scope}" type="text" oninput="filtrarColoniasFicha('${scope}', '${escapedRawKey}')" placeholder="Buscar colonia..." class="px-2.5 py-1 bg-white border border-slate-300 rounded-lg text-[11px] text-slate-700 w-36" />
+                </div>
+              </div>
+              <div class="overflow-x-auto max-h-[320px] overflow-y-auto">
+                <table class="min-w-full text-left">
+                  <thead class="bg-slate-50 text-[10px] uppercase font-bold text-slate-500 border-b border-slate-200 sticky top-0 z-10">
+                    <tr>
+                      <th class="px-3 py-2">Colonia / Localidad</th>
+                      <th class="px-3 py-2">Distrito(s) y Sección</th>
+                      <th class="px-3 py-2 text-right">Población</th>
+                      <th class="px-3 py-2 text-right">Sin IMSS</th>
+                      <th class="px-3 py-2 text-right">Sin Servicios Básicos</th>
+                      <th class="px-3 py-2 text-right">Sin IMSS y Serv.*</th>
+                    </tr>
+                  </thead>
+                  <tbody id="fichaTablaBody_${scope}">
+                    ${construirFilasColoniasFicha(rawKey, 'todos', colsConCarenciaCount > 0 ? 'sin_servicios' : 'todas', '')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bloque 4: Demografía, Empleo y Conectividad -->
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-2.5">
               <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
@@ -5974,7 +6211,7 @@
             </div>
           </div>
           ${pillsHtml}
-          ${construirHtmlFichaDelegacionCompleta(delKey, dObj, countCol)}
+          ${construirHtmlFichaDelegacionCompleta(delKey, dObj, countCol, 'inline', delKey)}
         `;
       } else {
         const cardsHtml = delegacionesNombres.map(dn => {
@@ -5989,6 +6226,12 @@
           const countCol = (typeof CENSO_LOCALIDADES !== 'undefined')
             ? CENSO_LOCALIDADES.filter(c => c.delegacion === dn).length
             : 0;
+          const dlBadges = (Array.isArray(d.distritos_l) && d.distritos_l.length > 0)
+            ? `D.L. ${d.distritos_l.join(', ')}`
+            : '';
+          const dfBadges = (Array.isArray(d.distritos_f) && d.distritos_f.length > 0)
+            ? `D.F. ${d.distritos_f.join(', ')}`
+            : '';
 
           return `
             <div class="bg-slate-50/70 hover:bg-white rounded-2xl border border-slate-200 hover:border-brand-cyan/60 p-4 transition shadow-xs hover:shadow-md flex flex-col justify-between space-y-3">
@@ -5997,6 +6240,7 @@
                   <div>
                     <h4 class="font-extrabold text-sm text-brand-navy leading-tight">${dn}</h4>
                     <span class="text-[10px] text-slate-500 font-medium">${formatNum(pob)} hab. &bull; ${countCol} col.</span>
+                    ${dlBadges ? `<div class="text-[9px] font-bold text-indigo-700 mt-0.5">${dlBadges}${dfBadges ? ' &bull; ' + dfBadges : ''}</div>` : ''}
                   </div>
                   <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-100/80 text-brand-navy shrink-0">${formatNum(d.vivpar_hab)} viv.</span>
                 </div>
@@ -6076,7 +6320,7 @@
 
       if (elNom) elNom.textContent = titulo;
       if (elCnt) elCnt.textContent = `${numCol} colonias / localidades • INEGI 2020`;
-      elBody.innerHTML = construirHtmlFichaDelegacionCompleta(titulo, dObj, numCol);
+      elBody.innerHTML = construirHtmlFichaDelegacionCompleta(titulo, dObj, numCol, 'modal', esMun ? 'todas' : delKey);
 
       modal.style.display = 'flex';
       modal.classList.remove('hidden');
@@ -6315,7 +6559,8 @@
               </span>
             </td>
             <td class="px-4 py-3 text-slate-600 font-medium">
-              ${item.delegacion}
+              <div>${item.delegacion}</div>
+              ${item.distrito_l ? `<div class="text-[10px] text-indigo-700 font-bold">D.L. ${(Array.isArray(item.distritos_l) && item.distritos_l.length ? item.distritos_l.join(', ') : item.distrito_l)}${item.distrito_f ? ' &bull; D.F. ' + item.distrito_f : ''}</div>` : ''}
             </td>
             <td class="px-3 py-3 text-center">
               <span class="inline-block px-2 py-0.5 rounded-full text-[10px] font-bold ${esUrbano ? 'bg-cyan-50 text-cyan-700 border border-cyan-200' : 'bg-emerald-50 text-emerald-700 border border-emerald-200'}">
@@ -6408,7 +6653,12 @@
       const elCuerpo = document.getElementById('modalFichaCuerpo');
 
       if (elNom) elNom.textContent = col.nombre;
-      if (elDel) elDel.textContent = `Delegación: ${col.delegacion}`;
+      const dlsCol = (Array.isArray(col.distritos_l) && col.distritos_l.length > 0) ? col.distritos_l.join(', ') : (col.distrito_l || '');
+      const dfsCol = (Array.isArray(col.distritos_f) && col.distritos_f.length > 0) ? col.distritos_f.join(', ') : (col.distrito_f || '');
+      const secsCol = (Array.isArray(col.secciones) && col.secciones.length > 0) ? col.secciones.join(', ') : '';
+      if (elDel) {
+        elDel.textContent = `Delegación: ${col.delegacion}${dlsCol ? ' • D.L. ' + dlsCol : ''}${dfsCol ? ' • D.F. ' + dfsCol : ''}${secsCol ? ' (Sec. ' + secsCol + ')' : ''}`;
+      }
       if (elTipo) {
         elTipo.textContent = col.tipo || 'Urbano';
         elTipo.className = (col.tipo || 'Urbano').toLowerCase() === 'urbano'
@@ -6633,7 +6883,7 @@
       }
 
       const headers = [
-        "Colonia_Localidad", "Delegacion", "Tipo_Territorio",
+        "Colonia_Localidad", "Delegacion", "Distrito_Local", "Distritos_Locales", "Distrito_Federal", "Secciones_Electorales", "Tipo_Territorio",
         "Población_Total", "Mujeres", "Hombres",
         "Pob_0a14", "Pob_15a64", "Pob_65mas",
         "PEA", "Población_Ocupada", "Población_Desocupada",
@@ -6645,6 +6895,10 @@
       const rows = items.map(c => [
         `"${(c.nombre || '').replace(/"/g, '""')}"`,
         `"${(c.delegacion || '').replace(/"/g, '""')}"`,
+        c.distrito_l || '',
+        `"${Array.isArray(c.distritos_l) ? c.distritos_l.join(';') : (c.distrito_l || '')}"`,
+        c.distrito_f || '',
+        `"${Array.isArray(c.secciones) ? c.secciones.join(';') : ''}"`,
         `"${(c.tipo || 'Urbano').replace(/"/g, '""')}"`,
         c.pobtot || 0,
         c.pobfem || 0,
@@ -7089,6 +7343,8 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
     window.cerrarFichaColonia = cerrarFichaColonia;
     window.abrirFichaDelegacion = abrirFichaDelegacion;
     window.cerrarFichaDelegacion = cerrarFichaDelegacion;
+    window.filtrarColoniasFicha = filtrarColoniasFicha;
+    window.seleccionarDistritoEnFicha = seleccionarDistritoEnFicha;
     window.exportarCensoCSV = exportarCensoCSV;
     window.ejecutarBusqueda = ejecutarBusqueda;
     window.abrirModalInfografia = abrirModalInfografia;
