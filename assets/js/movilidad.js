@@ -96,8 +96,66 @@ window.MovilidadApp = {
     return String(texto).replace(/\b(Ruta\s+[A-Za-z0-9]+(?:\s+[A-Za-z0-9]+)?)\b/gi, '<b class="text-red-600 font-black" style="color: #dc2626 !important; font-weight: 900 !important;">$1</b>');
   },
 
+  // Ruta de imagen miniatura según modalidad de transporte
+  obtenerImagenModalidad(tipo) {
+    if (tipo === 'yovoy') return 'assets/img/movilidad/parada_yovoy.jpg';
+    if (tipo === 'combi') return 'assets/img/movilidad/ruta_combi.jpg';
+    if (tipo === 'ciclovia') return 'assets/img/movilidad/ciclovia.jpg';
+    return '';
+  },
+
+  // Construye URL de Google Maps para trazar ruta caminando desde origen (si existe) hasta destino
+  construirUrlGoogleMaps(destLat, destLng, origenCoords = null) {
+    if (destLat == null || destLng == null || isNaN(destLat) || isNaN(destLng)) return '#';
+    const dLat = Number(destLat).toFixed(6);
+    const dLng = Number(destLng).toFixed(6);
+    if (Array.isArray(origenCoords) && origenCoords.length >= 2 && origenCoords[0] != null && origenCoords[1] != null) {
+      const oLat = Number(origenCoords[0]).toFixed(6);
+      const oLng = Number(origenCoords[1]).toFixed(6);
+      return `https://www.google.com/maps/dir/?api=1&origin=${oLat},${oLng}&destination=${dLat},${dLng}&travelmode=walking`;
+    }
+    return `https://www.google.com/maps/dir/?api=1&destination=${dLat},${dLng}&travelmode=walking`;
+  },
+
+  // Banner visual con imagen pequeña para popups de movilidad
+  crearBannerImagenPopup(tipo, etiqueta, badgeTexto = '', colorClass = 'bg-sky-600') {
+    const src = this.obtenerImagenModalidad(tipo);
+    if (!src) return '';
+    return `
+      <div class="relative w-full h-24 rounded-xl overflow-hidden border border-slate-200 shadow-xs bg-slate-100">
+        <img src="${src}" alt="${etiqueta}" class="w-full h-full object-cover" loading="lazy" />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent"></div>
+        <div class="absolute bottom-1.5 left-2 right-2 flex items-center justify-between gap-1.5">
+          <span class="text-[10px] font-black text-white drop-shadow truncate">${etiqueta}</span>
+          ${badgeTexto ? `<span class="px-1.5 py-0.5 rounded-full ${colorClass} text-white text-[9px] font-black shrink-0 shadow">${badgeTexto}</span>` : ''}
+        </div>
+      </div>
+    `;
+  },
+
+  // Botón directo a indicaciones en Google Maps para popups
+  crearBotonGoogleMapsPopup(destLat, destLng, origenCoords = null, tema = 'sky') {
+    const url = this.construirUrlGoogleMaps(destLat, destLng, origenCoords);
+    if (url === '#') return '';
+    const estilos = {
+      sky: 'bg-sky-600 hover:bg-sky-700',
+      amber: 'bg-amber-600 hover:bg-amber-700',
+      emerald: 'bg-emerald-600 hover:bg-emerald-700',
+      lime: 'bg-lime-600 hover:bg-lime-700'
+    };
+    const cls = estilos[tema] || estilos.sky;
+    return `
+      <a href="${url}" target="_blank" rel="noopener noreferrer"
+         class="w-full py-1.5 px-2.5 rounded-lg ${cls} font-bold text-[11px] flex items-center justify-center gap-1.5 shadow-xs transition"
+         style="color:#ffffff !important; text-decoration:none !important;">
+        <span>🗺️</span>
+        <span>Cómo llegar en Google Maps</span>
+      </a>
+    `;
+  },
+
   // Genera popup enriquecido para Paradas de Combis con desglose de destinos
-  crearPopupHtmlParadaCombi(s) {
+  crearPopupHtmlParadaCombi(s, origenCoords = null, distFmt = null) {
     const rutasCards = (s.rutas || []).map(r => {
       const destino = this.obtenerDestinoCombi(r);
       const arrowDest = destino.replace(/\s*-\s*/g, ' <span class="text-amber-500 font-bold">➔</span> ');
@@ -114,8 +172,11 @@ window.MovilidadApp = {
       `;
     }).join('');
 
+    const badgeDist = distFmt && distFmt.distStr ? `${distFmt.distStr} · ~${distFmt.tiempoMin} min` : '';
+
     return `
       <div class="p-2.5 font-sans min-w-[280px] max-w-[340px] space-y-2">
+        ${this.crearBannerImagenPopup('combi', 'Parada / Ruta de Combi', badgeDist, 'bg-amber-500')}
         <div class="flex items-center justify-between gap-2 border-b border-amber-200 pb-1.5">
           <span class="text-xs font-black text-amber-800 uppercase tracking-wider flex items-center gap-1.5">
             <span>🚏 Parada de Combi #${s.id}</span>
@@ -125,13 +186,15 @@ window.MovilidadApp = {
           </span>
         </div>
         <div class="text-[11px] text-slate-700 font-semibold">${this.formatearNombreParada(s.nombre)}</div>
+        ${distFmt ? `<div class="text-[11px] text-amber-800 bg-amber-50 px-2 py-1 rounded-lg border border-amber-200/80">🚶 A <b>${distFmt.distStr}</b> (~${distFmt.tiempoMin} min caminando)</div>` : ''}
         <div class="space-y-1.5 pt-1">
           <span class="text-[10px] font-black text-slate-500 uppercase tracking-wider block">¿Para dónde van estas combis? (Destinos):</span>
-          <div class="space-y-1.5 max-h-56 overflow-y-auto pr-1">
+          <div class="space-y-1.5 max-h-48 overflow-y-auto pr-1">
             ${rutasCards || '<span class="text-xs text-slate-400">Ruta foránea</span>'}
           </div>
         </div>
-        <div class="pt-1 text-center border-t border-slate-100">
+        <div class="pt-1.5 space-y-1.5 border-t border-slate-100">
+          ${this.crearBotonGoogleMapsPopup(s.lat, s.lng, origenCoords, 'amber')}
           <button onclick="MovilidadApp.calcularTransporteMasCercano(${s.lat}, ${s.lng}, 'Parada Combi #${s.id}')" class="w-full py-1 text-center text-[10px] text-amber-700 hover:text-amber-900 font-bold bg-amber-50 hover:bg-amber-100 rounded-lg border border-amber-200 transition cursor-pointer">
             📍 Calcular transporte más cercano desde aquí
           </button>
@@ -141,7 +204,7 @@ window.MovilidadApp = {
   },
 
   // Genera popup enriquecido para Paradas de Autobús YoVoy con desglose de destinos
-  crearPopupHtmlParadaYoVoy(s) {
+  crearPopupHtmlParadaYoVoy(s, origenCoords = null, distFmt = null) {
     const rutasCards = (s.rutas || []).map(r => {
       const destino = this.obtenerDestinoYoVoy(r);
       const arrowDest = destino.replace(/\s*-\s*/g, ' <span class="text-sky-500 font-bold">➔</span> ');
@@ -158,8 +221,11 @@ window.MovilidadApp = {
       `;
     }).join('');
 
+    const badgeDist = distFmt && distFmt.distStr ? `${distFmt.distStr} · ~${distFmt.tiempoMin} min` : '';
+
     return `
       <div class="p-2.5 font-sans min-w-[280px] max-w-[340px] space-y-2">
+        ${this.crearBannerImagenPopup('yovoy', 'Parada Autobús YoVoy', badgeDist, 'bg-sky-600')}
         <div class="flex items-center justify-between gap-2 border-b border-sky-200 pb-1.5">
           <span class="text-xs font-black text-sky-800 uppercase tracking-wider flex items-center gap-1.5">
             <span>🚏 Parada YoVoy #${s.id}</span>
@@ -169,13 +235,15 @@ window.MovilidadApp = {
           </span>
         </div>
         <div class="text-[11px] text-slate-700 font-semibold">${this.formatearNombreParada(s.nombre)}</div>
+        ${distFmt ? `<div class="text-[11px] text-sky-800 bg-sky-50 px-2 py-1 rounded-lg border border-sky-200/80">🚶 A <b>${distFmt.distStr}</b> (~${distFmt.tiempoMin} min caminando)</div>` : ''}
         <div class="space-y-1.5 pt-1">
           <span class="text-[10px] font-black text-slate-500 uppercase tracking-wider block">¿Para dónde van estos autobuses? (Destinos):</span>
-          <div class="space-y-1.5 max-h-56 overflow-y-auto pr-1">
+          <div class="space-y-1.5 max-h-48 overflow-y-auto pr-1">
             ${rutasCards || '<span class="text-xs text-slate-400">Ruta urbana</span>'}
           </div>
         </div>
-        <div class="pt-1 text-center border-t border-slate-100">
+        <div class="pt-1.5 space-y-1.5 border-t border-slate-100">
+          ${this.crearBotonGoogleMapsPopup(s.lat, s.lng, origenCoords, 'sky')}
           <button onclick="MovilidadApp.calcularTransporteMasCercano(${s.lat}, ${s.lng}, 'Parada YoVoy #${s.id}')" class="w-full py-1 text-center text-[10px] text-sky-700 hover:text-sky-900 font-bold bg-sky-50 hover:bg-sky-100 rounded-lg border border-sky-200 transition cursor-pointer">
             📍 Calcular transporte más cercano desde aquí
           </button>
@@ -296,18 +364,20 @@ window.MovilidadApp = {
           dashArray: c.tipo && c.tipo.toLowerCase().includes('compartida') ? '6,6' : null
         });
 
-        poly.bindPopup(`
-          <div class="p-2 space-y-1.5 font-sans min-w-[200px]">
-            <div class="flex items-center gap-1.5 text-emerald-700 font-bold text-xs uppercase tracking-wider">
-              <span>🚲 Ciclovía Municipal</span>
+        poly.bindPopup((layer) => {
+          const ctr = layer.getBounds().getCenter();
+          return `
+            <div class="p-2 space-y-2 font-sans min-w-[240px]">
+              ${this.crearBannerImagenPopup('ciclovia', '🚲 Ciclovía Municipal', c.tipo || 'Vía Ciclista', 'bg-emerald-600')}
+              <h4 class="font-bold text-slate-800 text-sm leading-snug">${c.nombre}</h4>
+              <div class="text-[11px] text-slate-600 space-y-0.5">
+                <div><span class="font-semibold text-slate-700">Tipo:</span> ${c.tipo || 'Vía Ciclista'}</div>
+                <div><span class="font-semibold text-slate-700">Longitud:</span> ${c.longitud_km ? c.longitud_km.toFixed(2) + ' km' : 'N/D'}</div>
+              </div>
+              ${this.crearBotonGoogleMapsPopup(ctr.lat, ctr.lng, this.ubicacionActual, 'emerald')}
             </div>
-            <h4 class="font-bold text-slate-800 text-sm leading-snug">${c.nombre}</h4>
-            <div class="text-[11px] text-slate-600 space-y-0.5">
-              <div><span class="font-semibold text-slate-700">Tipo:</span> ${c.tipo || 'Vía Ciclista'}</div>
-              <div><span class="font-semibold text-slate-700">Longitud:</span> ${c.longitud_km ? c.longitud_km.toFixed(2) + ' km' : 'N/D'}</div>
-            </div>
-          </div>
-        `);
+          `;
+        });
         poly.addTo(this.capaCiclovias);
       });
     }
@@ -322,17 +392,16 @@ window.MovilidadApp = {
           opacity: 0.75
         });
 
-        poly.bindPopup(`
-          <div class="p-2 space-y-1.5 font-sans min-w-[220px]">
-            <div class="flex items-center gap-1.5 text-sky-700 font-bold text-xs uppercase tracking-wider">
-              <span>🚌 Autobús Urbano YoVoy</span>
+        poly.bindPopup((layer) => {
+          const ctr = layer.getBounds().getCenter();
+          return `
+            <div class="p-2 space-y-2 font-sans min-w-[240px]">
+              ${this.crearBannerImagenPopup('yovoy', '🚌 Autobús Urbano YoVoy', 'Ruta Urbana', 'bg-sky-600')}
+              <h4 class="font-bold text-slate-800 text-sm leading-snug">${y.nombre}</h4>
+              ${this.crearBotonGoogleMapsPopup(ctr.lat, ctr.lng, this.ubicacionActual, 'sky')}
             </div>
-            <h4 class="font-bold text-slate-800 text-sm leading-snug">${y.nombre}</h4>
-            <div class="text-[11px] text-slate-600">
-              <span class="inline-block px-2 py-0.5 rounded bg-sky-100 text-sky-800 font-semibold mt-1">Ruta Urbana YoVoy</span>
-            </div>
-          </div>
-        `);
+          `;
+        });
         poly.addTo(this.capaYoVoy);
       });
     }
@@ -347,17 +416,19 @@ window.MovilidadApp = {
           opacity: 0.8
         });
 
-        poly.bindPopup(`
-          <div class="p-2 space-y-1.5 font-sans min-w-[220px]">
-            <div class="flex items-center gap-1.5 text-amber-700 font-bold text-xs uppercase tracking-wider">
-              <span>🚐 Combi / Transporte Colectivo</span>
+        poly.bindPopup((layer) => {
+          const ctr = layer.getBounds().getCenter();
+          return `
+            <div class="p-2 space-y-2 font-sans min-w-[240px]">
+              ${this.crearBannerImagenPopup('combi', '🚐 Transporte Colectivo', 'Ruta ' + cb.ruta, 'bg-amber-500')}
+              <h4 class="font-bold text-slate-800 text-sm leading-snug">Ruta ${cb.ruta}</h4>
+              <div class="text-[11px] text-slate-600 space-y-0.5">
+                <div><span class="font-semibold text-slate-700">Recorrido:</span> ${cb.traslado}</div>
+              </div>
+              ${this.crearBotonGoogleMapsPopup(ctr.lat, ctr.lng, this.ubicacionActual, 'amber')}
             </div>
-            <h4 class="font-bold text-slate-800 text-sm leading-snug">Ruta ${cb.ruta}</h4>
-            <div class="text-[11px] text-slate-600 space-y-0.5">
-              <div><span class="font-semibold text-slate-700">Recorrido:</span> ${cb.traslado}</div>
-            </div>
-          </div>
-        `);
+          `;
+        });
         poly.addTo(this.capaCombis);
       });
     }
@@ -717,6 +788,9 @@ window.MovilidadApp = {
       return { distStr, tiempoMin };
     };
 
+    const yFmt = fmt(paradaCamionRes.distanciaMetros);
+    const cbFmt = fmt(paradaCombiRes.distanciaMetros);
+    const cFmt = fmt(cicloviaRes.distanciaMetros);
     const pFmt = fmt(parqueRes.distanciaMetros);
 
     // Limpiar capa de cercanía previa
@@ -746,40 +820,60 @@ window.MovilidadApp = {
     const btnBorrar = document.getElementById('btnBorrarPuntoMov');
     if (btnBorrar) btnBorrar.classList.remove('hidden');
 
+    const yovoyUrl = paradaCamionRes.coords ? this.construirUrlGoogleMaps(paradaCamionRes.coords[0], paradaCamionRes.coords[1], [lat, lng]) : '#';
+    const combiUrl = paradaCombiRes.coords ? this.construirUrlGoogleMaps(paradaCombiRes.coords[0], paradaCombiRes.coords[1], [lat, lng]) : '#';
+    const cicloUrl = cicloviaRes.puntoMasCercano ? this.construirUrlGoogleMaps(cicloviaRes.puntoMasCercano[0], cicloviaRes.puntoMasCercano[1], [lat, lng]) : '#';
+    const parqueUrl = parqueRes.coords ? this.construirUrlGoogleMaps(parqueRes.coords[0], parqueRes.coords[1], [lat, lng]) : '#';
+
     this.marcadorUsuario.bindPopup(`
-      <div class="p-2.5 font-sans min-w-[270px] space-y-2">
+      <div class="p-2.5 font-sans min-w-[300px] max-w-[340px] space-y-2">
         <div class="flex items-center justify-between border-b border-cyan-200 pb-1">
           <span class="font-black text-cyan-800 text-xs flex items-center gap-1">📍 MI PUNTO</span>
           <span class="text-[9px] px-1.5 py-0.2 rounded bg-cyan-600 text-white font-bold">Arrastrable</span>
         </div>
         <div class="space-y-1.5 text-xs">
-          <div class="text-slate-700">
-            <div class="flex items-center justify-between">
-              <span class="flex items-center gap-1 font-bold text-sky-800">🚌 Parada YoVoy:</span>
-              <span class="font-bold text-sky-700">${fmt(paradaCamionRes.distanciaMetros).distStr} (~${fmt(paradaCamionRes.distanciaMetros).tiempoMin} min)</span>
+          <div class="p-1.5 rounded-lg bg-sky-50/90 border border-sky-200/80 flex items-center gap-2">
+            <img src="assets/img/movilidad/parada_yovoy.jpg" alt="Parada YoVoy" class="w-12 h-9 rounded-md object-cover shrink-0 border border-sky-200" />
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-1">
+                <span class="font-bold text-sky-800 text-[11px] truncate">🚌 Parada YoVoy</span>
+                <span class="font-bold text-sky-700 text-[10px] shrink-0">${yFmt.distStr} (~${yFmt.tiempoMin} min)</span>
+              </div>
+              <div class="text-[10px] text-slate-600 truncate">${paradaCamionRes.parada ? this.formatearNombreParada(paradaCamionRes.parada.nombre) : 'N/D'}</div>
+              ${paradaCamionRes.coords ? `<a href="${yovoyUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] font-bold text-sky-700 hover:underline mt-0.5">🗺️ Ruta Google Maps &raquo;</a>` : ''}
             </div>
-            <div class="text-[10px] text-slate-600 pl-4">${paradaCamionRes.parada ? this.formatearNombreParada(paradaCamionRes.parada.nombre) : ''}</div>
           </div>
-          <div class="text-slate-700">
-            <div class="flex items-center justify-between">
-              <span class="flex items-center gap-1 font-bold text-amber-800">🚐 Parada Combi:</span>
-              <span class="font-bold text-amber-700">${fmt(paradaCombiRes.distanciaMetros).distStr} (~${fmt(paradaCombiRes.distanciaMetros).tiempoMin} min)</span>
+          <div class="p-1.5 rounded-lg bg-amber-50/90 border border-amber-200/80 flex items-center gap-2">
+            <img src="assets/img/movilidad/ruta_combi.jpg" alt="Parada Combi" class="w-12 h-9 rounded-md object-cover shrink-0 border border-amber-200" />
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-1">
+                <span class="font-bold text-amber-800 text-[11px] truncate">🚐 Parada Combi</span>
+                <span class="font-bold text-amber-700 text-[10px] shrink-0">${cbFmt.distStr} (~${cbFmt.tiempoMin} min)</span>
+              </div>
+              <div class="text-[10px] text-slate-600 truncate">${paradaCombiRes.parada ? this.formatearNombreParada(paradaCombiRes.parada.nombre) : 'N/D'}</div>
+              ${paradaCombiRes.coords ? `<a href="${combiUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] font-bold text-amber-700 hover:underline mt-0.5">🗺️ Ruta Google Maps &raquo;</a>` : ''}
             </div>
-            <div class="text-[10px] text-slate-600 pl-4">${paradaCombiRes.parada ? this.formatearNombreParada(paradaCombiRes.parada.nombre) : ''}</div>
           </div>
-          <div class="text-slate-700">
-            <div class="flex items-center justify-between">
-              <span class="flex items-center gap-1 font-bold text-emerald-800">🚲 Ciclovía:</span>
-              <span class="font-bold text-emerald-700">${fmt(cicloviaRes.distanciaMetros).distStr} (~${fmt(cicloviaRes.distanciaMetros).tiempoMin} min)</span>
+          <div class="p-1.5 rounded-lg bg-emerald-50/90 border border-emerald-200/80 flex items-center gap-2">
+            <img src="assets/img/movilidad/ciclovia.jpg" alt="Ciclovía" class="w-12 h-9 rounded-md object-cover shrink-0 border border-emerald-200" />
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-1">
+                <span class="font-bold text-emerald-800 text-[11px] truncate">🚲 Ciclovía</span>
+                <span class="font-bold text-emerald-700 text-[10px] shrink-0">${cFmt.distStr} (~${cFmt.tiempoMin} min)</span>
+              </div>
+              <div class="text-[10px] text-slate-600 truncate">${cicloviaRes.ciclovia ? cicloviaRes.ciclovia.nombre : 'N/D'}</div>
+              ${cicloviaRes.puntoMasCercano ? `<a href="${cicloUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] font-bold text-emerald-700 hover:underline mt-0.5">🗺️ Ruta Google Maps &raquo;</a>` : ''}
             </div>
-            <div class="text-[10px] text-slate-600 pl-4">${cicloviaRes.ciclovia ? cicloviaRes.ciclovia.nombre : ''}</div>
           </div>
-          <div class="text-slate-700">
-            <div class="flex items-center justify-between">
-              <span class="flex items-center gap-1 font-bold text-lime-800">🌳 Parque/Jardín:</span>
-              <span class="font-bold text-lime-700">${pFmt.distStr} (~${pFmt.tiempoMin} min)</span>
+          <div class="p-1.5 rounded-lg bg-lime-50/90 border border-lime-200/80 text-slate-700">
+            <div class="flex items-center justify-between gap-1">
+              <span class="flex items-center gap-1 font-bold text-lime-800 text-[11px]">🌳 Parque/Jardín:</span>
+              <span class="font-bold text-lime-700 text-[10px]">${pFmt.distStr} (~${pFmt.tiempoMin} min)</span>
             </div>
-            <div class="text-[10px] text-slate-600 pl-4">${parqueRes.parque ? parqueRes.parque.nombre : 'Área Verde'}</div>
+            <div class="flex items-center justify-between gap-2 pl-4">
+              <span class="text-[10px] text-slate-600 truncate">${parqueRes.parque ? parqueRes.parque.nombre : 'Área Verde'}</span>
+              ${parqueRes.coords ? `<a href="${parqueUrl}" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold text-lime-700 hover:underline shrink-0">🗺️ Maps</a>` : ''}
+            </div>
           </div>
         </div>
         <div class="pt-2 border-t border-slate-100 flex items-center justify-between gap-2">
@@ -820,7 +914,7 @@ window.MovilidadApp = {
       });
 
       L.marker(paradaCamionRes.coords, { icon: busIcon }).addTo(this.capaCercania)
-        .bindPopup(this.crearPopupHtmlParadaYoVoy(paradaCamionRes.parada));
+        .bindPopup(this.crearPopupHtmlParadaYoVoy(paradaCamionRes.parada, [lat, lng], yFmt));
     }
 
     // 2. Línea y marcador a Parada Combi (Ámbar)
@@ -842,12 +936,12 @@ window.MovilidadApp = {
       });
 
       L.marker(paradaCombiRes.coords, { icon: combiIcon }).addTo(this.capaCercania)
-        .bindPopup(this.crearPopupHtmlParadaCombi(paradaCombiRes.parada));
+        .bindPopup(this.crearPopupHtmlParadaCombi(paradaCombiRes.parada, [lat, lng], cbFmt));
     }
 
     // 3. Línea y marcador a Ciclovía (Verde)
     if (cicloviaRes.ciclovia && cicloviaRes.puntoMasCercano) {
-      const f = fmt(cicloviaRes.distanciaMetros);
+      const f = cFmt;
       boundsPoints.push(cicloviaRes.puntoMasCercano);
 
       L.polyline([[lat, lng], cicloviaRes.puntoMasCercano], {
@@ -866,11 +960,12 @@ window.MovilidadApp = {
 
       L.marker(cicloviaRes.puntoMasCercano, { icon: cicloIcon }).addTo(this.capaCercania)
         .bindPopup(`
-          <div class="p-2 text-xs font-sans space-y-1">
-            <span class="font-bold text-emerald-700 block">🚲 Ciclovía más cercana</span>
-            <div class="font-semibold text-slate-800">${cicloviaRes.ciclovia.nombre}</div>
-            <div class="text-slate-600">A <b>${f.distStr}</b> (~${f.tiempoMin} min caminando)</div>
-            <div class="text-[10px] text-slate-500">${cicloviaRes.ciclovia.tipo || 'Vía Ciclista'}</div>
+          <div class="p-2.5 text-xs font-sans min-w-[240px] max-w-[300px] space-y-2">
+            ${this.crearBannerImagenPopup('ciclovia', '🚲 Ciclovía más cercana', `${f.distStr} · ~${f.tiempoMin} min`, 'bg-emerald-600')}
+            <div class="font-bold text-slate-800 text-sm leading-snug">${cicloviaRes.ciclovia.nombre}</div>
+            <div class="text-emerald-800 bg-emerald-50 px-2 py-1 rounded-lg border border-emerald-200/80">🚶 A <b>${f.distStr}</b> (~${f.tiempoMin} min caminando)</div>
+            <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">${cicloviaRes.ciclovia.tipo || 'Vía Ciclista'}</div>
+            ${this.crearBotonGoogleMapsPopup(cicloviaRes.puntoMasCercano[0], cicloviaRes.puntoMasCercano[1], [lat, lng], 'emerald')}
           </div>
         `);
     }
@@ -895,11 +990,12 @@ window.MovilidadApp = {
 
       L.marker(parqueRes.coords, { icon: parkIcon }).addTo(this.capaCercania)
         .bindPopup(`
-          <div class="p-2 text-xs font-sans space-y-1">
+          <div class="p-2 text-xs font-sans min-w-[220px] space-y-1.5">
             <span class="font-bold text-lime-700 block">🌳 Parque o Jardín más cercano</span>
             <div class="font-semibold text-slate-800">${parqueRes.parque.nombre}</div>
             <div class="text-slate-600">A <b>${pFmt.distStr}</b> (~${pFmt.tiempoMin} min caminando)</div>
             <div class="text-[10px] text-slate-500">${parqueRes.parque.colonia || parqueRes.parque.tipo || 'Espacio Público'}</div>
+            ${this.crearBotonGoogleMapsPopup(parqueRes.coords[0], parqueRes.coords[1], [lat, lng], 'lime')}
           </div>
         `);
     }
@@ -929,6 +1025,11 @@ window.MovilidadApp = {
     const cbFmt = fmt(paradaCombiRes.distanciaMetros);
     const cFmt = fmt(cicloviaRes.distanciaMetros);
     const pFmt = fmt(parqueRes ? parqueRes.distanciaMetros : Infinity);
+
+    const urlYovoyMaps = paradaCamionRes.coords ? this.construirUrlGoogleMaps(paradaCamionRes.coords[0], paradaCamionRes.coords[1], [lat, lng]) : '#';
+    const urlCombiMaps = paradaCombiRes.coords ? this.construirUrlGoogleMaps(paradaCombiRes.coords[0], paradaCombiRes.coords[1], [lat, lng]) : '#';
+    const urlCicloMaps = cicloviaRes.puntoMasCercano ? this.construirUrlGoogleMaps(cicloviaRes.puntoMasCercano[0], cicloviaRes.puntoMasCercano[1], [lat, lng]) : '#';
+    const urlParqueMaps = (parqueRes && parqueRes.coords) ? this.construirUrlGoogleMaps(parqueRes.coords[0], parqueRes.coords[1], [lat, lng]) : '#';
 
     // Cards con destinos de rutas YoVoy en la parada más cercana
     const rutasYoVoy = (paradaCamionRes.parada && paradaCamionRes.parada.rutas) ? paradaCamionRes.parada.rutas : [];
@@ -992,14 +1093,16 @@ window.MovilidadApp = {
         <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
           <!-- Tarjeta 1: Parada YoVoy más cercana -->
           <div class="p-4 rounded-xl bg-sky-950/40 border border-sky-500/30 flex flex-col justify-between space-y-3">
-            <div class="space-y-2">
-              <div class="flex items-center justify-between">
-                <span class="text-xs font-bold text-sky-400 flex items-center gap-1.5 uppercase tracking-wider">
-                  <i data-lucide="bus" class="w-4 h-4"></i>
-                  <span>Parada Autobús (YoVoy)</span>
-                </span>
-                <span class="px-2.5 py-0.5 rounded-full bg-sky-500/20 text-sky-300 font-bold text-xs font-mono">
+            <div class="space-y-2.5">
+              <div class="relative w-full h-24 rounded-lg overflow-hidden border border-sky-500/30 bg-slate-900">
+                <img src="assets/img/movilidad/parada_yovoy.jpg" alt="Parada YoVoy" class="w-full h-full object-cover" loading="lazy" />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
+                <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-sky-600/90 text-white font-bold text-[11px] font-mono shadow">
                   ${yFmt.distStr}
+                </span>
+                <span class="absolute bottom-2 left-2.5 text-[11px] font-bold text-sky-300 flex items-center gap-1.5 uppercase tracking-wider">
+                  <i data-lucide="bus" class="w-3.5 h-3.5"></i>
+                  <span>Parada YoVoy</span>
                 </span>
               </div>
               <h5 class="font-bold text-white text-sm leading-snug">
@@ -1012,30 +1115,41 @@ window.MovilidadApp = {
               </div>
               <div class="space-y-1.5 pt-1">
                 <span class="text-[10px] font-bold text-sky-300 uppercase tracking-wider block">¿Para dónde van estos autobuses? (Destinos):</span>
-                <div class="space-y-1.5 max-h-44 overflow-y-auto pr-1">
+                <div class="space-y-1.5 max-h-40 overflow-y-auto pr-1">
                   ${yovoyBadgesHtml}
                 </div>
               </div>
             </div>
-            <div class="pt-2 border-t border-sky-500/20 flex items-center justify-between text-xs">
-              <span class="text-[11px] text-slate-400">Haz clic en una ruta para ver su trazo</span>
-              <button onclick="MovilidadApp.centrarPuntoCercano('paradaCamion')" class="text-sky-300 hover:text-white font-bold transition flex items-center gap-1 cursor-pointer">
-                <span>Centrar</span>
-                <i data-lucide="crosshair" class="w-3.5 h-3.5"></i>
-              </button>
+            <div class="pt-2.5 border-t border-sky-500/20 space-y-2">
+              ${paradaCamionRes.coords ? `
+                <a href="${urlYovoyMaps}" target="_blank" rel="noopener noreferrer"
+                   class="w-full py-1.5 px-3 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow transition">
+                  <span>🗺️</span>
+                  <span>Ruta en Google Maps</span>
+                </a>
+              ` : ''}
+              <div class="flex items-center justify-between text-xs">
+                <span class="text-[11px] text-slate-400">Clic en ruta = trazo</span>
+                <button onclick="MovilidadApp.centrarPuntoCercano('paradaCamion')" class="text-sky-300 hover:text-white font-bold transition flex items-center gap-1 cursor-pointer">
+                  <span>Centrar</span>
+                  <i data-lucide="crosshair" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
             </div>
           </div>
 
           <!-- Tarjeta 2: Parada Combi más cercana -->
           <div class="p-4 rounded-xl bg-amber-950/40 border border-amber-500/30 flex flex-col justify-between space-y-3">
-            <div class="space-y-2">
-              <div class="flex items-center justify-between">
-                <span class="text-xs font-bold text-amber-400 flex items-center gap-1.5 uppercase tracking-wider">
-                  <i data-lucide="van" class="w-4 h-4"></i>
-                  <span>Parada de Combi</span>
-                </span>
-                <span class="px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300 font-bold text-xs font-mono">
+            <div class="space-y-2.5">
+              <div class="relative w-full h-24 rounded-lg overflow-hidden border border-amber-500/30 bg-slate-900">
+                <img src="assets/img/movilidad/ruta_combi.jpg" alt="Parada y Ruta de Combi" class="w-full h-full object-cover" loading="lazy" />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
+                <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-amber-500/90 text-slate-950 font-bold text-[11px] font-mono shadow">
                   ${cbFmt.distStr}
+                </span>
+                <span class="absolute bottom-2 left-2.5 text-[11px] font-bold text-amber-300 flex items-center gap-1.5 uppercase tracking-wider">
+                  <i data-lucide="van" class="w-3.5 h-3.5"></i>
+                  <span>Parada de Combi</span>
                 </span>
               </div>
               <h5 class="font-bold text-white text-sm leading-snug">
@@ -1048,30 +1162,41 @@ window.MovilidadApp = {
               </div>
               <div class="space-y-1.5 pt-1">
                 <span class="text-[10px] font-bold text-amber-300 uppercase tracking-wider block">¿Para dónde van estas combis? (Destinos):</span>
-                <div class="space-y-1.5 max-h-44 overflow-y-auto pr-1">
+                <div class="space-y-1.5 max-h-40 overflow-y-auto pr-1">
                   ${combisBadgesHtml}
                 </div>
               </div>
             </div>
-            <div class="pt-2 border-t border-amber-500/20 flex items-center justify-between text-xs">
-              <span class="text-[11px] text-slate-400">Haz clic en una ruta para ver su trazo</span>
-              <button onclick="MovilidadApp.centrarPuntoCercano('paradaCombi')" class="text-amber-300 hover:text-white font-bold transition flex items-center gap-1 cursor-pointer">
-                <span>Centrar</span>
-                <i data-lucide="crosshair" class="w-3.5 h-3.5"></i>
-              </button>
+            <div class="pt-2.5 border-t border-amber-500/20 space-y-2">
+              ${paradaCombiRes.coords ? `
+                <a href="${urlCombiMaps}" target="_blank" rel="noopener noreferrer"
+                   class="w-full py-1.5 px-3 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs flex items-center justify-center gap-1.5 shadow transition">
+                  <span>🗺️</span>
+                  <span>Ruta en Google Maps</span>
+                </a>
+              ` : ''}
+              <div class="flex items-center justify-between text-xs">
+                <span class="text-[11px] text-slate-400">Clic en ruta = trazo</span>
+                <button onclick="MovilidadApp.centrarPuntoCercano('paradaCombi')" class="text-amber-300 hover:text-white font-bold transition flex items-center gap-1 cursor-pointer">
+                  <span>Centrar</span>
+                  <i data-lucide="crosshair" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
             </div>
           </div>
 
           <!-- Tarjeta 3: Ciclovía más cercana -->
           <div class="p-4 rounded-xl bg-emerald-950/40 border border-emerald-500/30 flex flex-col justify-between space-y-3">
-            <div class="space-y-2">
-              <div class="flex items-center justify-between">
-                <span class="text-xs font-bold text-emerald-400 flex items-center gap-1.5 uppercase tracking-wider">
-                  <i data-lucide="bike" class="w-4 h-4"></i>
-                  <span>Ciclovía más cercana</span>
-                </span>
-                <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-bold text-xs font-mono">
+            <div class="space-y-2.5">
+              <div class="relative w-full h-24 rounded-lg overflow-hidden border border-emerald-500/30 bg-slate-900">
+                <img src="assets/img/movilidad/ciclovia.jpg" alt="Ciclovía más cercana" class="w-full h-full object-cover" loading="lazy" />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
+                <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-emerald-600/90 text-white font-bold text-[11px] font-mono shadow">
                   ${cFmt.distStr}
+                </span>
+                <span class="absolute bottom-2 left-2.5 text-[11px] font-bold text-emerald-300 flex items-center gap-1.5 uppercase tracking-wider">
+                  <i data-lucide="bike" class="w-3.5 h-3.5"></i>
+                  <span>Ciclovía más cercana</span>
                 </span>
               </div>
               <h5 class="font-bold text-white text-sm leading-snug">
@@ -1085,12 +1210,21 @@ window.MovilidadApp = {
                 ${cicloviaRes.ciclovia ? (cicloviaRes.ciclovia.tipo || 'Vía Ciclista Municipal') : ''}
               </p>
             </div>
-            <div class="pt-2 border-t border-emerald-500/20 flex items-center justify-between text-xs">
-              <span class="text-[11px] text-slate-400">Prioridad ciclista</span>
-              <button onclick="MovilidadApp.centrarPuntoCercano('ciclovia')" class="text-emerald-300 hover:text-white font-bold transition flex items-center gap-1 cursor-pointer">
-                <span>Centrar</span>
-                <i data-lucide="crosshair" class="w-3.5 h-3.5"></i>
-              </button>
+            <div class="pt-2.5 border-t border-emerald-500/20 space-y-2">
+              ${cicloviaRes.puntoMasCercano ? `
+                <a href="${urlCicloMaps}" target="_blank" rel="noopener noreferrer"
+                   class="w-full py-1.5 px-3 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow transition">
+                  <span>🗺️</span>
+                  <span>Ruta en Google Maps</span>
+                </a>
+              ` : ''}
+              <div class="flex items-center justify-between text-xs">
+                <span class="text-[11px] text-slate-400">Prioridad ciclista</span>
+                <button onclick="MovilidadApp.centrarPuntoCercano('ciclovia')" class="text-emerald-300 hover:text-white font-bold transition flex items-center gap-1 cursor-pointer">
+                  <span>Centrar</span>
+                  <i data-lucide="crosshair" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
             </div>
           </div>
 
@@ -1117,12 +1251,21 @@ window.MovilidadApp = {
                 ${parqueRes && parqueRes.parque ? (parqueRes.parque.colonia ? `${parqueRes.parque.colonia} • ` : '') + (parqueRes.parque.tipo || 'Área Verde Municipal') : ''}
               </p>
             </div>
-            <div class="pt-2 border-t border-lime-500/20 flex items-center justify-between text-xs">
-              <span class="text-[11px] text-slate-400">Espacio público</span>
-              <button onclick="MovilidadApp.centrarPuntoCercano('parque')" class="text-lime-300 hover:text-white font-bold transition flex items-center gap-1 cursor-pointer">
-                <span>Centrar</span>
-                <i data-lucide="crosshair" class="w-3.5 h-3.5"></i>
-              </button>
+            <div class="pt-2.5 border-t border-lime-500/20 space-y-2">
+              ${(parqueRes && parqueRes.coords) ? `
+                <a href="${urlParqueMaps}" target="_blank" rel="noopener noreferrer"
+                   class="w-full py-1.5 px-3 rounded-lg bg-lime-600 hover:bg-lime-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow transition">
+                  <span>🗺️</span>
+                  <span>Ruta en Google Maps</span>
+                </a>
+              ` : ''}
+              <div class="flex items-center justify-between text-xs">
+                <span class="text-[11px] text-slate-400">Espacio público</span>
+                <button onclick="MovilidadApp.centrarPuntoCercano('parque')" class="text-lime-300 hover:text-white font-bold transition flex items-center gap-1 cursor-pointer">
+                  <span>Centrar</span>
+                  <i data-lucide="crosshair" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -1443,13 +1586,17 @@ window.MovilidadApp = {
           dashArray: c.tipo && c.tipo.toLowerCase().includes('compartida') ? '5,5' : null
         });
 
-        poly.bindPopup(`
-          <div class="p-2 space-y-1 font-sans text-xs min-w-[200px]">
-            <div class="font-bold text-emerald-700">🚲 Ciclovía: ${c.nombre}</div>
-            <div class="text-slate-600"><b>Tipo:</b> ${c.tipo || 'Vía Ciclista'}</div>
-            <div class="text-slate-600"><b>Longitud:</b> ${c.longitud_km ? c.longitud_km.toFixed(2) + ' km' : 'N/D'}</div>
-          </div>
-        `);
+        poly.bindPopup((layer) => {
+          const ctr = layer.getBounds().getCenter();
+          return `
+            <div class="p-2 space-y-2 font-sans text-xs min-w-[230px]">
+              ${this.crearBannerImagenPopup('ciclovia', '🚲 Ciclovía Municipal', c.tipo || 'Vía Ciclista', 'bg-emerald-600')}
+              <div class="font-bold text-slate-800">${c.nombre}</div>
+              <div class="text-slate-600"><b>Longitud:</b> ${c.longitud_km ? c.longitud_km.toFixed(2) + ' km' : 'N/D'}</div>
+              ${this.crearBotonGoogleMapsPopup(ctr.lat, ctr.lng, this.ubicacionActual, 'emerald')}
+            </div>
+          `;
+        });
         fg.addLayer(poly);
       });
     } catch (e) {
@@ -1476,13 +1623,16 @@ window.MovilidadApp = {
           opacity: 0.9
         });
 
-        poly.bindPopup(`
-          <div class="p-2 space-y-1 font-sans text-xs min-w-[210px]">
-            <div class="font-bold text-sky-700">🚌 Autobús YoVoy</div>
-            <div class="text-slate-800 font-semibold">${y.nombre}</div>
-            <div class="text-[11px] text-sky-800">Ruta Urbana YoVoy</div>
-          </div>
-        `);
+        poly.bindPopup((layer) => {
+          const ctr = layer.getBounds().getCenter();
+          return `
+            <div class="p-2 space-y-2 font-sans text-xs min-w-[230px]">
+              ${this.crearBannerImagenPopup('yovoy', '🚌 Autobús YoVoy', 'Ruta Urbana', 'bg-sky-600')}
+              <div class="text-slate-800 font-semibold">${y.nombre}</div>
+              ${this.crearBotonGoogleMapsPopup(ctr.lat, ctr.lng, this.ubicacionActual, 'sky')}
+            </div>
+          `;
+        });
         fg.addLayer(poly);
       });
     } catch (e) {
@@ -1509,12 +1659,16 @@ window.MovilidadApp = {
           opacity: 0.9
         });
 
-        poly.bindPopup(`
-          <div class="p-2 space-y-1 font-sans text-xs min-w-[210px]">
-            <div class="font-bold text-amber-700">🚐 Combi Ruta ${cb.ruta}</div>
-            <div class="text-slate-800 font-semibold">${cb.traslado}</div>
-          </div>
-        `);
+        poly.bindPopup((layer) => {
+          const ctr = layer.getBounds().getCenter();
+          return `
+            <div class="p-2 space-y-2 font-sans text-xs min-w-[230px]">
+              ${this.crearBannerImagenPopup('combi', '🚐 Transporte Colectivo', 'Ruta ' + cb.ruta, 'bg-amber-500')}
+              <div class="text-slate-800 font-semibold">${cb.traslado}</div>
+              ${this.crearBotonGoogleMapsPopup(ctr.lat, ctr.lng, this.ubicacionActual, 'amber')}
+            </div>
+          `;
+        });
         fg.addLayer(poly);
       });
     } catch (e) {
@@ -1725,7 +1879,7 @@ window.MovilidadApp = {
         iconAnchor: [14, 14]
       });
       L.marker(paradaCamionRes.coords, { icon: busIcon }).addTo(this.capaVisorMiPunto)
-        .bindPopup(this.crearPopupHtmlParadaYoVoy(paradaCamionRes.parada));
+        .bindPopup(this.crearPopupHtmlParadaYoVoy(paradaCamionRes.parada, [lat, lng], yFmt));
     }
 
     // Conector ámbar a Parada Combi
@@ -1744,7 +1898,7 @@ window.MovilidadApp = {
         iconAnchor: [14, 14]
       });
       L.marker(paradaCombiRes.coords, { icon: combiIcon }).addTo(this.capaVisorMiPunto)
-        .bindPopup(this.crearPopupHtmlParadaCombi(paradaCombiRes.parada));
+        .bindPopup(this.crearPopupHtmlParadaCombi(paradaCombiRes.parada, [lat, lng], cbFmt));
     }
 
     // Conector verde a Ciclovía
@@ -1764,10 +1918,12 @@ window.MovilidadApp = {
       });
       L.marker(cicloviaRes.puntoMasCercano, { icon: cicloIcon }).addTo(this.capaVisorMiPunto)
         .bindPopup(`
-          <div class="p-2 font-sans text-xs space-y-1">
-            <span class="font-bold text-emerald-700 block">🚲 Ciclovía más cercana</span>
-            <div class="font-semibold text-slate-800">${cicloviaRes.ciclovia ? cicloviaRes.ciclovia.nombre : 'Vía Ciclista'}</div>
-            <div class="text-slate-600">A <b>${cFmt.distStr}</b> (~${cFmt.tiempoMin} min caminando)</div>
+          <div class="p-2.5 font-sans text-xs min-w-[240px] max-w-[300px] space-y-2">
+            ${this.crearBannerImagenPopup('ciclovia', '🚲 Ciclovía más cercana', `${cFmt.distStr} · ~${cFmt.tiempoMin} min`, 'bg-emerald-600')}
+            <div class="font-bold text-slate-800 text-sm leading-snug">${cicloviaRes.ciclovia ? cicloviaRes.ciclovia.nombre : 'Vía Ciclista'}</div>
+            <div class="text-emerald-800 bg-emerald-50 px-2 py-1 rounded-lg border border-emerald-200/80">🚶 A <b>${cFmt.distStr}</b> (~${cFmt.tiempoMin} min caminando)</div>
+            <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">${cicloviaRes.ciclovia ? (cicloviaRes.ciclovia.tipo || 'Vía Ciclista') : 'Vía Ciclista'}</div>
+            ${this.crearBotonGoogleMapsPopup(cicloviaRes.puntoMasCercano[0], cicloviaRes.puntoMasCercano[1], [lat, lng], 'emerald')}
           </div>
         `);
     }
@@ -1789,11 +1945,12 @@ window.MovilidadApp = {
       });
       L.marker(parqueRes.coords, { icon: parkIcon }).addTo(this.capaVisorMiPunto)
         .bindPopup(`
-          <div class="p-2 font-sans text-xs space-y-1">
+          <div class="p-2 font-sans text-xs min-w-[220px] space-y-1.5">
             <span class="font-bold text-lime-700 block">🌳 Parque o Jardín más cercano</span>
             <div class="font-semibold text-slate-800">${parqueRes.parque ? parqueRes.parque.nombre : 'Área Verde'}</div>
             <div class="text-[11px] text-slate-500">${parqueRes.parque ? (parqueRes.parque.colonia || parqueRes.parque.tipo || '') : ''}</div>
             <div class="text-slate-600">A <b>${pFmt.distStr}</b> (~${pFmt.tiempoMin} min caminando)</div>
+            ${this.crearBotonGoogleMapsPopup(parqueRes.coords[0], parqueRes.coords[1], [lat, lng], 'lime')}
           </div>
         `);
     }
@@ -1815,52 +1972,60 @@ window.MovilidadApp = {
 
     const marker = L.marker([lat, lng], { icon: userIcon, draggable: true }).addTo(this.capaVisorMiPunto);
 
+    const visorUrlYovoy = paradaCamionRes.coords ? this.construirUrlGoogleMaps(paradaCamionRes.coords[0], paradaCamionRes.coords[1], [lat, lng]) : '#';
+    const visorUrlCombi = paradaCombiRes.coords ? this.construirUrlGoogleMaps(paradaCombiRes.coords[0], paradaCombiRes.coords[1], [lat, lng]) : '#';
+    const visorUrlCiclo = cicloviaRes.puntoMasCercano ? this.construirUrlGoogleMaps(cicloviaRes.puntoMasCercano[0], cicloviaRes.puntoMasCercano[1], [lat, lng]) : '#';
+    const visorUrlParque = parqueRes.coords ? this.construirUrlGoogleMaps(parqueRes.coords[0], parqueRes.coords[1], [lat, lng]) : '#';
+
     marker.bindPopup(`
-      <div class="p-3 font-sans text-xs min-w-[280px] max-w-[340px] space-y-2.5">
+      <div class="p-3 font-sans text-xs min-w-[300px] max-w-[350px] space-y-2.5">
         <div class="flex items-center justify-between border-b border-cyan-200 pb-1.5">
           <span class="font-black text-cyan-800 text-sm flex items-center gap-1">📍 MI PUNTO</span>
           <span class="text-[10px] px-2 py-0.5 rounded-full bg-cyan-600 text-white font-bold">Arrastrable</span>
         </div>
         <div class="space-y-1.5">
           <!-- Autobús -->
-          <div class="p-2 rounded-xl bg-sky-50 border border-sky-200 flex items-start justify-between gap-2">
-            <div>
-              <span class="font-bold text-sky-800 text-[11px] block">🚌 Parada YoVoy más cercana:</span>
-              <span class="text-[11px] text-slate-700 font-medium">${paradaCamionRes.parada ? this.formatearNombreParada(paradaCamionRes.parada.nombre) : 'N/D'}</span>
-            </div>
-            <div class="text-right shrink-0">
-              <span class="font-black text-sky-700 text-xs">${yFmt.distStr}</span>
-              <span class="text-[10px] text-slate-500 block">~${yFmt.tiempoMin} min</span>
+          <div class="p-2 rounded-xl bg-sky-50 border border-sky-200 flex items-center gap-2">
+            <img src="assets/img/movilidad/parada_yovoy.jpg" alt="Parada YoVoy" class="w-12 h-9 rounded-md object-cover shrink-0 border border-sky-200" />
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-1">
+                <span class="font-bold text-sky-800 text-[11px] truncate">🚌 Parada YoVoy</span>
+                <span class="font-black text-sky-700 text-[11px] shrink-0">${yFmt.distStr} · ~${yFmt.tiempoMin} min</span>
+              </div>
+              <span class="text-[10px] text-slate-700 font-medium block truncate">${paradaCamionRes.parada ? this.formatearNombreParada(paradaCamionRes.parada.nombre) : 'N/D'}</span>
+              ${paradaCamionRes.coords ? `<a href="${visorUrlYovoy}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] font-bold text-sky-700 hover:underline mt-0.5">🗺️ Ruta Google Maps &raquo;</a>` : ''}
             </div>
           </div>
           <!-- Combi -->
-          <div class="p-2 rounded-xl bg-amber-50 border border-amber-200 flex items-start justify-between gap-2">
-            <div>
-              <span class="font-bold text-amber-800 text-[11px] block">🚐 Parada Combi más cercana:</span>
-              <span class="text-[11px] text-slate-700 font-medium">${paradaCombiRes.parada ? this.formatearNombreParada(paradaCombiRes.parada.nombre) : 'N/D'}</span>
-            </div>
-            <div class="text-right shrink-0">
-              <span class="font-black text-amber-700 text-xs">${cbFmt.distStr}</span>
-              <span class="text-[10px] text-slate-500 block">~${cbFmt.tiempoMin} min</span>
+          <div class="p-2 rounded-xl bg-amber-50 border border-amber-200 flex items-center gap-2">
+            <img src="assets/img/movilidad/ruta_combi.jpg" alt="Parada Combi" class="w-12 h-9 rounded-md object-cover shrink-0 border border-amber-200" />
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-1">
+                <span class="font-bold text-amber-800 text-[11px] truncate">🚐 Parada Combi</span>
+                <span class="font-black text-amber-700 text-[11px] shrink-0">${cbFmt.distStr} · ~${cbFmt.tiempoMin} min</span>
+              </div>
+              <span class="text-[10px] text-slate-700 font-medium block truncate">${paradaCombiRes.parada ? this.formatearNombreParada(paradaCombiRes.parada.nombre) : 'N/D'}</span>
+              ${paradaCombiRes.coords ? `<a href="${visorUrlCombi}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] font-bold text-amber-700 hover:underline mt-0.5">🗺️ Ruta Google Maps &raquo;</a>` : ''}
             </div>
           </div>
           <!-- Ciclovía -->
-          <div class="p-2 rounded-xl bg-emerald-50 border border-emerald-200 flex items-start justify-between gap-2">
-            <div>
-              <span class="font-bold text-emerald-800 text-[11px] block">🚲 Ciclovía más cercana:</span>
-              <span class="text-[11px] text-slate-700 font-medium">${cicloviaRes.ciclovia ? cicloviaRes.ciclovia.nombre : 'N/D'}</span>
-            </div>
-            <div class="text-right shrink-0">
-              <span class="font-black text-emerald-700 text-xs">${cFmt.distStr}</span>
-              <span class="text-[10px] text-slate-500 block">~${cFmt.tiempoMin} min</span>
+          <div class="p-2 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center gap-2">
+            <img src="assets/img/movilidad/ciclovia.jpg" alt="Ciclovía" class="w-12 h-9 rounded-md object-cover shrink-0 border border-emerald-200" />
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-1">
+                <span class="font-bold text-emerald-800 text-[11px] truncate">🚲 Ciclovía más cercana</span>
+                <span class="font-black text-emerald-700 text-[11px] shrink-0">${cFmt.distStr} · ~${cFmt.tiempoMin} min</span>
+              </div>
+              <span class="text-[10px] text-slate-700 font-medium block truncate">${cicloviaRes.ciclovia ? cicloviaRes.ciclovia.nombre : 'N/D'}</span>
+              ${cicloviaRes.puntoMasCercano ? `<a href="${visorUrlCiclo}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] font-bold text-emerald-700 hover:underline mt-0.5">🗺️ Ruta Google Maps &raquo;</a>` : ''}
             </div>
           </div>
           <!-- Parque o Jardín -->
           <div class="p-2 rounded-xl bg-lime-50 border border-lime-200 flex items-start justify-between gap-2">
-            <div>
+            <div class="min-w-0">
               <span class="font-bold text-lime-800 text-[11px] block">🌳 Parque o Jardín más cercano:</span>
-              <span class="text-[11px] text-slate-800 font-semibold">${parqueRes.parque ? parqueRes.parque.nombre : 'N/D'}</span>
-              <span class="text-[10px] text-slate-500 block">${parqueRes.parque ? (parqueRes.parque.colonia || parqueRes.parque.tipo || '') : ''}</span>
+              <span class="text-[11px] text-slate-800 font-semibold block truncate">${parqueRes.parque ? parqueRes.parque.nombre : 'N/D'}</span>
+              ${parqueRes.coords ? `<a href="${visorUrlParque}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] font-bold text-lime-700 hover:underline mt-0.5">🗺️ Ruta Google Maps &raquo;</a>` : ''}
             </div>
             <div class="text-right shrink-0">
               <span class="font-black text-lime-700 text-xs">${pFmt.distStr}</span>
