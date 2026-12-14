@@ -182,7 +182,7 @@
         </a>
 
         <!-- Buscador Global en Header con Fondo Translúcido -->
-        <div class="hidden xl:flex items-center flex-1 max-w-xs mx-6">
+        <div class="hidden xl:flex items-center flex-1 max-w-[210px] 2xl:max-w-xs mx-3 2xl:mx-5">
           <div class="relative w-full">
             <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-300">
               <i data-lucide="search" class="w-3.5 h-3.5"></i>
@@ -199,37 +199,50 @@
         </div>
 
         <!-- Navegación Horizontal de Escritorio con Alto Contraste -->
-        <nav class="hidden lg:flex items-center gap-4 text-sm font-medium text-slate-200">
-          <button onclick="cambiarSeccion('inicio')" class="nav-item hover:text-cyan-300 transition py-2 active-nav-link" data-target="inicio">Inicio</button>
-          <button onclick="cambiarSeccion('censal')" class="nav-item hover:text-cyan-300 transition py-2" data-target="censal">Censal</button>
-          <button onclick="cambiarSeccion('equipamiento')" class="nav-item hover:text-cyan-300 transition py-2" data-target="equipamiento">Equipamiento</button>
-          <button onclick="cambiarSeccion('obra')" class="nav-item hover:text-cyan-300 transition py-2" data-target="obra">Obra Pública</button>
-          <button onclick="cambiarSeccion('movilidad')" class="nav-item hover:text-cyan-300 transition py-2" data-target="movilidad">Movilidad</button>
-          <button onclick="cambiarSeccion('agua')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1" data-target="agua">
+        <nav class="hidden lg:flex items-center gap-2.5 xl:gap-3.5 text-xs xl:text-[13px] font-medium text-slate-200">
+          <button onclick="cambiarSeccion('inicio')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap active-nav-link" data-target="inicio">
+            <i data-lucide="home" class="w-3.5 h-3.5 opacity-80 shrink-0"></i>
+            <span>Inicio</span>
+          </button>
+          <button onclick="cambiarSeccion('censal')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="censal">
+            <i data-lucide="users" class="w-3.5 h-3.5 opacity-80 shrink-0"></i>
+            <span>Censal</span>
+          </button>
+          <button onclick="cambiarSeccion('equipamiento')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="equipamiento">
+            <i data-lucide="building-2" class="w-3.5 h-3.5 opacity-80 shrink-0"></i>
+            <span>Equipamiento</span>
+          </button>
+          <button onclick="cambiarSeccion('obra')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="obra">
+            <i data-lucide="hard-hat" class="w-3.5 h-3.5 opacity-80 shrink-0"></i>
+            <span>Obra Pública</span>
+          </button>
+          <button onclick="cambiarSeccion('movilidad')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="movilidad">
+            <i data-lucide="bus" class="w-3.5 h-3.5 opacity-80 shrink-0"></i>
+            <span>Movilidad</span>
+          </button>
+          <button onclick="cambiarSeccion('agua')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="agua">
+            <i data-lucide="droplet" class="w-3.5 h-3.5 text-cyan-300 opacity-90 shrink-0"></i>
             <span>Agua Potable</span>
             <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
           </button>
-          <button onclick="cambiarSeccion('politico')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1" data-target="politico">
+          <button onclick="cambiarSeccion('politico')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="politico">
+            <i data-lucide="vote" class="w-3.5 h-3.5 text-blue-300 opacity-90 shrink-0"></i>
             <span>Simpatía Política</span>
             <span class="w-1.5 h-1.5 rounded-full bg-blue-400"></span>
           </button>
-          <button onclick="cambiarSeccion('visor')" class="nav-item hover:text-cyan-300 transition py-2" data-target="visor">Visor IDEAgs</button>
-          <button onclick="cambiarSeccion('infografias')" class="nav-item hover:text-cyan-300 transition py-2" data-target="infografias">Infografías</button>
+          <button onclick="cambiarSeccion('visor')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="visor">
+            <i data-lucide="map" class="w-3.5 h-3.5 opacity-80 shrink-0"></i>
+            <span>Visor IDEAgs</span>
+          </button>
+          <button onclick="cambiarSeccion('infografias')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1.5 whitespace-nowrap" data-target="infografias">
+            <i data-lucide="bar-chart-3" class="w-3.5 h-3.5 opacity-80 shrink-0"></i>
+            <span>Infografías</span>
+          </button>
           
-          <button onclick="cambiarSeccion('solicitudes')" class="px-3.5 py-1.5 bg-brand-magenta hover:bg-pink-600 text-white rounded-xl text-xs font-bold shadow-md shadow-pink-950/40 transition flex items-center gap-1.5">
-            <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+          <button onclick="cambiarSeccion('solicitudes')" class="px-3.5 py-1.5 bg-brand-magenta hover:bg-pink-600 text-white rounded-xl text-xs font-bold shadow-md shadow-pink-950/40 transition flex items-center gap-1.5 whitespace-nowrap">
+            <i data-lucide="mail" class="w-3.5 h-3.5 shrink-0"></i>
             <span>Solicitudes</span>
           </button>
-
-          <!-- Perfil / Rol de Acceso en Header Escritorio -->
-          <div id="authPerfilBadgeDesktop" class="hidden lg:flex items-center gap-1.5 pl-2 border-l border-white/15">
-            <div id="authBadgePill" class="px-2.5 py-1 rounded-full text-[11px] font-bold flex items-center gap-1.5 shadow-sm">
-              <!-- Renderizado dinámicamente -->
-            </div>
-            <button onclick="cerrarSesionPimags()" class="p-1.5 text-slate-300 hover:text-pink-300 hover:bg-white/10 rounded-lg transition cursor-pointer" title="Cerrar sesión / Cambiar clave">
-              <i data-lucide="log-out" class="w-4 h-4"></i>
-            </button>
-          </div>
         </nav>
 
         <!-- Botón Menú Móvil -->
@@ -253,25 +266,16 @@
         />
       </div>
       <div class="grid grid-cols-2 gap-2 text-sm font-medium">
-        <button onclick="cambiarSeccion('inicio')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2">Inicio</button>
-        <button onclick="cambiarSeccion('censal')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2">Censal</button>
-        <button onclick="cambiarSeccion('equipamiento')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2">Equipamiento</button>
-        <button onclick="cambiarSeccion('obra')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2">Obra Pública</button>
-        <button onclick="cambiarSeccion('movilidad')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2">Movilidad</button>
-        <button onclick="cambiarSeccion('agua')" class="text-left px-3 py-2.5 rounded-lg bg-sky-900/80 hover:bg-sky-800 text-sky-200 border border-sky-500/40 font-bold flex items-center gap-2">💧 Agua Potable</button>
-        <button onclick="cambiarSeccion('politico')" class="text-left px-3 py-2.5 rounded-lg bg-blue-900/80 hover:bg-blue-800 text-blue-200 border border-blue-500/40 font-bold flex items-center gap-2">🗳️ Simpatía Política</button>
-        <button onclick="cambiarSeccion('visor')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2">Visor IDEAgs</button>
-        <button onclick="cambiarSeccion('infografias')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2">Infografías</button>
-        <button onclick="cambiarSeccion('solicitudes')" class="col-span-2 text-left px-3 py-2.5 rounded-lg bg-brand-magenta text-white font-bold flex items-center gap-2">Solicitudes</button>
-      </div>
-
-      <!-- Perfil de Usuario en Menú Móvil -->
-      <div id="authPerfilBadgeMobile" class="hidden pt-3 border-t border-white/15 flex items-center justify-between text-xs">
-        <div id="authBadgePillMobile" class="font-bold flex items-center gap-1.5"></div>
-        <button onclick="cerrarSesionPimags()" class="px-2.5 py-1 bg-white/10 hover:bg-white/20 text-pink-300 rounded-lg font-bold flex items-center gap-1 transition cursor-pointer">
-          <i data-lucide="log-out" class="w-3.5 h-3.5"></i>
-          <span>Cerrar sesión</span>
-        </button>
+        <button onclick="cambiarSeccion('inicio')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="home" class="w-4 h-4 opacity-80"></i><span>Inicio</span></button>
+        <button onclick="cambiarSeccion('censal')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="users" class="w-4 h-4 opacity-80"></i><span>Censal</span></button>
+        <button onclick="cambiarSeccion('equipamiento')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="building-2" class="w-4 h-4 opacity-80"></i><span>Equipamiento</span></button>
+        <button onclick="cambiarSeccion('obra')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="hard-hat" class="w-4 h-4 opacity-80"></i><span>Obra Pública</span></button>
+        <button onclick="cambiarSeccion('movilidad')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="bus" class="w-4 h-4 opacity-80"></i><span>Movilidad</span></button>
+        <button onclick="cambiarSeccion('agua')" class="text-left px-3 py-2.5 rounded-lg bg-sky-900/80 hover:bg-sky-800 text-sky-200 border border-sky-500/40 font-bold flex items-center gap-2"><i data-lucide="droplet" class="w-4 h-4 text-cyan-300"></i><span>Agua Potable</span></button>
+        <button onclick="cambiarSeccion('politico')" class="text-left px-3 py-2.5 rounded-lg bg-blue-900/80 hover:bg-blue-800 text-blue-200 border border-blue-500/40 font-bold flex items-center gap-2"><i data-lucide="vote" class="w-4 h-4 text-blue-300"></i><span>Simpatía Política</span></button>
+        <button onclick="cambiarSeccion('visor')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="map" class="w-4 h-4 opacity-80"></i><span>Visor IDEAgs</span></button>
+        <button onclick="cambiarSeccion('infografias')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="bar-chart-3" class="w-4 h-4 opacity-80"></i><span>Infografías</span></button>
+        <button onclick="cambiarSeccion('solicitudes')" class="col-span-2 text-left px-3 py-2.5 rounded-lg bg-brand-magenta text-white font-bold flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4"></i><span>Solicitudes</span></button>
       </div>
     </div>
   </header>
@@ -1763,7 +1767,7 @@
               <span>Servicios Públicos</span>
               <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
             </div>
-            <div class="text-xs sm:text-sm font-extrabold text-slate-900">4,446 Cont. &bull; 320 Parq.</div>
+            <div class="text-xs sm:text-sm font-extrabold text-slate-900">4,465 Cont. &bull; 320 Parq.</div>
           </div>
         </div>
       </div>
@@ -1952,19 +1956,22 @@
                 </span>
               </div>
 
-              <!-- Capa SSP 1: Contenedores RSU -->
-              <label class="flex items-center justify-between p-2 rounded-xl hover:bg-sky-50/60 cursor-pointer border border-sky-200/80 bg-sky-50/30">
+              <!-- Capa SSP 1: Contenedores amarillos y verdes -->
+              <label class="flex items-center justify-between p-2 rounded-xl hover:bg-emerald-50/60 cursor-pointer border border-emerald-200/80 bg-amber-50/30">
                 <div class="flex items-center gap-2.5">
-                  <input type="checkbox" id="chkCapaContenedores" onchange="toggleCapaVisor('contenedores', this.checked)" class="rounded text-sky-600 focus:ring-sky-500 cursor-pointer">
+                  <input type="checkbox" id="chkCapaContenedores" onchange="toggleCapaVisor('contenedores', this.checked)" class="rounded text-emerald-600 focus:ring-emerald-500 cursor-pointer">
                   <div>
                     <span class="font-bold text-slate-900 block flex items-center gap-1.5">
-                      <span>Contenedores RSU</span>
-                      <span class="text-[9px] px-1.5 py-0.2 bg-sky-600 text-white rounded-full font-bold">4,446</span>
+                      <span>Contenedores amarillos y verdes</span>
+                      <span class="text-[9px] px-1.5 py-0.2 bg-emerald-600 text-white rounded-full font-bold">4,465</span>
                     </span>
-                    <span class="text-[10px] text-slate-500">Limpia: rutas, turnos y capacidad</span>
+                    <span class="text-[10px] text-slate-500">4,446 amarillos (RSU) y 19 verdes</span>
                   </div>
                 </div>
-                <span class="w-3 h-3 rounded-full bg-sky-500"></span>
+                <span class="flex items-center gap-1 shrink-0">
+                  <span class="w-2.5 h-2.5 rounded-full bg-yellow-400 border border-amber-700" title="Contenedores Amarillos"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-600 border border-emerald-900" title="Contenedores Verdes"></span>
+                </span>
               </label>
 
               <!-- Capa SSP 2: Parques y Canchas (SSP) -->
@@ -3257,8 +3264,8 @@
   <script src="assets/js/obras.js?v=20261016_378_v11"></script>
   <script src="assets/js/vialidades_data.js?v=20261002_vialidades_fixed"></script>
   <script src="assets/js/secciones_data.js?v=20261002_clean"></script>
-  <script src="assets/js/servicios_publicos_data.js?v=20261019_v1"></script>
-  <script src="assets/js/servicios_publicos.js?v=20261019_v1"></script>
+  <script src="assets/js/servicios_publicos_data.js?v=20261214_verdes"></script>
+  <script src="assets/js/servicios_publicos.js?v=20261214_verdes"></script>
   <script src="assets/js/movilidad_data.js?v=20261113_v4"></script>
   <script src="assets/js/movilidad_paradas.js?v=20261113_v4"></script>
   <script src="assets/js/movilidad.js?v=20261113_v4"></script>
@@ -4540,7 +4547,7 @@
         return;
       }
       
-      // Carga perezosa de los 4,446 Contenedores de Limpia (L.markerClusterGroup)
+      // Carga perezosa de los 4,465 Contenedores amarillos y verdes (L.layerGroup)
       if (nombreCapa === 'contenedores') {
         if (activo) {
           if (!visorCapas.contenedores) {
@@ -5285,22 +5292,29 @@
         }
       }
 
-      // 5. Contenedores de Limpia (SSP)
+      // 5. Contenedores amarillos y verdes (SSP)
       if (window.CONTENEDORES_DATA && Array.isArray(window.CONTENEDORES_DATA)) {
         for (let i = 0; i < window.CONTENEDORES_DATA.length; i++) {
           const c = window.CONTENEDORES_DATA[i];
-          if ((c.folio && c.folio.toLowerCase().includes(q)) || (c.calle1 && c.calle1.toLowerCase().includes(q)) || (c.colonia && c.colonia.toLowerCase().includes(q))) {
+          const esVerde = c.tipo === 'verde';
+          const tipoTxt = esVerde ? 'contenedor verde reciclaje' : 'contenedor amarillo rsu';
+          if ((c.folio && c.folio.toLowerCase().includes(q)) || (c.calle1 && c.calle1.toLowerCase().includes(q)) || (c.colonia && c.colonia.toLowerCase().includes(q)) || tipoTxt.includes(q)) {
             if (matchCount < 8) {
+              const dotCls = esVerde ? 'bg-emerald-500' : 'bg-yellow-400';
+              const titleCls = esVerde ? 'text-emerald-200' : 'text-amber-200';
+              const badgeCls = esVerde ? 'bg-emerald-500/30 text-emerald-300' : 'bg-amber-500/30 text-amber-300';
+              const badgeTxt = esVerde ? 'Contenedor Verde' : 'Contenedor Amarillo';
+              const subTxt = esVerde ? `${c.folio} &bull; ${c.colonia || 'Parques / Reciclaje'}` : `Folio: ${c.folio} &bull; Turno ${c.turno}`;
               html += `
                 <div onclick="irAContenedorSSP(${c.id})" class="p-2 hover:bg-white/10 rounded-xl cursor-pointer transition flex items-center justify-between border-b border-white/5">
                   <div class="flex items-center gap-2">
-                    <span class="w-2.5 h-2.5 rounded-full bg-sky-400"></span>
+                    <span class="w-2.5 h-2.5 rounded-full ${dotCls}"></span>
                     <div>
-                      <strong class="text-xs text-sky-200 block truncate max-w-[200px]">${c.calle1} (${c.colonia || 'Ags'})</strong>
-                      <span class="text-[10px] text-slate-400">Folio: ${c.folio} &bull; Turno ${c.turno}</span>
+                      <strong class="text-xs ${titleCls} block truncate max-w-[200px]">${c.calle1} (${c.colonia || 'Ags'})</strong>
+                      <span class="text-[10px] text-slate-400">${subTxt}</span>
                     </div>
                   </div>
-                  <span class="text-[9px] px-1.5 py-0.5 bg-sky-500/30 text-sky-300 rounded font-bold">Contenedor</span>
+                  <span class="text-[9px] px-1.5 py-0.5 ${badgeCls} rounded font-bold">${badgeTxt}</span>
                 </div>
               `;
               matchCount++;
@@ -6691,7 +6705,7 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
       <div class="bg-slate-100/80 p-2 border-b border-slate-200 flex items-center gap-1.5 overflow-x-auto shrink-0">
         <button id="tabBtnSSP_limpia" onclick="ServiciosPublicosApp.cambiarTab('limpia')" class="tab-btn-ssp px-3.5 py-1.5 rounded-xl text-xs font-extrabold transition flex items-center gap-1.5 bg-white text-emerald-800 shadow-sm border border-emerald-300">
           <i data-lucide="trash-2" class="w-4 h-4 text-emerald-600"></i>
-          <span>Limpia y Aseo (4,446 Cont.)</span>
+          <span>Limpia y Aseo (4,465 Cont.)</span>
         </button>
         <button id="tabBtnSSP_alumbrado" onclick="ServiciosPublicosApp.cambiarTab('alumbrado')" class="tab-btn-ssp px-3.5 py-1.5 rounded-xl text-xs font-bold transition flex items-center gap-1.5 text-slate-600 hover:text-slate-900">
           <i data-lucide="lightbulb" class="w-4 h-4 text-amber-500"></i>
@@ -6715,8 +6729,8 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
           <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-200/80 rounded-2xl p-4">
             <div>
               <span class="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Dirección de Limpia y Aseo Público</span>
-              <h4 class="text-base font-extrabold text-emerald-950 mt-1">Red Municipal de Contenedores y Rutas de Recolección</h4>
-              <p class="text-xs text-slate-600">Información cartográfica oficial de los 4,446 contenedores de residuos sólidos urbanos distribuidos en las 63 rutas del municipio.</p>
+              <h4 class="text-base font-extrabold text-emerald-950 mt-1">Contenedores Amarillos y Verdes y Rutas de Recolección</h4>
+              <p class="text-xs text-slate-600">Información cartográfica oficial de los 4,465 contenedores municipales (4,446 amarillos RSU en 63 rutas y 19 verdes en parques y puntos de reciclaje).</p>
             </div>
             <button onclick="ServiciosPublicosApp.activarCapaYCentrar('contenedores')" class="px-4 py-2 bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl text-xs font-bold transition shadow-md flex items-center gap-2 shrink-0 cursor-pointer">
               <i data-lucide="map-pin" class="w-4 h-4"></i>
@@ -6728,8 +6742,8 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
           <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
             <div class="bg-white p-3.5 rounded-2xl border border-slate-200 shadow-sm text-center">
               <div class="text-[10px] font-bold text-slate-400 uppercase tracking-wide">Total Contenedores</div>
-              <div class="text-2xl font-black text-emerald-700 mt-0.5">4,446</div>
-              <div class="text-[10px] text-slate-500 mt-0.5 font-medium">Georreferenciados WGS84</div>
+              <div class="text-2xl font-black text-emerald-700 mt-0.5">4,465</div>
+              <div class="text-[10px] text-slate-500 mt-0.5 font-medium">4,446 amarillos &bull; 19 verdes</div>
             </div>
             <div class="bg-white p-3.5 rounded-2xl border border-slate-200 shadow-sm text-center">
               <div class="text-[10px] font-bold text-slate-400 uppercase tracking-wide">Rutas Operativas</div>
@@ -6761,8 +6775,12 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
                   <strong class="text-slate-800 font-bold">2,082 contenedores (46.8%)</strong>
                 </li>
                 <li class="flex items-center justify-between border-b border-slate-200 pb-1.5">
-                  <span class="font-medium">Turnos Ordinario / Mixtos:</span>
+                  <span class="font-medium">Turnos Ordinario / Mixtos (Amarillos):</span>
                   <strong class="text-slate-800 font-bold">2,364 contenedores (53.2%)</strong>
+                </li>
+                <li class="flex items-center justify-between border-b border-slate-200 pb-1.5">
+                  <span class="font-medium">Contenedores Verdes (Parques y Reciclaje):</span>
+                  <strong class="text-emerald-700 font-bold">19 contenedores</strong>
                 </li>
                 <li class="flex items-center justify-between pt-0.5">
                   <span class="font-medium">Capacidades Estándar:</span>

@@ -5,6 +5,9 @@
 
 window.ServiciosPublicosApp = {
   tabActiva: 'limpia',
+  clusterAmarillos: null,
+  layerVerdes: null,
+  marcadoresContenedores: {},
 
   init() {
     console.log("ServiciosPublicosApp inicializado.");
@@ -17,8 +20,9 @@ window.ServiciosPublicosApp = {
     }
 
     try {
+      let clusterAmarillos;
       if (typeof L.markerClusterGroup === 'function') {
-        visorCapas.contenedores = L.markerClusterGroup({
+        clusterAmarillos = L.markerClusterGroup({
           chunkedLoading: true,
           chunkInterval: 100,
           maxClusterRadius: 40,
@@ -38,63 +42,108 @@ window.ServiciosPublicosApp = {
           }
         });
       } else {
-        visorCapas.contenedores = L.layerGroup();
+        clusterAmarillos = L.layerGroup();
       }
 
-      const markers = [];
+      const layerVerdes = L.layerGroup();
+      this.clusterAmarillos = clusterAmarillos;
+      this.layerVerdes = layerVerdes;
+      this.marcadoresContenedores = {};
+
+      const markersAmarillos = [];
       window.CONTENEDORES_DATA.forEach(c => {
         if (!c.lat || !c.lng) return;
 
-        let colorTurno = '#0284c7'; // Nocturno
-        if (c.turno === 'Matutino') colorTurno = '#f59e0b';
-        else if (c.turno === 'Vespertino') colorTurno = '#ea580c';
-
-        const marker = L.circleMarker([c.lat, c.lng], {
-          radius: 5,
-          fillColor: colorTurno,
-          color: '#ffffff',
-          weight: 1.5,
-          fillOpacity: 0.95
-        });
-
+        const esVerde = c.tipo === 'verde';
         const gMapUrl = `https://www.google.com/maps/search/?api=1&query=${c.lat},${c.lng}`;
         const gDirUrl = `https://www.google.com/maps/dir/?api=1&destination=${c.lat},${c.lng}`;
 
-        marker.bindPopup(`
-          <div class="p-2 space-y-1.5 text-xs font-sans max-w-[260px]">
-            <div class="flex items-center justify-between gap-1 border-b border-slate-100 pb-1">
-              <span class="text-[9px] font-extrabold uppercase px-1.5 py-0.5 rounded bg-sky-100 text-sky-800 flex items-center gap-1">
-                <span>🗑️ Contenedor RSU</span>
-              </span>
-              <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-slate-100 text-slate-700">Folio: ${c.folio || 'S/F'}</span>
-            </div>
-            <strong class="text-slate-900 font-bold block leading-snug text-sm">${c.calle1 || 'Ubicación'}${c.calle2 ? ' y ' + c.calle2 : ''}</strong>
-            <div class="text-[11px] text-slate-600">${c.colonia || 'Municipio de Aguascalientes'}</div>
-            ${c.ref ? `<div class="text-[10px] text-slate-500 italic">Ref: ${c.ref}</div>` : ''}
-            <div class="grid grid-cols-2 gap-1.5 pt-1 text-[10px] border-t border-slate-100">
-              <div class="bg-slate-50 p-1 rounded font-semibold text-slate-700">Capacidad: <span class="font-bold text-sky-700">${c.capacidad || '2.6'} m³</span></div>
-              <div class="bg-slate-50 p-1 rounded font-semibold text-slate-700">Turno: <span class="font-bold text-slate-900">${c.turno}</span></div>
-              <div class="col-span-2 bg-slate-50 p-1 rounded font-semibold text-slate-700">Ruta de Recolección: <span class="font-bold text-brand-navy">Ruta #${c.ruta || 'N/A'}</span></div>
-            </div>
-            <div class="pt-1.5 flex items-center gap-1.5">
-              <a href="${gMapUrl}" target="_blank" rel="noopener" class="flex-1 py-1 px-2 bg-brand-navy hover:bg-blue-900 text-white font-bold rounded-lg text-[10px] transition text-center shadow-sm">
-                Google Maps
-              </a>
-              <a href="${gDirUrl}" target="_blank" rel="noopener" class="flex-1 py-1 px-2 bg-sky-600 hover:bg-sky-500 text-white font-bold rounded-lg text-[10px] transition text-center shadow-sm">
-                Cómo llegar
-              </a>
-            </div>
-          </div>
-        `);
+        let marker;
+        if (esVerde) {
+          marker = L.circleMarker([c.lat, c.lng], {
+            radius: 7,
+            fillColor: '#16a34a',
+            color: '#ffffff',
+            weight: 2,
+            fillOpacity: 1
+          });
 
-        markers.push(marker);
+          marker.bindPopup(`
+            <div class="p-2 space-y-1.5 text-xs font-sans max-w-[270px]">
+              <div class="flex items-center justify-between gap-1 border-b border-emerald-100 pb-1">
+                <span class="text-[9px] font-extrabold uppercase px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 flex items-center gap-1">
+                  <span>♻️ Contenedor Verde</span>
+                </span>
+                <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-slate-100 text-slate-700">${c.folio || 'VERDE'}</span>
+              </div>
+              <strong class="text-slate-900 font-bold block leading-snug text-sm">${c.calle1 || 'Ubicación'}</strong>
+              <div class="text-[11px] text-emerald-700 font-semibold">${c.colonia || 'Municipio de Aguascalientes'}</div>
+              <div class="bg-emerald-50/70 p-1.5 rounded-lg text-[10px] text-slate-700 border border-emerald-100">
+                <div>Categoría: <strong class="text-emerald-900">Contenedor Verde (Reciclaje / Parques)</strong></div>
+              </div>
+              <div class="pt-1.5 flex items-center gap-1.5">
+                <a href="${gMapUrl}" target="_blank" rel="noopener" class="flex-1 py-1 px-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold rounded-lg text-[10px] transition text-center shadow-sm">
+                  Google Maps
+                </a>
+                <a href="${gDirUrl}" target="_blank" rel="noopener" class="flex-1 py-1 px-2 bg-sky-600 hover:bg-sky-500 text-white font-bold rounded-lg text-[10px] transition text-center shadow-sm">
+                  Cómo llegar
+                </a>
+              </div>
+            </div>
+          `);
+
+          marker.addTo(layerVerdes);
+        } else {
+          marker = L.circleMarker([c.lat, c.lng], {
+            radius: 5,
+            fillColor: '#eab308',
+            color: '#713f12',
+            weight: 1.2,
+            fillOpacity: 0.95
+          });
+
+          marker.bindPopup(`
+            <div class="p-2 space-y-1.5 text-xs font-sans max-w-[260px]">
+              <div class="flex items-center justify-between gap-1 border-b border-amber-100 pb-1">
+                <span class="text-[9px] font-extrabold uppercase px-1.5 py-0.5 rounded bg-amber-100 text-amber-900 flex items-center gap-1">
+                  <span>🗑️ Contenedor Amarillo (RSU)</span>
+                </span>
+                <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-slate-100 text-slate-700">Folio: ${c.folio || 'S/F'}</span>
+              </div>
+              <strong class="text-slate-900 font-bold block leading-snug text-sm">${c.calle1 || 'Ubicación'}${c.calle2 ? ' y ' + c.calle2 : ''}</strong>
+              <div class="text-[11px] text-slate-600">${c.colonia || 'Municipio de Aguascalientes'}</div>
+              ${c.ref ? `<div class="text-[10px] text-slate-500 italic">Ref: ${c.ref}</div>` : ''}
+              <div class="grid grid-cols-2 gap-1.5 pt-1 text-[10px] border-t border-slate-100">
+                <div class="bg-slate-50 p-1 rounded font-semibold text-slate-700">Capacidad: <span class="font-bold text-amber-700">${c.capacidad || '2.6'} m³</span></div>
+                <div class="bg-slate-50 p-1 rounded font-semibold text-slate-700">Turno: <span class="font-bold text-slate-900">${c.turno}</span></div>
+                <div class="col-span-2 bg-slate-50 p-1 rounded font-semibold text-slate-700">Ruta de Recolección: <span class="font-bold text-brand-navy">Ruta #${c.ruta || 'N/A'}</span></div>
+              </div>
+              <div class="pt-1.5 flex items-center gap-1.5">
+                <a href="${gMapUrl}" target="_blank" rel="noopener" class="flex-1 py-1 px-2 bg-brand-navy hover:bg-blue-900 text-white font-bold rounded-lg text-[10px] transition text-center shadow-sm">
+                  Google Maps
+                </a>
+                <a href="${gDirUrl}" target="_blank" rel="noopener" class="flex-1 py-1 px-2 bg-sky-600 hover:bg-sky-500 text-white font-bold rounded-lg text-[10px] transition text-center shadow-sm">
+                  Cómo llegar
+                </a>
+              </div>
+            </div>
+          `);
+
+          markersAmarillos.push(marker);
+        }
+
+        if (c.id !== undefined) {
+          this.marcadoresContenedores[c.id] = { marker, esVerde };
+        }
       });
 
-      if (typeof visorCapas.contenedores.addLayers === 'function') {
-        visorCapas.contenedores.addLayers(markers);
+      if (typeof clusterAmarillos.addLayers === 'function') {
+        clusterAmarillos.addLayers(markersAmarillos);
       } else {
-        markers.forEach(m => visorCapas.contenedores.addLayer(m));
+        markersAmarillos.forEach(m => clusterAmarillos.addLayer(m));
       }
+
+      visorCapas.contenedores = L.layerGroup([clusterAmarillos, layerVerdes]);
 
     } catch(e) {
       console.error("Error al inicializar capa de Contenedores:", e);
@@ -257,6 +306,16 @@ window.ServiciosPublicosApp = {
     }
 
     window.mapPimags.flyTo([c.lat, c.lng], 18, { duration: 1 });
+    const entry = this.marcadoresContenedores && this.marcadoresContenedores[c.id];
+    if (entry && entry.marker) {
+      setTimeout(() => {
+        if (!entry.esVerde && this.clusterAmarillos && typeof this.clusterAmarillos.zoomToShowLayer === 'function') {
+          this.clusterAmarillos.zoomToShowLayer(entry.marker, () => entry.marker.openPopup());
+        } else {
+          entry.marker.openPopup();
+        }
+      }, 450);
+    }
     if (typeof limpiarBuscadorVisor === 'function') limpiarBuscadorVisor();
   }
 };
