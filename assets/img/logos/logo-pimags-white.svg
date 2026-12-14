@@ -15,7 +15,6 @@
       }
     </style>
 
-    <!-- Sombras y Relieves 3D -->
     <filter id="logoTileShadow" x="-20%" y="-20%" width="145%" height="145%">
       <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#020617" flood-opacity="0.58" />
       <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#38BDF8" flood-opacity="0.30" />
@@ -27,7 +26,6 @@
       <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#020617" flood-opacity="0.55" />
     </filter>
 
-    <!-- Gradientes Base 3D -->
     <linearGradient id="lGlassBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#1E3A5F" />
       <stop offset="50%" stop-color="#0B2440" />
@@ -43,7 +41,6 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0" />
     </linearGradient>
 
-    <!-- Alas Doradas 3D -->
     <linearGradient id="lGoldTop" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FEF9C3" />
       <stop offset="45%" stop-color="#FACC15" />
@@ -64,9 +61,10 @@
       <stop offset="55%" stop-color="#D97706" />
       <stop offset="100%" stop-color="#78350F" />
     </linearGradient>
-    <linearGradient id="lCoreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0F2D4E" />
-      <stop offset="100%" stop-color="#051326" />
+    <linearGradient id="lAgsPlaque" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#FEF9E7" />
+      <stop offset="100%" stop-color="#F3E8C8" />
     </linearGradient>
     <linearGradient id="lTextFace" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" />
@@ -80,7 +78,7 @@
     </linearGradient>
   </defs>
 
-  <!-- Isotipo 3D PIMAgs (Izquierda) -->
+  <!-- Isotipo 3D PIMAgs con Emblema Municipio de Aguascalientes en el centro -->
   <g transform="translate(8, 8) scale(0.7)">
     <g filter="url(#logoTileShadow)">
       <rect x="14" y="18" width="172" height="172" rx="34" fill="#020B17" />
@@ -109,20 +107,33 @@
       <polygon points="127,124 87,160 34,160 73,124" fill="url(#lGoldBottom)" stroke="#FBBF24" stroke-width="1.8" stroke-linejoin="round" />
     </g>
 
-    <rect x="73" y="70" width="54" height="54" rx="6" fill="url(#lCoreGrad)" stroke="#FACC15" stroke-width="2.4" />
-    <circle cx="100" cy="83.5" r="5.5" fill="#0284C7" transform="translate(1, 2)" />
-    <circle cx="100" cy="83.5" r="5.5" fill="#FFFFFF" />
-    <rect x="95" y="93" width="10" height="22" rx="3" fill="#0284C7" transform="translate(1, 2)" />
-    <rect x="95" y="93" width="10" height="22" rx="3" fill="#FFFFFF" />
+    <!-- Centro Municipio de Aguascalientes -->
+    <rect x="73" y="70" width="54" height="54" rx="7" fill="url(#lAgsPlaque)" stroke="#FACC15" stroke-width="2.4" />
+    <g transform="translate(100, 84)">
+      <ellipse cx="-6.5" cy="-2" rx="4.2" ry="3.2" fill="#15803D" transform="rotate(-25 -6.5 -2)" />
+      <ellipse cx="6.5" cy="-2" rx="4.2" ry="3.2" fill="#15803D" transform="rotate(25 6.5 -2)" />
+      <ellipse cx="-4.5" cy="-6.5" rx="4" ry="3" fill="#22C55E" transform="rotate(-15 -4.5 -6.5)" />
+      <ellipse cx="4.5" cy="-6.5" rx="4" ry="3" fill="#22C55E" transform="rotate(15 4.5 -6.5)" />
+      <ellipse cx="0" cy="-9" rx="3.5" ry="4" fill="#16A34A" />
+      <ellipse cx="0" cy="-4.5" rx="4.8" ry="3.4" fill="#4ADE80" opacity="0.7" />
+      <path d="M-2.2,11 C-1.8,6 -1.5,2 -1.6,-1 L-5.2,-4.5 L-3.6,-5.6 L-0.8,-2.8 L-0.7,-6.5 L0.7,-6.5 L0.8,-2.8 L3.6,-5.6 L5.2,-4.5 L1.6,-1 C1.5,2 1.8,6 2.2,11 Z" fill="#1E3A8A" />
+    </g>
+    <text x="100" y="103.5" text-anchor="middle" font-family="'Montserrat', 'Plus Jakarta Sans', system-ui, sans-serif" font-weight="900" font-size="6.4" fill="#1E3A8A" letter-spacing="-0.2">Aguascalientes</text>
+    <g transform="translate(77, 106.2)">
+      <rect x="0" y="0" width="7.7" height="2.6" rx="1.2" fill="#22C55E" />
+      <rect x="7.5" y="0" width="7.7" height="2.6" fill="#06B6D4" />
+      <rect x="15.2" y="0" width="7.7" height="2.6" fill="#EC4899" />
+      <rect x="22.9" y="0" width="7.7" height="2.6" fill="#7E22CE" />
+      <rect x="30.6" y="0" width="7.7" height="2.6" fill="#DC2626" />
+      <rect x="38.3" y="0" width="7.7" height="2.6" rx="1.2" fill="#FACC15" />
+    </g>
+    <text x="100" y="115.6" text-anchor="middle" font-family="'Montserrat', 'Plus Jakarta Sans', system-ui, sans-serif" font-weight="800" font-size="3.6" fill="#1E3A8A" letter-spacing="0.2">LA CIUDAD DE TU VIDA</text>
   </g>
 
   <!-- Texto con Extrusión y Relieve 3D -->
   <g transform="translate(168, 86)" filter="url(#text3dGlow)">
-    <!-- Capa de extrusión profunda -->
     <text x="2.5" y="3" class="pima-title-depth" fill="#0C4A6E">PIMAGS</text>
-    <!-- Cara metálica frontal -->
     <text x="0" y="0" class="pima-title-depth" fill="url(#lTextFace)">PIMAGS</text>
-    <!-- Línea tricolor de acento institucional -->
     <rect x="2" y="12" width="185" height="3.5" rx="1.75" fill="url(#lAccentBar)" />
     <text x="2" y="38" class="pima-subtitle-3d" fill="#E2E8F0">Plataforma de Información Municipal</text>
   </g>
