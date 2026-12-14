@@ -98,8 +98,8 @@ window.MovilidadApp = {
 
   // Ruta de imagen miniatura según modalidad de transporte
   obtenerImagenModalidad(tipo) {
-    if (tipo === 'yovoy') return 'assets/img/movilidad/parada_yovoy.jpg';
-    if (tipo === 'combi') return 'assets/img/movilidad/ruta_combi.jpg';
+    if (tipo === 'yovoy') return 'assets/img/movilidad/parada_yovoy.jpg?v=20261214_v2';
+    if (tipo === 'combi') return 'assets/img/movilidad/ruta_combi.jpg?v=20261214_v2';
     if (tipo === 'ciclovia') return 'assets/img/movilidad/ciclovia.jpg';
     return '';
   },
@@ -833,7 +833,7 @@ window.MovilidadApp = {
         </div>
         <div class="space-y-1.5 text-xs">
           <div class="p-1.5 rounded-lg bg-sky-50/90 border border-sky-200/80 flex items-center gap-2">
-            <img src="assets/img/movilidad/parada_yovoy.jpg" alt="Parada YoVoy" class="w-12 h-9 rounded-md object-cover shrink-0 border border-sky-200" />
+            <img src="assets/img/movilidad/parada_yovoy.jpg?v=20261214_v2" alt="Parada YoVoy" class="w-12 h-9 rounded-md object-cover shrink-0 border border-sky-200" />
             <div class="flex-1 min-w-0">
               <div class="flex items-center justify-between gap-1">
                 <span class="font-bold text-sky-800 text-[11px] truncate">🚌 Parada YoVoy</span>
@@ -844,7 +844,7 @@ window.MovilidadApp = {
             </div>
           </div>
           <div class="p-1.5 rounded-lg bg-amber-50/90 border border-amber-200/80 flex items-center gap-2">
-            <img src="assets/img/movilidad/ruta_combi.jpg" alt="Parada Combi" class="w-12 h-9 rounded-md object-cover shrink-0 border border-amber-200" />
+            <img src="assets/img/movilidad/ruta_combi.jpg?v=20261214_v2" alt="Parada Combi" class="w-12 h-9 rounded-md object-cover shrink-0 border border-amber-200" />
             <div class="flex-1 min-w-0">
               <div class="flex items-center justify-between gap-1">
                 <span class="font-bold text-amber-800 text-[11px] truncate">🚐 Parada Combi</span>
@@ -1095,7 +1095,7 @@ window.MovilidadApp = {
           <div class="p-4 rounded-xl bg-sky-950/40 border border-sky-500/30 flex flex-col justify-between space-y-3">
             <div class="space-y-2.5">
               <div class="relative w-full h-24 rounded-lg overflow-hidden border border-sky-500/30 bg-slate-900">
-                <img src="assets/img/movilidad/parada_yovoy.jpg" alt="Parada YoVoy" class="w-full h-full object-cover" loading="lazy" />
+                <img src="assets/img/movilidad/parada_yovoy.jpg?v=20261214_v2" alt="Parada YoVoy" class="w-full h-full object-cover" loading="lazy" />
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
                 <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-sky-600/90 text-white font-bold text-[11px] font-mono shadow">
                   ${yFmt.distStr}
@@ -1142,7 +1142,7 @@ window.MovilidadApp = {
           <div class="p-4 rounded-xl bg-amber-950/40 border border-amber-500/30 flex flex-col justify-between space-y-3">
             <div class="space-y-2.5">
               <div class="relative w-full h-24 rounded-lg overflow-hidden border border-amber-500/30 bg-slate-900">
-                <img src="assets/img/movilidad/ruta_combi.jpg" alt="Parada y Ruta de Combi" class="w-full h-full object-cover" loading="lazy" />
+                <img src="assets/img/movilidad/ruta_combi.jpg?v=20261214_v2" alt="Parada y Ruta de Combi" class="w-full h-full object-cover" loading="lazy" />
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
                 <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-amber-500/90 text-slate-950 font-bold text-[11px] font-mono shadow">
                   ${cbFmt.distStr}
@@ -1986,7 +1986,7 @@ window.MovilidadApp = {
         <div class="space-y-1.5">
           <!-- Autobús -->
           <div class="p-2 rounded-xl bg-sky-50 border border-sky-200 flex items-center gap-2">
-            <img src="assets/img/movilidad/parada_yovoy.jpg" alt="Parada YoVoy" class="w-12 h-9 rounded-md object-cover shrink-0 border border-sky-200" />
+            <img src="assets/img/movilidad/parada_yovoy.jpg?v=20261214_v2" alt="Parada YoVoy" class="w-12 h-9 rounded-md object-cover shrink-0 border border-sky-200" />
             <div class="flex-1 min-w-0">
               <div class="flex items-center justify-between gap-1">
                 <span class="font-bold text-sky-800 text-[11px] truncate">🚌 Parada YoVoy</span>
@@ -1998,7 +1998,7 @@ window.MovilidadApp = {
           </div>
           <!-- Combi -->
           <div class="p-2 rounded-xl bg-amber-50 border border-amber-200 flex items-center gap-2">
-            <img src="assets/img/movilidad/ruta_combi.jpg" alt="Parada Combi" class="w-12 h-9 rounded-md object-cover shrink-0 border border-amber-200" />
+            <img src="assets/img/movilidad/ruta_combi.jpg?v=20261214_v2" alt="Parada Combi" class="w-12 h-9 rounded-md object-cover shrink-0 border border-amber-200" />
             <div class="flex-1 min-w-0">
               <div class="flex items-center justify-between gap-1">
                 <span class="font-bold text-amber-800 text-[11px] truncate">🚐 Parada Combi</span>
