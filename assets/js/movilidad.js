@@ -100,7 +100,7 @@ window.MovilidadApp = {
   obtenerImagenModalidad(tipo) {
     if (tipo === 'yovoy') return 'assets/img/movilidad/parada_yovoy.jpg?v=20261214_v2';
     if (tipo === 'combi') return 'assets/img/movilidad/ruta_combi.jpg?v=20261214_v2';
-    if (tipo === 'ciclovia') return 'assets/img/movilidad/ciclovia.jpg';
+    if (tipo === 'ciclovia') return 'assets/img/movilidad/ciclovia.jpg?v=20261214_v3';
     return '';
   },
 
@@ -855,7 +855,7 @@ window.MovilidadApp = {
             </div>
           </div>
           <div class="p-1.5 rounded-lg bg-emerald-50/90 border border-emerald-200/80 flex items-center gap-2">
-            <img src="assets/img/movilidad/ciclovia.jpg" alt="Ciclovía" class="w-12 h-9 rounded-md object-cover shrink-0 border border-emerald-200" />
+            <img src="assets/img/movilidad/ciclovia.jpg?v=20261214_v3" alt="Ciclovía" class="w-12 h-9 rounded-md object-cover shrink-0 border border-emerald-200" />
             <div class="flex-1 min-w-0">
               <div class="flex items-center justify-between gap-1">
                 <span class="font-bold text-emerald-800 text-[11px] truncate">🚲 Ciclovía</span>
@@ -1189,7 +1189,7 @@ window.MovilidadApp = {
           <div class="p-4 rounded-xl bg-emerald-950/40 border border-emerald-500/30 flex flex-col justify-between space-y-3">
             <div class="space-y-2.5">
               <div class="relative w-full h-24 rounded-lg overflow-hidden border border-emerald-500/30 bg-slate-900">
-                <img src="assets/img/movilidad/ciclovia.jpg" alt="Ciclovía más cercana" class="w-full h-full object-cover" loading="lazy" />
+                <img src="assets/img/movilidad/ciclovia.jpg?v=20261214_v3" alt="Ciclovía más cercana" class="w-full h-full object-cover" loading="lazy" />
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
                 <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-emerald-600/90 text-white font-bold text-[11px] font-mono shadow">
                   ${cFmt.distStr}
@@ -2010,7 +2010,7 @@ window.MovilidadApp = {
           </div>
           <!-- Ciclovía -->
           <div class="p-2 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center gap-2">
-            <img src="assets/img/movilidad/ciclovia.jpg" alt="Ciclovía" class="w-12 h-9 rounded-md object-cover shrink-0 border border-emerald-200" />
+            <img src="assets/img/movilidad/ciclovia.jpg?v=20261214_v3" alt="Ciclovía" class="w-12 h-9 rounded-md object-cover shrink-0 border border-emerald-200" />
             <div class="flex-1 min-w-0">
               <div class="flex items-center justify-between gap-1">
                 <span class="font-bold text-emerald-800 text-[11px] truncate">🚲 Ciclovía más cercana</span>
