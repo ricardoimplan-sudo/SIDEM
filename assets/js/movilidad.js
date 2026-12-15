@@ -1700,15 +1700,18 @@ window.MovilidadApp = {
     if (!window.PARADAS_CAMIONES || !Array.isArray(window.PARADAS_CAMIONES)) return group;
 
     try {
+      const iconParadaYoVoy = (window.crearIconoVisor) ? window.crearIconoVisor('parada_bus', '#0284c7', 17) : null;
       window.PARADAS_CAMIONES.forEach(s => {
-        const marker = L.circleMarker([s.lat, s.lng], {
-          radius: 5,
-          fillColor: '#0284c7',
-          color: '#ffffff',
-          weight: 1.5,
-          opacity: 1,
-          fillOpacity: 0.9
-        });
+        const marker = iconParadaYoVoy
+          ? L.marker([s.lat, s.lng], { icon: iconParadaYoVoy })
+          : L.circleMarker([s.lat, s.lng], {
+              radius: 5,
+              fillColor: '#0284c7',
+              color: '#ffffff',
+              weight: 1.5,
+              opacity: 1,
+              fillOpacity: 0.9
+            });
 
         marker.bindPopup(this.crearPopupHtmlParadaYoVoy(s));
         group.addLayer(marker);
@@ -1743,15 +1746,18 @@ window.MovilidadApp = {
     if (!window.PARADAS_COMBIS || !Array.isArray(window.PARADAS_COMBIS)) return group;
 
     try {
+      const iconParadaCombi = (window.crearIconoVisor) ? window.crearIconoVisor('parada_combi', '#f59e0b', 17) : null;
       window.PARADAS_COMBIS.forEach(s => {
-        const marker = L.circleMarker([s.lat, s.lng], {
-          radius: 5,
-          fillColor: '#f59e0b',
-          color: '#ffffff',
-          weight: 1.5,
-          opacity: 1,
-          fillOpacity: 0.95
-        });
+        const marker = iconParadaCombi
+          ? L.marker([s.lat, s.lng], { icon: iconParadaCombi })
+          : L.circleMarker([s.lat, s.lng], {
+              radius: 5,
+              fillColor: '#f59e0b',
+              color: '#ffffff',
+              weight: 1.5,
+              opacity: 1,
+              fillOpacity: 0.95
+            });
 
         marker.bindPopup(this.crearPopupHtmlParadaCombi(s));
         group.addLayer(marker);

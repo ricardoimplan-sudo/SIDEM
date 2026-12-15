@@ -50,6 +50,8 @@ window.ServiciosPublicosApp = {
       this.layerVerdes = layerVerdes;
       this.marcadoresContenedores = {};
 
+      const iconVerde = (window.crearIconoVisor) ? window.crearIconoVisor('cont_verde', '#16a34a', 20) : null;
+      const iconAmarillo = (window.crearIconoVisor) ? window.crearIconoVisor('cont_amarillo', '#eab308', 15) : null;
       const markersAmarillos = [];
       window.CONTENEDORES_DATA.forEach(c => {
         if (!c.lat || !c.lng) return;
@@ -60,13 +62,15 @@ window.ServiciosPublicosApp = {
 
         let marker;
         if (esVerde) {
-          marker = L.circleMarker([c.lat, c.lng], {
-            radius: 7,
-            fillColor: '#16a34a',
-            color: '#ffffff',
-            weight: 2,
-            fillOpacity: 1
-          });
+          marker = iconVerde
+            ? L.marker([c.lat, c.lng], { icon: iconVerde })
+            : L.circleMarker([c.lat, c.lng], {
+                radius: 7,
+                fillColor: '#16a34a',
+                color: '#ffffff',
+                weight: 2,
+                fillOpacity: 1
+              });
 
           marker.bindPopup(`
             <div class="p-2 space-y-1.5 text-xs font-sans max-w-[270px]">
@@ -94,13 +98,15 @@ window.ServiciosPublicosApp = {
 
           marker.addTo(layerVerdes);
         } else {
-          marker = L.circleMarker([c.lat, c.lng], {
-            radius: 5,
-            fillColor: '#eab308',
-            color: '#713f12',
-            weight: 1.2,
-            fillOpacity: 0.95
-          });
+          marker = iconAmarillo
+            ? L.marker([c.lat, c.lng], { icon: iconAmarillo })
+            : L.circleMarker([c.lat, c.lng], {
+                radius: 5,
+                fillColor: '#eab308',
+                color: '#713f12',
+                weight: 1.2,
+                fillOpacity: 0.95
+              });
 
           marker.bindPopup(`
             <div class="p-2 space-y-1.5 text-xs font-sans max-w-[260px]">
@@ -200,13 +206,19 @@ window.ServiciosPublicosApp = {
           }).addTo(visorCapas.parques_ssp).bindPopup(popupHtml);
         }
 
-        L.circleMarker([p.lat, p.lng], {
-          radius: 5.5,
-          fillColor: '#16a34a',
-          color: '#ffffff',
-          weight: 2,
-          fillOpacity: 0.95
-        }).addTo(visorCapas.parques_ssp).bindPopup(popupHtml);
+        if (window.crearIconoVisor) {
+          L.marker([p.lat, p.lng], {
+            icon: window.crearIconoVisor('verde', '#16a34a', 18)
+          }).addTo(visorCapas.parques_ssp).bindPopup(popupHtml);
+        } else {
+          L.circleMarker([p.lat, p.lng], {
+            radius: 5.5,
+            fillColor: '#16a34a',
+            color: '#ffffff',
+            weight: 2,
+            fillOpacity: 0.95
+          }).addTo(visorCapas.parques_ssp).bindPopup(popupHtml);
+        }
       });
 
     } catch(e) {
