@@ -20,10 +20,10 @@ var PIMAGS_DATA = {
 
   // Métricas Clave Principales
   metricas: [
-    { id: "poblacion", valor: "948,990", etiqueta: "Habitantes en el Municipio", icono: "users", cambio: "+1.2% anual", tendencia: "up" },
-    { id: "viviendas", valor: "284,350", etiqueta: "Viviendas Particulares Habitadas", icono: "home", cambio: "98.4% con servicios", tendencia: "up" },
-    { id: "equipamiento", valor: "1,420+", etiqueta: "Espacios de Equipamiento Urbano", icono: "building-2", cambio: "Georreferenciados", tendencia: "neutral" },
-    { id: "obras", valor: "350+", etiqueta: "Obras y Proyectos Municipales", icono: "hard-hat", cambio: "Monitoreadas", tendencia: "up" }
+    { id: "poblacion", valor: "948,990", etiqueta: "Habitantes en el Municipio", icono: "users", cambio: "Censo INEGI 2020", tendencia: "up" },
+    { id: "viviendas", valor: "265,180", etiqueta: "Viviendas Particulares Habitadas", icono: "home", cambio: "99.2% con servicios", tendencia: "up" },
+    { id: "equipamiento", valor: "48,908", etiqueta: "Espacios de Equipamiento Urbano", icono: "building-2", cambio: "2,613 públicos • Georref.", tendencia: "neutral" },
+    { id: "obras", valor: "378", etiqueta: "Obras y Proyectos Municipales", icono: "hard-hat", cambio: "2022–2026 Monitoreadas", tendencia: "up" }
   ],
 
   // Accesos Rápidos Principales
@@ -98,7 +98,7 @@ var PIMAGS_DATA = {
       resumenCompleto: "Compilación de instrumentos normativos, diagnósticos territoriales, reglamentación interior y el Plan Municipal de Desarrollo que rige la planeación estratégica y el crecimiento ordenado del Municipio de Aguascalientes.",
       indicadores: [
         { etiqueta: "Superficie Municipal", valor: "1,178.85 km²", icono: "map" },
-        { etiqueta: "Delegaciones", valor: "8 Demarcaciones", icono: "compass" },
+        { etiqueta: "Delegaciones", valor: "16 Demarcaciones", icono: "compass" },
         { etiqueta: "Población Total", valor: "948,990 hab.", icono: "users" },
         { etiqueta: "Grado de Urbanización", valor: "89.2% Urbano", icono: "building" }
       ],
