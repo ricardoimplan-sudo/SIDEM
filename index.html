@@ -3308,9 +3308,11 @@
       const inner = paths[tipo] || paths.pin;
       const strokeC = (tipo === 'cont_amarillo') ? '#422006' : '#ffffff';
       const borderC = (tipo === 'cont_amarillo') ? '#713f12' : '#ffffff';
+      const borderW = (tipo === 'delegacion') ? '2px' : '1.5px';
+      const shadowCss = (tipo === 'delegacion') ? '0 3px 10px rgba(225,20,130,0.48)' : '0 2px 5px rgba(15,23,42,0.4)';
       const radius = Math.max(4, Math.round(s * 0.28));
       const pad = Math.max(2, Math.round(s * 0.16));
-      const html = `<div style="width:${s}px;height:${s}px;border-radius:${radius}px;background:${fill};border:1.5px solid ${borderC};box-shadow:0 2px 5px rgba(15,23,42,0.4);display:flex;align-items:center;justify-content:center;padding:${pad}px;box-sizing:border-box;"><svg viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="${strokeC}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${inner}</svg></div>`;
+      const html = `<div style="width:${s}px;height:${s}px;border-radius:${radius}px;background:${fill};border:${borderW} solid ${borderC};box-shadow:${shadowCss};display:flex;align-items:center;justify-content:center;padding:${pad}px;box-sizing:border-box;"><svg viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="${strokeC}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${inner}</svg></div>`;
       return L.divIcon({
         html: html,
         className: 'visor-svg-icon',
@@ -4200,8 +4202,8 @@
             : d.poblacion;
 
           const marker = L.circleMarker([d.lat, d.lng], {
-            radius: 9,
-            fillColor: d.color,
+            radius: 10,
+            fillColor: '#E11482',
             color: '#ffffff',
             weight: 2.5,
             opacity: 1,
@@ -4212,7 +4214,7 @@
             <div class="p-2 space-y-1.5 min-w-[210px]">
               <div class="flex items-center justify-between gap-2 border-b border-slate-100 pb-1.5">
                 <span class="font-bold text-slate-900 text-sm">${d.nombre}</span>
-                <span class="w-3 h-3 rounded-full" style="background:${d.color}"></span>
+                <span class="w-3 h-3 rounded-full" style="background:#E11482"></span>
               </div>
               <p class="text-xs text-slate-600 leading-snug">${d.desc}</p>
               <div class="flex items-center justify-between text-xs pt-1">
@@ -4427,7 +4429,8 @@
             : d.poblacion;
 
           L.marker([d.lat, d.lng], {
-            icon: window.crearIconoVisor('delegacion', d.color, 26)
+            icon: window.crearIconoVisor('delegacion', '#E11482', 32),
+            zIndexOffset: 600
           }).addTo(visorCapas.delegaciones).bindPopup(`
             <div class="p-2 space-y-1">
               <span class="font-bold text-slate-900 text-sm block">${d.nombre}</span>
@@ -5257,7 +5260,7 @@
             html += `
               <div onclick="irADelegacionVisor('${d.id}')" class="p-2 hover:bg-white/10 rounded-xl cursor-pointer transition flex items-center justify-between border-b border-white/5">
                 <div class="flex items-center gap-2">
-                  <span class="w-2.5 h-2.5 rounded-full" style="background:${d.color}"></span>
+                  <span class="w-2.5 h-2.5 rounded-full" style="background:#E11482"></span>
                   <div>
                     <strong class="text-xs text-white block">${d.nombre}</strong>
                     <span class="text-[10px] text-slate-400">${pobStr}</span>
