@@ -69,7 +69,11 @@ const CENSO_MUNICIPAL = {
   "sin_cister_pob": 519818,
   "cister_cov_viv": 258348,
   "cister_cov_pct": 97.4,
-  "sin_cister_pct": 53.6
+  "sin_cister_pct": 53.6,
+  "vph_tinaco": 192288,
+  "sin_tinaco_viv": 66060,
+  "sin_tinaco_pob": 247448,
+  "sin_tinaco_pct": 25.6
 };
 
 const CENSO_DELEGACIONES = {
@@ -128,7 +132,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 4623,
     "cister_cov_viv": 1731,
     "cister_cov_pct": 73.6,
-    "sin_cister_pct": 61.4
+    "sin_cister_pct": 61.4,
+    "vph_tinaco": 1532,
+    "sin_tinaco_viv": 199,
+    "sin_tinaco_pob": 865,
+    "sin_tinaco_pct": 11.5
   },
   "Cañada Honda": {
     "nombre": "Cañada Honda",
@@ -186,7 +194,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 16370,
     "cister_cov_viv": 4790,
     "cister_cov_pct": 100.0,
-    "sin_cister_pct": 76.8
+    "sin_cister_pct": 76.8,
+    "vph_tinaco": 3852,
+    "sin_tinaco_viv": 938,
+    "sin_tinaco_pob": 4327,
+    "sin_tinaco_pct": 19.6
   },
   "Centro Oriente": {
     "nombre": "Centro Oriente",
@@ -245,7 +257,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 25501,
     "cister_cov_viv": 19423,
     "cister_cov_pct": 100.0,
-    "sin_cister_pct": 39.6
+    "sin_cister_pct": 39.6,
+    "vph_tinaco": 15668,
+    "sin_tinaco_viv": 3755,
+    "sin_tinaco_pob": 12484,
+    "sin_tinaco_pct": 19.3
   },
   "Centro Poniente": {
     "nombre": "Centro Poniente",
@@ -301,7 +317,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 13876,
     "cister_cov_viv": 15162,
     "cister_cov_pct": 99.6,
-    "sin_cister_pct": 26.5
+    "sin_cister_pct": 26.5,
+    "vph_tinaco": 13533,
+    "sin_tinaco_viv": 1629,
+    "sin_tinaco_pob": 5629,
+    "sin_tinaco_pct": 10.7
   },
   "Guadalupe Peralta": {
     "nombre": "Guadalupe Peralta",
@@ -361,7 +381,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 69702,
     "cister_cov_viv": 25346,
     "cister_cov_pct": 100.0,
-    "sin_cister_pct": 71.2
+    "sin_cister_pct": 71.2,
+    "vph_tinaco": 20952,
+    "sin_tinaco_viv": 4394,
+    "sin_tinaco_pob": 17773,
+    "sin_tinaco_pct": 17.3
   },
   "Insurgentes": {
     "nombre": "Insurgentes",
@@ -418,7 +442,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 45923,
     "cister_cov_viv": 23940,
     "cister_cov_pct": 100.0,
-    "sin_cister_pct": 49.8
+    "sin_cister_pct": 49.8,
+    "vph_tinaco": 16538,
+    "sin_tinaco_viv": 7402,
+    "sin_tinaco_pob": 27518,
+    "sin_tinaco_pct": 30.9
   },
   "Morelos": {
     "nombre": "Morelos",
@@ -475,7 +503,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 35660,
     "cister_cov_viv": 19704,
     "cister_cov_pct": 100.0,
-    "sin_cister_pct": 51.4
+    "sin_cister_pct": 51.4,
+    "vph_tinaco": 16056,
+    "sin_tinaco_viv": 3648,
+    "sin_tinaco_pob": 13009,
+    "sin_tinaco_pct": 18.5
   },
   "Mujeres Ilustres": {
     "nombre": "Mujeres Ilustres",
@@ -534,7 +566,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 54378,
     "cister_cov_viv": 22627,
     "cister_cov_pct": 99.6,
-    "sin_cister_pct": 65.5
+    "sin_cister_pct": 65.5,
+    "vph_tinaco": 15177,
+    "sin_tinaco_viv": 7450,
+    "sin_tinaco_pob": 26314,
+    "sin_tinaco_pct": 32.9
   },
   "Ojocaliente": {
     "nombre": "Ojocaliente",
@@ -593,7 +629,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 49098,
     "cister_cov_viv": 16943,
     "cister_cov_pct": 100.0,
-    "sin_cister_pct": 75.0
+    "sin_cister_pct": 75.0,
+    "vph_tinaco": 10975,
+    "sin_tinaco_viv": 5968,
+    "sin_tinaco_pob": 22855,
+    "sin_tinaco_pct": 35.2
   },
   "Peñuelas": {
     "nombre": "Peñuelas",
@@ -649,7 +689,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 1310,
     "cister_cov_viv": 541,
     "cister_cov_pct": 12.8,
-    "sin_cister_pct": 52.9
+    "sin_cister_pct": 52.9,
+    "vph_tinaco": 433,
+    "sin_tinaco_viv": 108,
+    "sin_tinaco_pob": 495,
+    "sin_tinaco_pct": 20.0
   },
   "Pocitos": {
     "nombre": "Pocitos",
@@ -708,7 +752,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 11031,
     "cister_cov_viv": 19750,
     "cister_cov_pct": 100.0,
-    "sin_cister_pct": 15.8
+    "sin_cister_pct": 15.8,
+    "vph_tinaco": 15971,
+    "sin_tinaco_viv": 3779,
+    "sin_tinaco_pob": 14164,
+    "sin_tinaco_pct": 19.1
   },
   "Pozo Bravo": {
     "nombre": "Pozo Bravo",
@@ -765,7 +813,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 46132,
     "cister_cov_viv": 25063,
     "cister_cov_pct": 100.0,
-    "sin_cister_pct": 49.9
+    "sin_cister_pct": 49.9,
+    "vph_tinaco": 18524,
+    "sin_tinaco_viv": 6539,
+    "sin_tinaco_pob": 25244,
+    "sin_tinaco_pct": 26.1
   },
   "Salto de los Salado": {
     "nombre": "Salto de los Salado",
@@ -821,7 +873,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 1092,
     "cister_cov_viv": 445,
     "cister_cov_pct": 17.2,
-    "sin_cister_pct": 60.0
+    "sin_cister_pct": 60.0,
+    "vph_tinaco": 47,
+    "sin_tinaco_viv": 398,
+    "sin_tinaco_pob": 1809,
+    "sin_tinaco_pct": 89.4
   },
   "San Marcos": {
     "nombre": "San Marcos",
@@ -878,7 +934,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 19776,
     "cister_cov_viv": 20094,
     "cister_cov_pct": 98.8,
-    "sin_cister_pct": 28.0
+    "sin_cister_pct": 28.0,
+    "vph_tinaco": 12667,
+    "sin_tinaco_viv": 7427,
+    "sin_tinaco_pob": 26602,
+    "sin_tinaco_pct": 37.0
   },
   "Santa Anita": {
     "nombre": "Santa Anita",
@@ -935,7 +995,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 50756,
     "cister_cov_viv": 19342,
     "cister_cov_pct": 100.0,
-    "sin_cister_pct": 68.9
+    "sin_cister_pct": 68.9,
+    "vph_tinaco": 14710,
+    "sin_tinaco_viv": 4632,
+    "sin_tinaco_pob": 18166,
+    "sin_tinaco_pct": 23.9
   },
   "Villas de Nuestra Señora de la Asunción": {
     "nombre": "Villas de Nuestra Señora de la Asunción",
@@ -992,7 +1056,11 @@ const CENSO_DELEGACIONES = {
     "sin_cister_pob": 74590,
     "cister_cov_viv": 23447,
     "cister_cov_pct": 100.0,
-    "sin_cister_pct": 82.5
+    "sin_cister_pct": 82.5,
+    "vph_tinaco": 15653,
+    "sin_tinaco_viv": 7794,
+    "sin_tinaco_pob": 30194,
+    "sin_tinaco_pct": 33.2
   }
 };
 
@@ -1062,7 +1130,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 155,
     "sin_cister_viv": 656,
     "sin_cister_pob": 3037,
-    "cister_cov_viv": 811
+    "cister_cov_viv": 811,
+    "vph_tinaco": 577,
+    "sin_tinaco_viv": 234,
+    "sin_tinaco_pob": 1083
   },
   {
     "nombre": "TIERRA Y LIBERTAD",
@@ -1131,7 +1202,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 97,
     "sin_cister_viv": 288,
     "sin_cister_pob": 1250,
-    "cister_cov_viv": 385
+    "cister_cov_viv": 385,
+    "vph_tinaco": 238,
+    "sin_tinaco_viv": 147,
+    "sin_tinaco_pob": 638
   },
   {
     "nombre": "VILLAS DEL RIO",
@@ -1197,7 +1271,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 18,
     "sin_cister_viv": 923,
     "sin_cister_pob": 3207,
-    "cister_cov_viv": 941
+    "cister_cov_viv": 941,
+    "vph_tinaco": 361,
+    "sin_tinaco_viv": 580,
+    "sin_tinaco_pob": 2076
   },
   {
     "nombre": "2 DE OCTUBRE",
@@ -1262,7 +1339,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 26,
     "sin_cister_viv": 134,
     "sin_cister_pob": 636,
-    "cister_cov_viv": 160
+    "cister_cov_viv": 160,
+    "vph_tinaco": 94,
+    "sin_tinaco_viv": 66,
+    "sin_tinaco_pob": 314
   },
   {
     "nombre": "NORIAS DE PASO HONDO",
@@ -1329,7 +1409,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 19,
     "sin_cister_viv": 259,
     "sin_cister_pob": 1357,
-    "cister_cov_viv": 278
+    "cister_cov_viv": 278,
+    "vph_tinaco": 144,
+    "sin_tinaco_viv": 134,
+    "sin_tinaco_pob": 702
   },
   {
     "nombre": "VALLE DEL BICENTENARIO",
@@ -1395,7 +1478,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 13,
     "sin_cister_viv": 55,
     "sin_cister_pob": 302,
-    "cister_cov_viv": 68
+    "cister_cov_viv": 68,
+    "vph_tinaco": 34,
+    "sin_tinaco_viv": 34,
+    "sin_tinaco_pob": 187
   },
   {
     "nombre": "VISTA HERMOSA",
@@ -1460,7 +1546,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 6,
     "sin_cister_viv": 10,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 16
+    "cister_cov_viv": 16,
+    "vph_tinaco": 14,
+    "sin_tinaco_viv": 2,
+    "sin_tinaco_pob": 0
   },
   {
     "nombre": "JALTOMATE",
@@ -1525,7 +1614,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 178,
     "sin_cister_viv": 446,
     "sin_cister_pob": 1958,
-    "cister_cov_viv": 624
+    "cister_cov_viv": 624,
+    "vph_tinaco": 554,
+    "sin_tinaco_viv": 70,
+    "sin_tinaco_pob": 307
   },
   {
     "nombre": "LAS CAÑADAS",
@@ -1590,7 +1682,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 61,
     "sin_cister_viv": 300,
     "sin_cister_pob": 1128,
-    "cister_cov_viv": 361
+    "cister_cov_viv": 361,
+    "vph_tinaco": 336,
+    "sin_tinaco_viv": 25,
+    "sin_tinaco_pob": 94
   },
   {
     "nombre": "LA HUERTA",
@@ -1655,7 +1750,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 94,
     "sin_cister_viv": 459,
     "sin_cister_pob": 2075,
-    "cister_cov_viv": 553
+    "cister_cov_viv": 553,
+    "vph_tinaco": 515,
+    "sin_tinaco_viv": 38,
+    "sin_tinaco_pob": 172
   },
   {
     "nombre": "AMBROSIA",
@@ -1721,7 +1819,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 3,
     "sin_cister_viv": 51,
     "sin_cister_pob": 171,
-    "cister_cov_viv": 54
+    "cister_cov_viv": 54,
+    "vph_tinaco": 28,
+    "sin_tinaco_viv": 26,
+    "sin_tinaco_pob": 87
   },
   {
     "nombre": "COLINAS DE SAN PATRICIO",
@@ -1787,7 +1888,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 102,
     "sin_cister_viv": 111,
     "sin_cister_pob": 329,
-    "cister_cov_viv": 213
+    "cister_cov_viv": 213,
+    "vph_tinaco": 211,
+    "sin_tinaco_viv": 2,
+    "sin_tinaco_pob": 6
   },
   {
     "nombre": "REAL DEL SOL",
@@ -1852,7 +1956,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 200,
     "sin_cister_viv": 2011,
     "sin_cister_pob": 6935,
-    "cister_cov_viv": 2211
+    "cister_cov_viv": 2211,
+    "vph_tinaco": 2191,
+    "sin_tinaco_viv": 20,
+    "sin_tinaco_pob": 70
   },
   {
     "nombre": "VILLA DE LAS NORIAS II",
@@ -1917,7 +2024,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1,
     "sin_cister_viv": 17,
     "sin_cister_pob": 67,
-    "cister_cov_viv": 18
+    "cister_cov_viv": 18,
+    "vph_tinaco": 9,
+    "sin_tinaco_viv": 9,
+    "sin_tinaco_pob": 35
   },
   {
     "nombre": "CAMINO REAL",
@@ -1982,7 +2092,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 49,
     "sin_cister_viv": 182,
     "sin_cister_pob": 541,
-    "cister_cov_viv": 231
+    "cister_cov_viv": 231,
+    "vph_tinaco": 183,
+    "sin_tinaco_viv": 48,
+    "sin_tinaco_pob": 143
   },
   {
     "nombre": "CUMBRES III",
@@ -2049,7 +2162,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 141,
     "sin_cister_viv": 738,
     "sin_cister_pob": 3314,
-    "cister_cov_viv": 879
+    "cister_cov_viv": 879,
+    "vph_tinaco": 651,
+    "sin_tinaco_viv": 228,
+    "sin_tinaco_pob": 1024
   },
   {
     "nombre": "RESIDENCIAL ASTURIAS",
@@ -2114,7 +2230,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1,
     "sin_cister_viv": 18,
     "sin_cister_pob": 62,
-    "cister_cov_viv": 19
+    "cister_cov_viv": 19,
+    "vph_tinaco": 10,
+    "sin_tinaco_viv": 9,
+    "sin_tinaco_pob": 31
   },
   {
     "nombre": "POZO EL TRIGO",
@@ -2179,7 +2298,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 11,
     "sin_cister_viv": 16,
     "sin_cister_pob": 57,
-    "cister_cov_viv": 27
+    "cister_cov_viv": 27,
+    "vph_tinaco": 24,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 11
   },
   {
     "nombre": "SAN ANTONIO PRIMERO DE LOS PEDROZA [CONGREGACION]",
@@ -2244,7 +2366,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 10,
     "sin_cister_viv": 15,
     "sin_cister_pob": 61,
-    "cister_cov_viv": 25
+    "cister_cov_viv": 25,
+    "vph_tinaco": 22,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 12
   },
   {
     "nombre": "AMPLIACION DE CALVILLITO (COLONIA LA HERRADA)",
@@ -2309,7 +2434,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 10,
     "sin_cister_viv": 16,
     "sin_cister_pob": 70,
-    "cister_cov_viv": 26
+    "cister_cov_viv": 26,
+    "vph_tinaco": 23,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 13
   },
   {
     "nombre": "EJIDO SAN ANTONIO DE LOS PEDROZA",
@@ -2374,7 +2502,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 17,
     "sin_cister_viv": 27,
     "sin_cister_pob": 107,
-    "cister_cov_viv": 44
+    "cister_cov_viv": 44,
+    "vph_tinaco": 39,
+    "sin_tinaco_viv": 5,
+    "sin_tinaco_pob": 20
   },
   {
     "nombre": "TANQUE EL TRIGO",
@@ -2439,7 +2570,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 29,
     "sin_cister_viv": 46,
     "sin_cister_pob": 196,
-    "cister_cov_viv": 75
+    "cister_cov_viv": 75,
+    "vph_tinaco": 67,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 34
   },
   {
     "nombre": "PARQUE INDUSTRIAL MICROPRODUCTIVO RAFAEL MEDINA",
@@ -2504,7 +2638,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 29,
     "sin_cister_viv": 46,
     "sin_cister_pob": 196,
-    "cister_cov_viv": 75
+    "cister_cov_viv": 75,
+    "vph_tinaco": 67,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 34
   },
   {
     "nombre": "CHE GUEVARA [COLONIA]",
@@ -2569,7 +2706,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 15,
     "sin_cister_viv": 79,
     "sin_cister_pob": 373,
-    "cister_cov_viv": 94
+    "cister_cov_viv": 94,
+    "vph_tinaco": 55,
+    "sin_tinaco_viv": 39,
+    "sin_tinaco_pob": 184
   },
   {
     "nombre": "SAN JOSE DE LA ORDEÑA",
@@ -2634,7 +2774,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 45,
     "sin_cister_viv": 71,
     "sin_cister_pob": 312,
-    "cister_cov_viv": 116
+    "cister_cov_viv": 116,
+    "vph_tinaco": 103,
+    "sin_tinaco_viv": 13,
+    "sin_tinaco_pob": 57
   },
   {
     "nombre": "EL COLORADO (EL SOYATAL)",
@@ -2699,7 +2842,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 45,
     "sin_cister_viv": 71,
     "sin_cister_pob": 286,
-    "cister_cov_viv": 116
+    "cister_cov_viv": 116,
+    "vph_tinaco": 103,
+    "sin_tinaco_viv": 13,
+    "sin_tinaco_pob": 52
   },
   {
     "nombre": "BORROTES",
@@ -2764,7 +2910,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 23,
     "sin_cister_viv": 113,
     "sin_cister_pob": 449,
-    "cister_cov_viv": 136
+    "cister_cov_viv": 136,
+    "vph_tinaco": 127,
+    "sin_tinaco_viv": 9,
+    "sin_tinaco_pob": 36
   },
   {
     "nombre": "CAÑADA HONDA [ESTACION]",
@@ -2829,7 +2978,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 23,
     "sin_cister_viv": 113,
     "sin_cister_pob": 449,
-    "cister_cov_viv": 136
+    "cister_cov_viv": 136,
+    "vph_tinaco": 127,
+    "sin_tinaco_viv": 9,
+    "sin_tinaco_pob": 36
   },
   {
     "nombre": "EL CONEJAL",
@@ -2894,7 +3046,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 93,
     "sin_cister_viv": 146,
     "sin_cister_pob": 717,
-    "cister_cov_viv": 239
+    "cister_cov_viv": 239,
+    "vph_tinaco": 212,
+    "sin_tinaco_viv": 27,
+    "sin_tinaco_pob": 133
   },
   {
     "nombre": "SANTA MARIA DE GALLARDO",
@@ -2959,7 +3114,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 71,
     "sin_cister_viv": 179,
     "sin_cister_pob": 775,
-    "cister_cov_viv": 250
+    "cister_cov_viv": 250,
+    "vph_tinaco": 222,
+    "sin_tinaco_viv": 28,
+    "sin_tinaco_pob": 121
   },
   {
     "nombre": "AMAPOLAS DEL RIO",
@@ -3024,7 +3182,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 71,
     "sin_cister_viv": 179,
     "sin_cister_pob": 775,
-    "cister_cov_viv": 250
+    "cister_cov_viv": 250,
+    "vph_tinaco": 222,
+    "sin_tinaco_viv": 28,
+    "sin_tinaco_pob": 121
   },
   {
     "nombre": "REVOLUCION",
@@ -3089,7 +3250,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 59,
     "sin_cister_viv": 92,
     "sin_cister_pob": 404,
-    "cister_cov_viv": 151
+    "cister_cov_viv": 151,
+    "vph_tinaco": 134,
+    "sin_tinaco_viv": 17,
+    "sin_tinaco_pob": 75
   },
   {
     "nombre": "MERCADITO II",
@@ -3154,7 +3318,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 11,
     "sin_cister_viv": 18,
     "sin_cister_pob": 63,
-    "cister_cov_viv": 29
+    "cister_cov_viv": 29,
+    "vph_tinaco": 26,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 11
   },
   {
     "nombre": "DE LOS RUELAS",
@@ -3219,7 +3386,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 30,
     "sin_cister_viv": 48,
     "sin_cister_pob": 200,
-    "cister_cov_viv": 78
+    "cister_cov_viv": 78,
+    "vph_tinaco": 69,
+    "sin_tinaco_viv": 9,
+    "sin_tinaco_pob": 38
   },
   {
     "nombre": "GUANAJUATO",
@@ -3284,7 +3454,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 73,
     "sin_cister_viv": 116,
     "sin_cister_pob": 516,
-    "cister_cov_viv": 189
+    "cister_cov_viv": 189,
+    "vph_tinaco": 168,
+    "sin_tinaco_viv": 21,
+    "sin_tinaco_pob": 93
   },
   {
     "nombre": "IGLESIA",
@@ -3349,7 +3522,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 55,
     "sin_cister_viv": 87,
     "sin_cister_pob": 385,
-    "cister_cov_viv": 142
+    "cister_cov_viv": 142,
+    "vph_tinaco": 126,
+    "sin_tinaco_viv": 16,
+    "sin_tinaco_pob": 71
   },
   {
     "nombre": "TISCAREÑO",
@@ -3414,7 +3590,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 79,
     "sin_cister_viv": 124,
     "sin_cister_pob": 563,
-    "cister_cov_viv": 203
+    "cister_cov_viv": 203,
+    "vph_tinaco": 180,
+    "sin_tinaco_viv": 23,
+    "sin_tinaco_pob": 104
   },
   {
     "nombre": "LA ESCUELA",
@@ -3479,7 +3658,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 48,
     "sin_cister_viv": 75,
     "sin_cister_pob": 296,
-    "cister_cov_viv": 123
+    "cister_cov_viv": 123,
+    "vph_tinaco": 109,
+    "sin_tinaco_viv": 14,
+    "sin_tinaco_pob": 55
   },
   {
     "nombre": "LOS GAMEZ",
@@ -3544,7 +3726,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 55,
     "sin_cister_viv": 86,
     "sin_cister_pob": 380,
-    "cister_cov_viv": 141
+    "cister_cov_viv": 141,
+    "vph_tinaco": 125,
+    "sin_tinaco_viv": 16,
+    "sin_tinaco_pob": 71
   },
   {
     "nombre": "LOS RUELAS",
@@ -3609,7 +3794,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 15,
     "sin_cister_viv": 23,
     "sin_cister_pob": 94,
-    "cister_cov_viv": 38
+    "cister_cov_viv": 38,
+    "vph_tinaco": 34,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 16
   },
   {
     "nombre": "LOS VALDEZ",
@@ -3674,7 +3862,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 18,
     "sin_cister_viv": 29,
     "sin_cister_pob": 153,
-    "cister_cov_viv": 47
+    "cister_cov_viv": 47,
+    "vph_tinaco": 42,
+    "sin_tinaco_viv": 5,
+    "sin_tinaco_pob": 26
   },
   {
     "nombre": "MERCADITO",
@@ -3739,7 +3930,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 28,
     "sin_cister_viv": 44,
     "sin_cister_pob": 200,
-    "cister_cov_viv": 72
+    "cister_cov_viv": 72,
+    "vph_tinaco": 64,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 36
   },
   {
     "nombre": "VILLA LAS PALMAS",
@@ -3807,7 +4001,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 187,
     "sin_cister_viv": 1719,
     "sin_cister_pob": 6859,
-    "cister_cov_viv": 1906
+    "cister_cov_viv": 1906,
+    "vph_tinaco": 1014,
+    "sin_tinaco_viv": 892,
+    "sin_tinaco_pob": 3559
   },
   {
     "nombre": "COBOS",
@@ -3872,7 +4069,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1,
     "sin_cister_viv": 2,
     "sin_cister_pob": 7,
-    "cister_cov_viv": 3
+    "cister_cov_viv": 3,
+    "vph_tinaco": 3,
+    "sin_tinaco_viv": 0,
+    "sin_tinaco_pob": 0
   },
   {
     "nombre": "LOS DURON",
@@ -3937,7 +4137,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 14,
     "sin_cister_viv": 22,
     "sin_cister_pob": 96,
-    "cister_cov_viv": 36
+    "cister_cov_viv": 36,
+    "vph_tinaco": 32,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 17
   },
   {
     "nombre": "SOLEDAD DE ABAJO",
@@ -4002,7 +4205,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 17,
     "sin_cister_viv": 27,
     "sin_cister_pob": 109,
-    "cister_cov_viv": 44
+    "cister_cov_viv": 44,
+    "vph_tinaco": 39,
+    "sin_tinaco_viv": 5,
+    "sin_tinaco_pob": 20
   },
   {
     "nombre": "EL RELICARIO",
@@ -4067,7 +4273,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 13,
     "sin_cister_viv": 23,
     "sin_cister_pob": 119,
-    "cister_cov_viv": 36
+    "cister_cov_viv": 36,
+    "vph_tinaco": 30,
+    "sin_tinaco_viv": 6,
+    "sin_tinaco_pob": 31
   },
   {
     "nombre": "LOMAS DE ARELLANO",
@@ -4132,7 +4341,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "LOS GUERRERO",
@@ -4197,7 +4409,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EL MALACATE",
@@ -4262,7 +4477,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 25,
     "sin_cister_viv": 47,
     "sin_cister_pob": 193,
-    "cister_cov_viv": 72
+    "cister_cov_viv": 72,
+    "vph_tinaco": 60,
+    "sin_tinaco_viv": 12,
+    "sin_tinaco_pob": 49
   },
   {
     "nombre": "MATAMOROS [CONGREGACION]",
@@ -4327,7 +4545,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 27,
     "sin_cister_viv": 42,
     "sin_cister_pob": 171,
-    "cister_cov_viv": 69
+    "cister_cov_viv": 69,
+    "vph_tinaco": 61,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 33
   },
   {
     "nombre": "EL GUARDA",
@@ -4392,7 +4613,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EL DURAZNILLO",
@@ -4457,7 +4681,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 32,
     "sin_cister_viv": 50,
     "sin_cister_pob": 218,
-    "cister_cov_viv": 82
+    "cister_cov_viv": 82,
+    "vph_tinaco": 73,
+    "sin_tinaco_viv": 9,
+    "sin_tinaco_pob": 39
   },
   {
     "nombre": "LOMAS DE NUEVA YORK",
@@ -4522,7 +4749,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "LOS CUERVOS (LOS OJOS DE AGUA)",
@@ -4587,7 +4817,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 39,
     "sin_cister_viv": 62,
     "sin_cister_pob": 260,
-    "cister_cov_viv": 101
+    "cister_cov_viv": 101,
+    "vph_tinaco": 90,
+    "sin_tinaco_viv": 11,
+    "sin_tinaco_pob": 46
   },
   {
     "nombre": "CAÑADA GRANDE DE COTORINA",
@@ -4652,7 +4885,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "LOS ARELLANO",
@@ -4718,7 +4954,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 30,
     "sin_cister_viv": 107,
     "sin_cister_pob": 528,
-    "cister_cov_viv": 137
+    "cister_cov_viv": 137,
+    "vph_tinaco": 72,
+    "sin_tinaco_viv": 65,
+    "sin_tinaco_pob": 320
   },
   {
     "nombre": "COTORINA (COYOTES)",
@@ -4783,7 +5022,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "SAN ANTONIO DE PEÑUELAS",
@@ -4848,7 +5090,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 255,
     "sin_cister_viv": 286,
     "sin_cister_pob": 1310,
-    "cister_cov_viv": 541
+    "cister_cov_viv": 541,
+    "vph_tinaco": 433,
+    "sin_tinaco_viv": 108,
+    "sin_tinaco_pob": 495
   },
   {
     "nombre": "SAN GERARDO [CONDOMINIO]",
@@ -4914,7 +5159,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1226,
     "sin_cister_viv": 841,
     "sin_cister_pob": 2531,
-    "cister_cov_viv": 2067
+    "cister_cov_viv": 2067,
+    "vph_tinaco": 1239,
+    "sin_tinaco_viv": 828,
+    "sin_tinaco_pob": 2492
   },
   {
     "nombre": "EDEN LOS SABINOS",
@@ -4980,7 +5228,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "NORIAS DE CEDAZO (CEDAZO NORIAS DE MONTORO)",
@@ -5045,7 +5296,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EL CEDAZO (CEDAZO DE SAN ANTONIO)",
@@ -5110,7 +5364,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EL GIGANTE (ARELLANO)",
@@ -5175,7 +5432,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "NUEVAS GRANJAS FATIMA",
@@ -5240,7 +5500,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EL TANQUE DE LOS JIMENEZ",
@@ -5305,7 +5568,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "BUENAVISTA DE PEÑUELAS",
@@ -5370,7 +5636,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "PARQUE INDUSTRIAL DE LOGISTICA AUTOMOTRIZ (PILA)",
@@ -5435,7 +5704,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "NISSAN MEXICANA [PLANTA NISSAN II]",
@@ -5502,7 +5774,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "PARQUE FUNERAL LA ASUNCION",
@@ -5567,7 +5842,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EL REFUGIO DE PEÑUELAS",
@@ -5632,7 +5910,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "PARQUE INDUSTRIAL DOUKI SEISAN PARK (DSP)",
@@ -5699,7 +5980,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "PARQUE INDUSTRIAL FINSA",
@@ -5764,7 +6048,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "MONTORO (MESA DEL SALTO)",
@@ -5829,7 +6116,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "PEÑUELAS (EL CIENEGAL)",
@@ -5894,7 +6184,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EL REFUGIO DE LOS ARQUITOS",
@@ -5959,7 +6252,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 37,
     "sin_cister_viv": 5,
     "sin_cister_pob": 25,
-    "cister_cov_viv": 42
+    "cister_cov_viv": 42,
+    "vph_tinaco": 7,
+    "sin_tinaco_viv": 35,
+    "sin_tinaco_pob": 163
   },
   {
     "nombre": "CIUDAD DE LOS NIÑOS",
@@ -6024,7 +6320,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 5,
     "sin_cister_viv": 0,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 5
+    "cister_cov_viv": 5,
+    "vph_tinaco": 2,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 103
   },
   {
     "nombre": "EL LUCERO DE LA CRUZ",
@@ -6090,7 +6389,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 44,
     "sin_cister_viv": 2,
     "sin_cister_pob": 9,
-    "cister_cov_viv": 46
+    "cister_cov_viv": 46,
+    "vph_tinaco": 21,
+    "sin_tinaco_viv": 25,
+    "sin_tinaco_pob": 114
   },
   {
     "nombre": "CABECITA 3 MARIAS (RANCHO NUEVO)",
@@ -6155,7 +6457,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EL OCOTE",
@@ -6220,7 +6525,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EL CARIÑAN",
@@ -6285,7 +6593,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 50,
     "sin_cister_viv": 6,
     "sin_cister_pob": 27,
-    "cister_cov_viv": 56
+    "cister_cov_viv": 56,
+    "vph_tinaco": 9,
+    "sin_tinaco_viv": 47,
+    "sin_tinaco_pob": 215
   },
   {
     "nombre": "EJIDO LOS NEGRITOS",
@@ -6350,7 +6661,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 0,
     "sin_cister_viv": 62,
     "sin_cister_pob": 270,
-    "cister_cov_viv": 62
+    "cister_cov_viv": 62,
+    "vph_tinaco": 0,
+    "sin_tinaco_viv": 62,
+    "sin_tinaco_pob": 270
   },
   {
     "nombre": "LA NUEVA TERESA",
@@ -6415,7 +6729,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 0,
     "sin_cister_viv": 59,
     "sin_cister_pob": 257,
-    "cister_cov_viv": 59
+    "cister_cov_viv": 59,
+    "vph_tinaco": 0,
+    "sin_tinaco_viv": 59,
+    "sin_tinaco_pob": 257
   },
   {
     "nombre": "SANTA CRUZ DE LA PRESA (LA TACUACHA)",
@@ -6480,7 +6797,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 0,
     "sin_cister_viv": 81,
     "sin_cister_pob": 344,
-    "cister_cov_viv": 81
+    "cister_cov_viv": 81,
+    "vph_tinaco": 0,
+    "sin_tinaco_viv": 81,
+    "sin_tinaco_pob": 344
   },
   {
     "nombre": "EL NIÁGARA",
@@ -6545,7 +6865,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "LOMAS DEL PICACHO",
@@ -6610,7 +6933,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 0,
     "sin_cister_viv": 108,
     "sin_cister_pob": 387,
-    "cister_cov_viv": 108
+    "cister_cov_viv": 108,
+    "vph_tinaco": 0,
+    "sin_tinaco_viv": 108,
+    "sin_tinaco_pob": 387
   },
   {
     "nombre": "SAN PEDRO CIENEGUILLA",
@@ -6675,7 +7001,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "LA PRIMAVERA",
@@ -6740,7 +7069,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 92,
     "sin_cister_viv": 12,
     "sin_cister_pob": 70,
-    "cister_cov_viv": 104
+    "cister_cov_viv": 104,
+    "vph_tinaco": 17,
+    "sin_tinaco_viv": 87,
+    "sin_tinaco_pob": 441
   },
   {
     "nombre": "CUAUHTEMOC (LAS PALOMAS)",
@@ -6805,7 +7137,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "CIENEGUILLA (LA LUMBRERA)",
@@ -6870,7 +7205,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "CENTRO DE ARRIBA (EL TARAY)",
@@ -6935,7 +7273,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "LOS CAÑOS",
@@ -7000,7 +7341,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "RESERVA DE CRECIMIENTO SALTO DE LOS SALADO",
@@ -7065,7 +7409,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EL SALTO DE LOS SALADO",
@@ -7130,7 +7477,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "BULEVAR",
@@ -7195,7 +7545,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 59,
     "sin_cister_viv": 10,
     "sin_cister_pob": 39,
-    "cister_cov_viv": 69
+    "cister_cov_viv": 69,
+    "vph_tinaco": 63,
+    "sin_tinaco_viv": 6,
+    "sin_tinaco_pob": 23
   },
   {
     "nombre": "LA ESTACION",
@@ -7266,7 +7619,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 308,
     "sin_cister_viv": 214,
     "sin_cister_pob": 715,
-    "cister_cov_viv": 522
+    "cister_cov_viv": 522,
+    "vph_tinaco": 391,
+    "sin_tinaco_viv": 131,
+    "sin_tinaco_pob": 438
   },
   {
     "nombre": "GREMIAL",
@@ -7339,7 +7695,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1488,
     "sin_cister_viv": 787,
     "sin_cister_pob": 2692,
-    "cister_cov_viv": 2275
+    "cister_cov_viv": 2275,
+    "vph_tinaco": 1999,
+    "sin_tinaco_viv": 276,
+    "sin_tinaco_pob": 944
   },
   {
     "nombre": "HEROES",
@@ -7406,7 +7765,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 178,
     "sin_cister_viv": 257,
     "sin_cister_pob": 804,
-    "cister_cov_viv": 435
+    "cister_cov_viv": 435,
+    "vph_tinaco": 310,
+    "sin_tinaco_viv": 125,
+    "sin_tinaco_pob": 391
   },
   {
     "nombre": "JARDINES DE LA LUZ",
@@ -7471,7 +7833,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 71,
     "sin_cister_viv": 14,
     "sin_cister_pob": 49,
-    "cister_cov_viv": 85
+    "cister_cov_viv": 85,
+    "vph_tinaco": 79,
+    "sin_tinaco_viv": 6,
+    "sin_tinaco_pob": 21
   },
   {
     "nombre": "RESIDENCIAL EL ENCINO",
@@ -7536,7 +7901,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 85,
     "sin_cister_viv": 43,
     "sin_cister_pob": 122,
-    "cister_cov_viv": 128
+    "cister_cov_viv": 128,
+    "vph_tinaco": 116,
+    "sin_tinaco_viv": 12,
+    "sin_tinaco_pob": 34
   },
   {
     "nombre": "LAS VIÑAS",
@@ -7604,7 +7972,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 262,
     "sin_cister_viv": 468,
     "sin_cister_pob": 1601,
-    "cister_cov_viv": 730
+    "cister_cov_viv": 730,
+    "vph_tinaco": 498,
+    "sin_tinaco_viv": 232,
+    "sin_tinaco_pob": 793
   },
   {
     "nombre": "LUIS GOMEZ ZEPEDA (FERRONALES)",
@@ -7669,7 +8040,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 26,
     "sin_cister_viv": 11,
     "sin_cister_pob": 40,
-    "cister_cov_viv": 37
+    "cister_cov_viv": 37,
+    "vph_tinaco": 33,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 15
   },
   {
     "nombre": "ALMACENES",
@@ -7734,7 +8108,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 32,
     "sin_cister_viv": 55,
     "sin_cister_pob": 183,
-    "cister_cov_viv": 87
+    "cister_cov_viv": 87,
+    "vph_tinaco": 62,
+    "sin_tinaco_viv": 25,
+    "sin_tinaco_pob": 83
   },
   {
     "nombre": "PARA BUROCRATAS",
@@ -7799,7 +8176,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 6,
     "sin_cister_viv": 13,
     "sin_cister_pob": 36,
-    "cister_cov_viv": 19
+    "cister_cov_viv": 19,
+    "vph_tinaco": 12,
+    "sin_tinaco_viv": 7,
+    "sin_tinaco_pob": 19
   },
   {
     "nombre": "TRIANA I",
@@ -7864,7 +8244,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 23,
     "sin_cister_viv": 9,
     "sin_cister_pob": 26,
-    "cister_cov_viv": 32
+    "cister_cov_viv": 32,
+    "vph_tinaco": 29,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 9
   },
   {
     "nombre": "SAN FERNANDO",
@@ -7929,7 +8312,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 23,
     "sin_cister_viv": 21,
     "sin_cister_pob": 76,
-    "cister_cov_viv": 44
+    "cister_cov_viv": 44,
+    "vph_tinaco": 34,
+    "sin_tinaco_viv": 10,
+    "sin_tinaco_pob": 36
   },
   {
     "nombre": "LAZARO CARDENAS",
@@ -7998,7 +8384,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 95,
     "sin_cister_viv": 135,
     "sin_cister_pob": 381,
-    "cister_cov_viv": 230
+    "cister_cov_viv": 230,
+    "vph_tinaco": 158,
+    "sin_tinaco_viv": 72,
+    "sin_tinaco_pob": 203
   },
   {
     "nombre": "BARRIO DEL ENCINO",
@@ -8063,7 +8452,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "GAMEZ",
@@ -8129,7 +8521,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 51,
     "sin_cister_viv": 40,
     "sin_cister_pob": 118,
-    "cister_cov_viv": 91
+    "cister_cov_viv": 91,
+    "vph_tinaco": 79,
+    "sin_tinaco_viv": 12,
+    "sin_tinaco_pob": 35
   },
   {
     "nombre": "CONDOMINIO HORNEDO",
@@ -8194,7 +8589,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EL CAMINERO",
@@ -8259,7 +8657,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 34,
     "sin_cister_viv": 5,
     "sin_cister_pob": 15,
-    "cister_cov_viv": 39
+    "cister_cov_viv": 39,
+    "vph_tinaco": 36,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 9
   },
   {
     "nombre": "LOS CEDROS",
@@ -8325,7 +8726,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 111,
     "sin_cister_viv": 37,
     "sin_cister_pob": 142,
-    "cister_cov_viv": 148
+    "cister_cov_viv": 148,
+    "vph_tinaco": 132,
+    "sin_tinaco_viv": 16,
+    "sin_tinaco_pob": 62
   },
   {
     "nombre": "EL ENCINO",
@@ -8396,7 +8800,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 463,
     "sin_cister_viv": 275,
     "sin_cister_pob": 803,
-    "cister_cov_viv": 738
+    "cister_cov_viv": 738,
+    "vph_tinaco": 640,
+    "sin_tinaco_viv": 98,
+    "sin_tinaco_pob": 286
   },
   {
     "nombre": "FERRONALES",
@@ -8461,7 +8868,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 35,
     "sin_cister_viv": 16,
     "sin_cister_pob": 54,
-    "cister_cov_viv": 51
+    "cister_cov_viv": 51,
+    "vph_tinaco": 46,
+    "sin_tinaco_viv": 5,
+    "sin_tinaco_pob": 17
   },
   {
     "nombre": "LA HUERTA",
@@ -8528,7 +8938,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 55,
     "sin_cister_viv": 67,
     "sin_cister_pob": 255,
-    "cister_cov_viv": 122
+    "cister_cov_viv": 122,
+    "vph_tinaco": 84,
+    "sin_tinaco_viv": 38,
+    "sin_tinaco_pob": 145
   },
   {
     "nombre": "INDUSTRIAL I",
@@ -8597,7 +9010,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 494,
     "sin_cister_viv": 120,
     "sin_cister_pob": 394,
-    "cister_cov_viv": 614
+    "cister_cov_viv": 614,
+    "vph_tinaco": 529,
+    "sin_tinaco_viv": 85,
+    "sin_tinaco_pob": 279
   },
   {
     "nombre": "JARDINES DE LA ASUNCION",
@@ -8662,7 +9078,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 267,
     "sin_cister_viv": 35,
     "sin_cister_pob": 102,
-    "cister_cov_viv": 302
+    "cister_cov_viv": 302,
+    "vph_tinaco": 273,
+    "sin_tinaco_viv": 29,
+    "sin_tinaco_pob": 84
   },
   {
     "nombre": "JARDINES DE AGUASCALIENTES",
@@ -8731,7 +9150,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 304,
     "sin_cister_viv": 35,
     "sin_cister_pob": 104,
-    "cister_cov_viv": 339
+    "cister_cov_viv": 339,
+    "vph_tinaco": 314,
+    "sin_tinaco_viv": 25,
+    "sin_tinaco_pob": 74
   },
   {
     "nombre": "JARDINES DE LAS FUENTES",
@@ -8798,7 +9220,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 287,
     "sin_cister_viv": 31,
     "sin_cister_pob": 94,
-    "cister_cov_viv": 318
+    "cister_cov_viv": 318,
+    "vph_tinaco": 294,
+    "sin_tinaco_viv": 24,
+    "sin_tinaco_pob": 73
   },
   {
     "nombre": "LINDAVISTA",
@@ -8864,7 +9289,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 231,
     "sin_cister_viv": 37,
     "sin_cister_pob": 133,
-    "cister_cov_viv": 268
+    "cister_cov_viv": 268,
+    "vph_tinaco": 247,
+    "sin_tinaco_viv": 21,
+    "sin_tinaco_pob": 75
   },
   {
     "nombre": "LA PURISIMA",
@@ -8936,7 +9364,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 891,
     "sin_cister_viv": 404,
     "sin_cister_pob": 1151,
-    "cister_cov_viv": 1295
+    "cister_cov_viv": 1295,
+    "vph_tinaco": 1067,
+    "sin_tinaco_viv": 228,
+    "sin_tinaco_pob": 650
   },
   {
     "nombre": "OJO DE AGUA I",
@@ -9005,7 +9436,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 304,
     "sin_cister_viv": 493,
     "sin_cister_pob": 1755,
-    "cister_cov_viv": 797
+    "cister_cov_viv": 797,
+    "vph_tinaco": 491,
+    "sin_tinaco_viv": 306,
+    "sin_tinaco_pob": 1089
   },
   {
     "nombre": "PRIMAVERA",
@@ -9071,7 +9505,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 305,
     "sin_cister_viv": 75,
     "sin_cister_pob": 234,
-    "cister_cov_viv": 380
+    "cister_cov_viv": 380,
+    "vph_tinaco": 365,
+    "sin_tinaco_viv": 15,
+    "sin_tinaco_pob": 47
   },
   {
     "nombre": "SAN PABLO",
@@ -9143,7 +9580,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 634,
     "sin_cister_viv": 405,
     "sin_cister_pob": 1494,
-    "cister_cov_viv": 1039
+    "cister_cov_viv": 1039,
+    "vph_tinaco": 837,
+    "sin_tinaco_viv": 202,
+    "sin_tinaco_pob": 745
   },
   {
     "nombre": "EL SOL",
@@ -9208,7 +9648,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 202,
     "sin_cister_viv": 46,
     "sin_cister_pob": 155,
-    "cister_cov_viv": 248
+    "cister_cov_viv": 248,
+    "vph_tinaco": 225,
+    "sin_tinaco_viv": 23,
+    "sin_tinaco_pob": 78
   },
   {
     "nombre": "DEL TRABAJO",
@@ -9277,7 +9720,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 590,
     "sin_cister_viv": 297,
     "sin_cister_pob": 1051,
-    "cister_cov_viv": 887
+    "cister_cov_viv": 887,
+    "vph_tinaco": 703,
+    "sin_tinaco_viv": 184,
+    "sin_tinaco_pob": 651
   },
   {
     "nombre": "LA FE",
@@ -9344,7 +9790,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 160,
     "sin_cister_viv": 50,
     "sin_cister_pob": 157,
-    "cister_cov_viv": 210
+    "cister_cov_viv": 210,
+    "vph_tinaco": 187,
+    "sin_tinaco_viv": 23,
+    "sin_tinaco_pob": 72
   },
   {
     "nombre": "FUENTES DE LA ASUNCION",
@@ -9409,7 +9858,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 121,
     "sin_cister_viv": 23,
     "sin_cister_pob": 61,
-    "cister_cov_viv": 144
+    "cister_cov_viv": 144,
+    "vph_tinaco": 134,
+    "sin_tinaco_viv": 10,
+    "sin_tinaco_pob": 26
   },
   {
     "nombre": "ANTONIO GARZA ELIZONDO",
@@ -9474,7 +9926,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 14,
     "sin_cister_viv": 2,
     "sin_cister_pob": 6,
-    "cister_cov_viv": 16
+    "cister_cov_viv": 16,
+    "vph_tinaco": 14,
+    "sin_tinaco_viv": 2,
+    "sin_tinaco_pob": 6
   },
   {
     "nombre": "VIVIENDA MILITAR",
@@ -9539,7 +9994,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 44,
     "sin_cister_viv": 28,
     "sin_cister_pob": 92,
-    "cister_cov_viv": 72
+    "cister_cov_viv": 72,
+    "vph_tinaco": 66,
+    "sin_tinaco_viv": 6,
+    "sin_tinaco_pob": 20
   },
   {
     "nombre": "HEROES DE AGUASCALIENTES",
@@ -9604,7 +10062,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 21,
     "sin_cister_viv": 13,
     "sin_cister_pob": 37,
-    "cister_cov_viv": 34
+    "cister_cov_viv": 34,
+    "vph_tinaco": 31,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 8
   },
   {
     "nombre": "SAN LUIS",
@@ -9669,7 +10130,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 50,
     "sin_cister_viv": 97,
     "sin_cister_pob": 372,
-    "cister_cov_viv": 147
+    "cister_cov_viv": 147,
+    "vph_tinaco": 100,
+    "sin_tinaco_viv": 47,
+    "sin_tinaco_pob": 180
   },
   {
     "nombre": "IV CENTENARIO",
@@ -9737,7 +10201,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 102,
     "sin_cister_viv": 1110,
     "sin_cister_pob": 3807,
-    "cister_cov_viv": 1212
+    "cister_cov_viv": 1212,
+    "vph_tinaco": 626,
+    "sin_tinaco_viv": 586,
+    "sin_tinaco_pob": 2010
   },
   {
     "nombre": "LA LUNA",
@@ -9802,7 +10269,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "TRIANA II",
@@ -9867,7 +10337,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 26,
     "sin_cister_viv": 9,
     "sin_cister_pob": 27,
-    "cister_cov_viv": 35
+    "cister_cov_viv": 35,
+    "vph_tinaco": 32,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 9
   },
   {
     "nombre": "BUGAMBILIAS",
@@ -9932,7 +10405,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 96,
     "sin_cister_viv": 27,
     "sin_cister_pob": 84,
-    "cister_cov_viv": 123
+    "cister_cov_viv": 123,
+    "vph_tinaco": 107,
+    "sin_tinaco_viv": 16,
+    "sin_tinaco_pob": 50
   },
   {
     "nombre": "RINCONADA DE LA ASUNCION",
@@ -9997,7 +10473,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 14,
     "sin_cister_viv": 8,
     "sin_cister_pob": 21,
-    "cister_cov_viv": 22
+    "cister_cov_viv": 22,
+    "vph_tinaco": 20,
+    "sin_tinaco_viv": 2,
+    "sin_tinaco_pob": 5
   },
   {
     "nombre": "VILLAS DEL ACUEDUCTO",
@@ -10062,7 +10541,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 42,
     "sin_cister_viv": 38,
     "sin_cister_pob": 105,
-    "cister_cov_viv": 80
+    "cister_cov_viv": 80,
+    "vph_tinaco": 62,
+    "sin_tinaco_viv": 18,
+    "sin_tinaco_pob": 50
   },
   {
     "nombre": "RINCONADA DEL CEDAZO",
@@ -10127,7 +10609,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 51,
     "sin_cister_viv": 53,
     "sin_cister_pob": 209,
-    "cister_cov_viv": 104
+    "cister_cov_viv": 104,
+    "vph_tinaco": 73,
+    "sin_tinaco_viv": 31,
+    "sin_tinaco_pob": 122
   },
   {
     "nombre": "MOLINO SAN MARCOS",
@@ -10192,7 +10677,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "JOYAS DEL SUR",
@@ -10257,7 +10745,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "TRES CENTURIAS",
@@ -10322,7 +10813,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EL LLANITO",
@@ -10390,7 +10884,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 310,
     "sin_cister_viv": 358,
     "sin_cister_pob": 1113,
-    "cister_cov_viv": 668
+    "cister_cov_viv": 668,
+    "vph_tinaco": 503,
+    "sin_tinaco_viv": 165,
+    "sin_tinaco_pob": 513
   },
   {
     "nombre": "OJO DE AGUA III",
@@ -10455,7 +10952,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 31,
     "sin_cister_viv": 33,
     "sin_cister_pob": 145,
-    "cister_cov_viv": 64
+    "cister_cov_viv": 64,
+    "vph_tinaco": 45,
+    "sin_tinaco_viv": 19,
+    "sin_tinaco_pob": 83
   },
   {
     "nombre": "LA SALUD",
@@ -10528,7 +11028,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 593,
     "sin_cister_viv": 436,
     "sin_cister_pob": 1561,
-    "cister_cov_viv": 1029
+    "cister_cov_viv": 1029,
+    "vph_tinaco": 845,
+    "sin_tinaco_viv": 184,
+    "sin_tinaco_pob": 659
   },
   {
     "nombre": "ZONA CENTRO",
@@ -10602,7 +11105,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 2026,
     "sin_cister_viv": 865,
     "sin_cister_pob": 2578,
-    "cister_cov_viv": 2891
+    "cister_cov_viv": 2891,
+    "vph_tinaco": 2497,
+    "sin_tinaco_viv": 394,
+    "sin_tinaco_pob": 1174
   },
   {
     "nombre": "DE GUADALUPE",
@@ -10673,7 +11179,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1199,
     "sin_cister_viv": 409,
     "sin_cister_pob": 1211,
-    "cister_cov_viv": 1608
+    "cister_cov_viv": 1608,
+    "vph_tinaco": 1475,
+    "sin_tinaco_viv": 133,
+    "sin_tinaco_pob": 394
   },
   {
     "nombre": "SANTA ANITA",
@@ -10743,7 +11252,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1046,
     "sin_cister_viv": 838,
     "sin_cister_pob": 2849,
-    "cister_cov_viv": 1884
+    "cister_cov_viv": 1884,
+    "vph_tinaco": 1594,
+    "sin_tinaco_viv": 290,
+    "sin_tinaco_pob": 986
   },
   {
     "nombre": "LA ESTRELLA",
@@ -10814,7 +11326,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 770,
     "sin_cister_viv": 606,
     "sin_cister_pob": 2303,
-    "cister_cov_viv": 1376
+    "cister_cov_viv": 1376,
+    "vph_tinaco": 1110,
+    "sin_tinaco_viv": 266,
+    "sin_tinaco_pob": 1011
   },
   {
     "nombre": "FRANCISCO GUEL JIMENEZ",
@@ -10879,7 +11394,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 25,
     "sin_cister_viv": 18,
     "sin_cister_pob": 67,
-    "cister_cov_viv": 43
+    "cister_cov_viv": 43,
+    "vph_tinaco": 22,
+    "sin_tinaco_viv": 21,
+    "sin_tinaco_pob": 78
   },
   {
     "nombre": "EX-EJIDO OJOCALIENTE",
@@ -10944,7 +11462,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 5,
     "sin_cister_viv": 10,
     "sin_cister_pob": 25,
-    "cister_cov_viv": 15
+    "cister_cov_viv": 15,
+    "vph_tinaco": 11,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 10
   },
   {
     "nombre": "JESUS TERAN PEREDO",
@@ -11013,7 +11534,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 520,
     "sin_cister_viv": 571,
     "sin_cister_pob": 1896,
-    "cister_cov_viv": 1091
+    "cister_cov_viv": 1091,
+    "vph_tinaco": 849,
+    "sin_tinaco_viv": 242,
+    "sin_tinaco_pob": 803
   },
   {
     "nombre": "JARDINES DE LA CRUZ",
@@ -11080,7 +11604,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 212,
     "sin_cister_viv": 532,
     "sin_cister_pob": 1750,
-    "cister_cov_viv": 744
+    "cister_cov_viv": 744,
+    "vph_tinaco": 542,
+    "sin_tinaco_viv": 202,
+    "sin_tinaco_pob": 665
   },
   {
     "nombre": "EJIDO OJOCALIENTE",
@@ -11145,7 +11672,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 111,
     "sin_cister_viv": 119,
     "sin_cister_pob": 483,
-    "cister_cov_viv": 230
+    "cister_cov_viv": 230,
+    "vph_tinaco": 147,
+    "sin_tinaco_viv": 83,
+    "sin_tinaco_pob": 337
   },
   {
     "nombre": "JARDINES DE LAS BUGAMBILIAS",
@@ -11210,7 +11740,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 23,
     "sin_cister_viv": 1,
     "sin_cister_pob": 2,
-    "cister_cov_viv": 24
+    "cister_cov_viv": 24,
+    "vph_tinaco": 20,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 10
   },
   {
     "nombre": "JARDINES DEL PARQUE",
@@ -11275,7 +11808,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 198,
     "sin_cister_viv": 9,
     "sin_cister_pob": 33,
-    "cister_cov_viv": 207
+    "cister_cov_viv": 207,
+    "vph_tinaco": 175,
+    "sin_tinaco_viv": 32,
+    "sin_tinaco_pob": 117
   },
   {
     "nombre": "MEXICO",
@@ -11345,7 +11881,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 718,
     "sin_cister_viv": 315,
     "sin_cister_pob": 1137,
-    "cister_cov_viv": 1033
+    "cister_cov_viv": 1033,
+    "vph_tinaco": 915,
+    "sin_tinaco_viv": 118,
+    "sin_tinaco_pob": 426
   },
   {
     "nombre": "PARQUE RODOLFO LANDEROS GALLEGOS",
@@ -11410,7 +11949,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 59,
     "sin_cister_viv": 3,
     "sin_cister_pob": 12,
-    "cister_cov_viv": 62
+    "cister_cov_viv": 62,
+    "vph_tinaco": 52,
+    "sin_tinaco_viv": 10,
+    "sin_tinaco_pob": 40
   },
   {
     "nombre": "ALTAVISTA",
@@ -11479,7 +12021,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 480,
     "sin_cister_viv": 743,
     "sin_cister_pob": 2764,
-    "cister_cov_viv": 1223
+    "cister_cov_viv": 1223,
+    "vph_tinaco": 932,
+    "sin_tinaco_viv": 291,
+    "sin_tinaco_pob": 1083
   },
   {
     "nombre": "DEL CARMEN",
@@ -11547,7 +12092,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 434,
     "sin_cister_viv": 264,
     "sin_cister_pob": 887,
-    "cister_cov_viv": 698
+    "cister_cov_viv": 698,
+    "vph_tinaco": 576,
+    "sin_tinaco_viv": 122,
+    "sin_tinaco_pob": 410
   },
   {
     "nombre": "ANTIGUA ESTACION DE PEMEX",
@@ -11612,7 +12160,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "CIRCUNVALACION NORTE",
@@ -11681,7 +12232,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 979,
     "sin_cister_viv": 338,
     "sin_cister_pob": 1183,
-    "cister_cov_viv": 1317
+    "cister_cov_viv": 1317,
+    "vph_tinaco": 1185,
+    "sin_tinaco_viv": 132,
+    "sin_tinaco_pob": 462
   },
   {
     "nombre": "MORELOS",
@@ -11746,7 +12300,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 108,
     "sin_cister_viv": 33,
     "sin_cister_pob": 124,
-    "cister_cov_viv": 141
+    "cister_cov_viv": 141,
+    "vph_tinaco": 128,
+    "sin_tinaco_viv": 13,
+    "sin_tinaco_pob": 49
   },
   {
     "nombre": "MACIAS ARELLANO",
@@ -11814,7 +12371,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 470,
     "sin_cister_viv": 340,
     "sin_cister_pob": 1435,
-    "cister_cov_viv": 810
+    "cister_cov_viv": 810,
+    "vph_tinaco": 631,
+    "sin_tinaco_viv": 179,
+    "sin_tinaco_pob": 755
   },
   {
     "nombre": "JARDINES DE TRIANA",
@@ -11879,7 +12439,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 24,
     "sin_cister_viv": 17,
     "sin_cister_pob": 57,
-    "cister_cov_viv": 41
+    "cister_cov_viv": 41,
+    "vph_tinaco": 34,
+    "sin_tinaco_viv": 7,
+    "sin_tinaco_pob": 24
   },
   {
     "nombre": "VIRREYES",
@@ -11944,7 +12507,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 78,
     "sin_cister_viv": 49,
     "sin_cister_pob": 127,
-    "cister_cov_viv": 127
+    "cister_cov_viv": 127,
+    "vph_tinaco": 117,
+    "sin_tinaco_viv": 10,
+    "sin_tinaco_pob": 26
   },
   {
     "nombre": "LAUREL",
@@ -12009,7 +12575,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 16,
     "sin_cister_viv": 19,
     "sin_cister_pob": 124,
-    "cister_cov_viv": 35
+    "cister_cov_viv": 35,
+    "vph_tinaco": 29,
+    "sin_tinaco_viv": 6,
+    "sin_tinaco_pob": 39
   },
   {
     "nombre": "LOS FRESNOS",
@@ -12074,7 +12643,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "SAN MARCOS II",
@@ -12147,7 +12719,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 921,
     "sin_cister_viv": 594,
     "sin_cister_pob": 1972,
-    "cister_cov_viv": 1515
+    "cister_cov_viv": 1515,
+    "vph_tinaco": 1320,
+    "sin_tinaco_viv": 195,
+    "sin_tinaco_pob": 647
   },
   {
     "nombre": "LAS FLORES",
@@ -12215,7 +12790,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 387,
     "sin_cister_viv": 283,
     "sin_cister_pob": 1056,
-    "cister_cov_viv": 670
+    "cister_cov_viv": 670,
+    "vph_tinaco": 567,
+    "sin_tinaco_viv": 103,
+    "sin_tinaco_pob": 384
   },
   {
     "nombre": "MODELO",
@@ -12280,7 +12858,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 51,
     "sin_cister_viv": 30,
     "sin_cister_pob": 84,
-    "cister_cov_viv": 81
+    "cister_cov_viv": 81,
+    "vph_tinaco": 73,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 22
   },
   {
     "nombre": "MONTEBELLO",
@@ -12345,7 +12926,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 84,
     "sin_cister_viv": 1,
     "sin_cister_pob": 3,
-    "cister_cov_viv": 85
+    "cister_cov_viv": 85,
+    "vph_tinaco": 83,
+    "sin_tinaco_viv": 2,
+    "sin_tinaco_pob": 7
   },
   {
     "nombre": "VERSALLES",
@@ -12414,7 +12998,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1220,
     "sin_cister_viv": 172,
     "sin_cister_pob": 612,
-    "cister_cov_viv": 1392
+    "cister_cov_viv": 1392,
+    "vph_tinaco": 1289,
+    "sin_tinaco_viv": 103,
+    "sin_tinaco_pob": 367
   },
   {
     "nombre": "HERMANOS CARREON",
@@ -12479,7 +13066,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 43,
     "sin_cister_viv": 38,
     "sin_cister_pob": 142,
-    "cister_cov_viv": 81
+    "cister_cov_viv": 81,
+    "vph_tinaco": 67,
+    "sin_tinaco_viv": 14,
+    "sin_tinaco_pob": 52
   },
   {
     "nombre": "VIVIENDA POPULAR",
@@ -12545,7 +13135,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 36,
     "sin_cister_viv": 142,
     "sin_cister_pob": 443,
-    "cister_cov_viv": 178
+    "cister_cov_viv": 178,
+    "vph_tinaco": 131,
+    "sin_tinaco_viv": 47,
+    "sin_tinaco_pob": 147
   },
   {
     "nombre": "LAS AMERICAS",
@@ -12613,7 +13206,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 643,
     "sin_cister_viv": 53,
     "sin_cister_pob": 170,
-    "cister_cov_viv": 696
+    "cister_cov_viv": 696,
+    "vph_tinaco": 665,
+    "sin_tinaco_viv": 31,
+    "sin_tinaco_pob": 100
   },
   {
     "nombre": "BARRANCA DE GUADALUPE",
@@ -12679,7 +13275,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 111,
     "sin_cister_viv": 121,
     "sin_cister_pob": 513,
-    "cister_cov_viv": 232
+    "cister_cov_viv": 232,
+    "vph_tinaco": 187,
+    "sin_tinaco_viv": 45,
+    "sin_tinaco_pob": 191
   },
   {
     "nombre": "CIRCUNVALACION PONIENTE",
@@ -12744,7 +13343,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 54,
     "sin_cister_viv": 143,
     "sin_cister_pob": 505,
-    "cister_cov_viv": 197
+    "cister_cov_viv": 197,
+    "vph_tinaco": 157,
+    "sin_tinaco_viv": 40,
+    "sin_tinaco_pob": 141
   },
   {
     "nombre": "EL DORADO",
@@ -12813,7 +13415,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 845,
     "sin_cister_viv": 31,
     "sin_cister_pob": 98,
-    "cister_cov_viv": 876
+    "cister_cov_viv": 876,
+    "vph_tinaco": 852,
+    "sin_tinaco_viv": 24,
+    "sin_tinaco_pob": 76
   },
   {
     "nombre": "ESPAÑA",
@@ -12886,7 +13491,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1364,
     "sin_cister_viv": 867,
     "sin_cister_pob": 3295,
-    "cister_cov_viv": 2231
+    "cister_cov_viv": 2231,
+    "vph_tinaco": 1894,
+    "sin_tinaco_viv": 337,
+    "sin_tinaco_pob": 1281
   },
   {
     "nombre": "LA FUENTE",
@@ -12952,7 +13560,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 159,
     "sin_cister_viv": 10,
     "sin_cister_pob": 32,
-    "cister_cov_viv": 169
+    "cister_cov_viv": 169,
+    "vph_tinaco": 161,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 26
   },
   {
     "nombre": "AGRICULTURA",
@@ -13017,7 +13628,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 187,
     "sin_cister_viv": 9,
     "sin_cister_pob": 27,
-    "cister_cov_viv": 196
+    "cister_cov_viv": 196,
+    "vph_tinaco": 187,
+    "sin_tinaco_viv": 9,
+    "sin_tinaco_pob": 27
   },
   {
     "nombre": "JARDINES DE SANTA ELENA SEGUNDA SECCION",
@@ -13084,7 +13698,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 451,
     "sin_cister_viv": 15,
     "sin_cister_pob": 45,
-    "cister_cov_viv": 466
+    "cister_cov_viv": 466,
+    "vph_tinaco": 448,
+    "sin_tinaco_viv": 18,
+    "sin_tinaco_pob": 54
   },
   {
     "nombre": "JARDINES DEL SUR",
@@ -13150,7 +13767,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 52,
     "sin_cister_viv": 2,
     "sin_cister_pob": 7,
-    "cister_cov_viv": 54
+    "cister_cov_viv": 54,
+    "vph_tinaco": 53,
+    "sin_tinaco_viv": 1,
+    "sin_tinaco_pob": 3
   },
   {
     "nombre": "MARTINEZ DOMINGUEZ",
@@ -13219,7 +13839,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 447,
     "sin_cister_viv": 315,
     "sin_cister_pob": 1156,
-    "cister_cov_viv": 762
+    "cister_cov_viv": 762,
+    "vph_tinaco": 595,
+    "sin_tinaco_viv": 167,
+    "sin_tinaco_pob": 613
   },
   {
     "nombre": "OBRAJE",
@@ -13288,7 +13911,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 393,
     "sin_cister_viv": 231,
     "sin_cister_pob": 758,
-    "cister_cov_viv": 624
+    "cister_cov_viv": 624,
+    "vph_tinaco": 531,
+    "sin_tinaco_viv": 93,
+    "sin_tinaco_pob": 305
   },
   {
     "nombre": "PRADOS DEL SUR",
@@ -13354,7 +13980,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 285,
     "sin_cister_viv": 13,
     "sin_cister_pob": 40,
-    "cister_cov_viv": 298
+    "cister_cov_viv": 298,
+    "vph_tinaco": 287,
+    "sin_tinaco_viv": 11,
+    "sin_tinaco_pob": 34
   },
   {
     "nombre": "SAN MARCOS I",
@@ -13425,7 +14054,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 573,
     "sin_cister_viv": 368,
     "sin_cister_pob": 1159,
-    "cister_cov_viv": 941
+    "cister_cov_viv": 941,
+    "vph_tinaco": 785,
+    "sin_tinaco_viv": 156,
+    "sin_tinaco_pob": 491
   },
   {
     "nombre": "SANTA ELENA",
@@ -13491,7 +14123,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 338,
     "sin_cister_viv": 22,
     "sin_cister_pob": 69,
-    "cister_cov_viv": 360
+    "cister_cov_viv": 360,
+    "vph_tinaco": 341,
+    "sin_tinaco_viv": 19,
+    "sin_tinaco_pob": 60
   },
   {
     "nombre": "LAS TORRES",
@@ -13556,7 +14191,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 69,
     "sin_cister_viv": 41,
     "sin_cister_pob": 123,
-    "cister_cov_viv": 110
+    "cister_cov_viv": 110,
+    "vph_tinaco": 87,
+    "sin_tinaco_viv": 23,
+    "sin_tinaco_pob": 69
   },
   {
     "nombre": "VALLE DORADO",
@@ -13622,7 +14260,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 133,
     "sin_cister_viv": 5,
     "sin_cister_pob": 17,
-    "cister_cov_viv": 138
+    "cister_cov_viv": 138,
+    "vph_tinaco": 133,
+    "sin_tinaco_viv": 5,
+    "sin_tinaco_pob": 17
   },
   {
     "nombre": "VILLA JARDIN",
@@ -13687,7 +14328,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 55,
     "sin_cister_viv": 3,
     "sin_cister_pob": 10,
-    "cister_cov_viv": 58
+    "cister_cov_viv": 58,
+    "vph_tinaco": 55,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 10
   },
   {
     "nombre": "DESARROLLO ESPECIAL VILLASUNCION",
@@ -13753,7 +14397,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 44,
     "sin_cister_viv": 10,
     "sin_cister_pob": 34,
-    "cister_cov_viv": 54
+    "cister_cov_viv": 54,
+    "vph_tinaco": 50,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 14
   },
   {
     "nombre": "BOULEVARES",
@@ -13822,7 +14469,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 933,
     "sin_cister_viv": 67,
     "sin_cister_pob": 220,
-    "cister_cov_viv": 1000
+    "cister_cov_viv": 1000,
+    "vph_tinaco": 973,
+    "sin_tinaco_viv": 27,
+    "sin_tinaco_pob": 89
   },
   {
     "nombre": "PRADOS DE VILLASUNCION",
@@ -13890,7 +14540,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 53,
     "sin_cister_viv": 30,
     "sin_cister_pob": 102,
-    "cister_cov_viv": 83
+    "cister_cov_viv": 83,
+    "vph_tinaco": 66,
+    "sin_tinaco_viv": 17,
+    "sin_tinaco_pob": 58
   },
   {
     "nombre": "JOSE LOPEZ PORTILLO",
@@ -13962,7 +14615,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 2041,
     "sin_cister_viv": 1586,
     "sin_cister_pob": 6185,
-    "cister_cov_viv": 3627
+    "cister_cov_viv": 3627,
+    "vph_tinaco": 3088,
+    "sin_tinaco_viv": 539,
+    "sin_tinaco_pob": 2102
   },
   {
     "nombre": "INSURGENTES",
@@ -14035,7 +14691,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1877,
     "sin_cister_viv": 2404,
     "sin_cister_pob": 11106,
-    "cister_cov_viv": 4281
+    "cister_cov_viv": 4281,
+    "vph_tinaco": 3161,
+    "sin_tinaco_viv": 1120,
+    "sin_tinaco_pob": 5174
   },
   {
     "nombre": "PILAR BLANCO",
@@ -14108,7 +14767,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 867,
     "sin_cister_viv": 2232,
     "sin_cister_pob": 8325,
-    "cister_cov_viv": 3099
+    "cister_cov_viv": 3099,
+    "vph_tinaco": 1429,
+    "sin_tinaco_viv": 1670,
+    "sin_tinaco_pob": 6229
   },
   {
     "nombre": "NUEVA ESPAÑA",
@@ -14173,7 +14835,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 55,
     "sin_cister_viv": 50,
     "sin_cister_pob": 180,
-    "cister_cov_viv": 105
+    "cister_cov_viv": 105,
+    "vph_tinaco": 91,
+    "sin_tinaco_viv": 14,
+    "sin_tinaco_pob": 51
   },
   {
     "nombre": "DEL VALLE PRIMERA SECCION",
@@ -14242,7 +14907,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 338,
     "sin_cister_viv": 106,
     "sin_cister_pob": 316,
-    "cister_cov_viv": 444
+    "cister_cov_viv": 444,
+    "vph_tinaco": 407,
+    "sin_tinaco_viv": 37,
+    "sin_tinaco_pob": 110
   },
   {
     "nombre": "PIRULES",
@@ -14307,7 +14975,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 16,
     "sin_cister_viv": 14,
     "sin_cister_pob": 58,
-    "cister_cov_viv": 30
+    "cister_cov_viv": 30,
+    "vph_tinaco": 26,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 17
   },
   {
     "nombre": "RINCONADA DE GUADALUPE",
@@ -14372,7 +15043,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 62,
     "sin_cister_viv": 28,
     "sin_cister_pob": 75,
-    "cister_cov_viv": 90
+    "cister_cov_viv": 90,
+    "vph_tinaco": 87,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 8
   },
   {
     "nombre": "RINCONADA CRISTO NEGRO",
@@ -14437,7 +15111,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "COTO LUNA",
@@ -14502,7 +15179,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "HEROES INSURGENTES",
@@ -14568,7 +15248,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 15,
     "sin_cister_viv": 31,
     "sin_cister_pob": 131,
-    "cister_cov_viv": 46
+    "cister_cov_viv": 46,
+    "vph_tinaco": 30,
+    "sin_tinaco_viv": 16,
+    "sin_tinaco_pob": 68
   },
   {
     "nombre": "C.T.M.",
@@ -14636,7 +15319,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 65,
     "sin_cister_viv": 59,
     "sin_cister_pob": 196,
-    "cister_cov_viv": 124
+    "cister_cov_viv": 124,
+    "vph_tinaco": 87,
+    "sin_tinaco_viv": 37,
+    "sin_tinaco_pob": 123
   },
   {
     "nombre": "LUIS ORTEGA DOUGLAS",
@@ -14702,7 +15388,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 119,
     "sin_cister_viv": 261,
     "sin_cister_pob": 1154,
-    "cister_cov_viv": 380
+    "cister_cov_viv": 380,
+    "vph_tinaco": 272,
+    "sin_tinaco_viv": 108,
+    "sin_tinaco_pob": 477
   },
   {
     "nombre": "LOMA DEL COBANO",
@@ -14767,7 +15456,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 241,
     "sin_cister_viv": 140,
     "sin_cister_pob": 532,
-    "cister_cov_viv": 381
+    "cister_cov_viv": 381,
+    "vph_tinaco": 345,
+    "sin_tinaco_viv": 36,
+    "sin_tinaco_pob": 137
   },
   {
     "nombre": "BENITO JUAREZ",
@@ -14833,7 +15525,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 87,
     "sin_cister_viv": 157,
     "sin_cister_pob": 502,
-    "cister_cov_viv": 244
+    "cister_cov_viv": 244,
+    "vph_tinaco": 184,
+    "sin_tinaco_viv": 60,
+    "sin_tinaco_pob": 192
   },
   {
     "nombre": "C.N.O.P. ORIENTE",
@@ -14899,7 +15594,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 27,
     "sin_cister_viv": 71,
     "sin_cister_pob": 307,
-    "cister_cov_viv": 98
+    "cister_cov_viv": 98,
+    "vph_tinaco": 72,
+    "sin_tinaco_viv": 26,
+    "sin_tinaco_pob": 113
   },
   {
     "nombre": "FIDEL VELAZQUEZ",
@@ -14967,7 +15665,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 196,
     "sin_cister_viv": 1111,
     "sin_cister_pob": 4088,
-    "cister_cov_viv": 1307
+    "cister_cov_viv": 1307,
+    "vph_tinaco": 1064,
+    "sin_tinaco_viv": 243,
+    "sin_tinaco_pob": 894
   },
   {
     "nombre": "HACIENDA EL COBANO",
@@ -15032,7 +15733,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 51,
     "sin_cister_viv": 30,
     "sin_cister_pob": 98,
-    "cister_cov_viv": 81
+    "cister_cov_viv": 81,
+    "vph_tinaco": 73,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 26
   },
   {
     "nombre": "LOMAS DE SANTA ANITA",
@@ -15099,7 +15803,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 400,
     "sin_cister_viv": 602,
     "sin_cister_pob": 2047,
-    "cister_cov_viv": 1002
+    "cister_cov_viv": 1002,
+    "vph_tinaco": 816,
+    "sin_tinaco_viv": 186,
+    "sin_tinaco_pob": 632
   },
   {
     "nombre": "NAZARIO ORTIZ GARZA",
@@ -15168,7 +15875,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 142,
     "sin_cister_viv": 504,
     "sin_cister_pob": 1940,
-    "cister_cov_viv": 646
+    "cister_cov_viv": 646,
+    "vph_tinaco": 421,
+    "sin_tinaco_viv": 225,
+    "sin_tinaco_pob": 866
   },
   {
     "nombre": "PROGRESO",
@@ -15235,7 +15945,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 97,
     "sin_cister_viv": 300,
     "sin_cister_pob": 1341,
-    "cister_cov_viv": 397
+    "cister_cov_viv": 397,
+    "vph_tinaco": 266,
+    "sin_tinaco_viv": 131,
+    "sin_tinaco_pob": 586
   },
   {
     "nombre": "RODOLFO LANDEROS GALLEGOS",
@@ -15307,7 +16020,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 820,
     "sin_cister_viv": 2869,
     "sin_cister_pob": 11706,
-    "cister_cov_viv": 3689
+    "cister_cov_viv": 3689,
+    "vph_tinaco": 2638,
+    "sin_tinaco_viv": 1051,
+    "sin_tinaco_pob": 4288
   },
   {
     "nombre": "S.T.E.M.A. I",
@@ -15373,7 +16089,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 158,
     "sin_cister_viv": 67,
     "sin_cister_pob": 272,
-    "cister_cov_viv": 225
+    "cister_cov_viv": 225,
+    "vph_tinaco": 200,
+    "sin_tinaco_viv": 25,
+    "sin_tinaco_pob": 101
   },
   {
     "nombre": "EL MAGUEY",
@@ -15439,7 +16158,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 8,
     "sin_cister_viv": 29,
     "sin_cister_pob": 95,
-    "cister_cov_viv": 37
+    "cister_cov_viv": 37,
+    "vph_tinaco": 21,
+    "sin_tinaco_viv": 16,
+    "sin_tinaco_pob": 52
   },
   {
     "nombre": "VILLA BONITA",
@@ -15505,7 +16227,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 39,
     "sin_cister_viv": 111,
     "sin_cister_pob": 424,
-    "cister_cov_viv": 150
+    "cister_cov_viv": 150,
+    "vph_tinaco": 113,
+    "sin_tinaco_viv": 37,
+    "sin_tinaco_pob": 141
   },
   {
     "nombre": "COLINAS DE ORIENTE",
@@ -15573,7 +16298,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 102,
     "sin_cister_viv": 299,
     "sin_cister_pob": 1124,
-    "cister_cov_viv": 401
+    "cister_cov_viv": 401,
+    "vph_tinaco": 328,
+    "sin_tinaco_viv": 73,
+    "sin_tinaco_pob": 274
   },
   {
     "nombre": "ALAMEDA",
@@ -15638,7 +16366,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 100,
     "sin_cister_viv": 38,
     "sin_cister_pob": 127,
-    "cister_cov_viv": 138
+    "cister_cov_viv": 138,
+    "vph_tinaco": 112,
+    "sin_tinaco_viv": 26,
+    "sin_tinaco_pob": 87
   },
   {
     "nombre": "RINCONADA ALAMEDA",
@@ -15703,7 +16434,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 3,
     "sin_cister_viv": 15,
     "sin_cister_pob": 44,
-    "cister_cov_viv": 18
+    "cister_cov_viv": 18,
+    "vph_tinaco": 15,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 9
   },
   {
     "nombre": "DESARROLLO ESPECIAL PARQUE LA PONA",
@@ -15769,7 +16503,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "MUNICIPIO LIBRE",
@@ -15836,7 +16573,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 728,
     "sin_cister_viv": 3895,
     "sin_cister_pob": 13827,
-    "cister_cov_viv": 4623
+    "cister_cov_viv": 4623,
+    "vph_tinaco": 3894,
+    "sin_tinaco_viv": 729,
+    "sin_tinaco_pob": 2588
   },
   {
     "nombre": "NUEVA ALAMEDA",
@@ -15901,7 +16641,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 185,
     "sin_cister_viv": 71,
     "sin_cister_pob": 240,
-    "cister_cov_viv": 256
+    "cister_cov_viv": 256,
+    "vph_tinaco": 208,
+    "sin_tinaco_viv": 48,
+    "sin_tinaco_pob": 162
   },
   {
     "nombre": "BOSQUES DE LA ALAMEDA",
@@ -15966,7 +16709,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 103,
     "sin_cister_viv": 39,
     "sin_cister_pob": 134,
-    "cister_cov_viv": 142
+    "cister_cov_viv": 142,
+    "vph_tinaco": 115,
+    "sin_tinaco_viv": 27,
+    "sin_tinaco_pob": 93
   },
   {
     "nombre": "XIV ZONA MILITAR",
@@ -16031,7 +16777,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 19,
     "sin_cister_viv": 47,
     "sin_cister_pob": 288,
-    "cister_cov_viv": 66
+    "cister_cov_viv": 66,
+    "vph_tinaco": 51,
+    "sin_tinaco_viv": 15,
+    "sin_tinaco_pob": 92
   },
   {
     "nombre": "EJIDO LAS CUMBRES",
@@ -16100,7 +16849,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 486,
     "sin_cister_viv": 1148,
     "sin_cister_pob": 5051,
-    "cister_cov_viv": 1634
+    "cister_cov_viv": 1634,
+    "vph_tinaco": 689,
+    "sin_tinaco_viv": 945,
+    "sin_tinaco_pob": 4158
   },
   {
     "nombre": "EL RIEGO",
@@ -16172,7 +16924,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 101,
     "sin_cister_viv": 424,
     "sin_cister_pob": 1760,
-    "cister_cov_viv": 525
+    "cister_cov_viv": 525,
+    "vph_tinaco": 459,
+    "sin_tinaco_viv": 66,
+    "sin_tinaco_pob": 274
   },
   {
     "nombre": "LOS PERICOS",
@@ -16239,7 +16994,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 272,
     "sin_cister_viv": 1135,
     "sin_cister_pob": 5028,
-    "cister_cov_viv": 1407
+    "cister_cov_viv": 1407,
+    "vph_tinaco": 906,
+    "sin_tinaco_viv": 501,
+    "sin_tinaco_pob": 2219
   },
   {
     "nombre": "OJOCALIENTE I",
@@ -16311,7 +17069,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 554,
     "sin_cister_viv": 2720,
     "sin_cister_pob": 9493,
-    "cister_cov_viv": 3274
+    "cister_cov_viv": 3274,
+    "vph_tinaco": 1461,
+    "sin_tinaco_viv": 1813,
+    "sin_tinaco_pob": 6327
   },
   {
     "nombre": "TROJES DEL COBANO",
@@ -16377,7 +17138,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 307,
     "sin_cister_viv": 194,
     "sin_cister_pob": 716,
-    "cister_cov_viv": 501
+    "cister_cov_viv": 501,
+    "vph_tinaco": 448,
+    "sin_tinaco_viv": 53,
+    "sin_tinaco_pob": 196
   },
   {
     "nombre": "PARQUE ECOLOGICO MEXICO",
@@ -16442,7 +17206,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EL COBANO",
@@ -16507,7 +17274,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 115,
     "sin_cister_viv": 134,
     "sin_cister_pob": 452,
-    "cister_cov_viv": 249
+    "cister_cov_viv": 249,
+    "vph_tinaco": 240,
+    "sin_tinaco_viv": 9,
+    "sin_tinaco_pob": 30
   },
   {
     "nombre": "JARDIN GUADALUPANO",
@@ -16572,7 +17342,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "J. REFUGIO ESPARZA REYES",
@@ -16637,7 +17410,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 20,
     "sin_cister_viv": 30,
     "sin_cister_pob": 150,
-    "cister_cov_viv": 50
+    "cister_cov_viv": 50,
+    "vph_tinaco": 18,
+    "sin_tinaco_viv": 32,
+    "sin_tinaco_pob": 160
   },
   {
     "nombre": "EJIDO CUMBRES II",
@@ -16706,7 +17482,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 2,
     "sin_cister_viv": 5,
     "sin_cister_pob": 35,
-    "cister_cov_viv": 7
+    "cister_cov_viv": 7,
+    "vph_tinaco": 4,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 21
   },
   {
     "nombre": "LOMAS DEL GACHUPIN",
@@ -16771,7 +17550,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 56,
     "sin_cister_viv": 82,
     "sin_cister_pob": 324,
-    "cister_cov_viv": 138
+    "cister_cov_viv": 138,
+    "vph_tinaco": 65,
+    "sin_tinaco_viv": 73,
+    "sin_tinaco_pob": 288
   },
   {
     "nombre": "LA LOMITA",
@@ -16837,7 +17619,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 57,
     "sin_cister_viv": 109,
     "sin_cister_pob": 439,
-    "cister_cov_viv": 166
+    "cister_cov_viv": 166,
+    "vph_tinaco": 119,
+    "sin_tinaco_viv": 47,
+    "sin_tinaco_pob": 189
   },
   {
     "nombre": "PASEOS DEL SOL",
@@ -16903,7 +17688,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 256,
     "sin_cister_viv": 256,
     "sin_cister_pob": 901,
-    "cister_cov_viv": 512
+    "cister_cov_viv": 512,
+    "vph_tinaco": 439,
+    "sin_tinaco_viv": 73,
+    "sin_tinaco_pob": 257
   },
   {
     "nombre": "OJO DE AGUA DE PALMITAS II",
@@ -16968,7 +17756,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1,
     "sin_cister_viv": 12,
     "sin_cister_pob": 42,
-    "cister_cov_viv": 13
+    "cister_cov_viv": 13,
+    "vph_tinaco": 7,
+    "sin_tinaco_viv": 6,
+    "sin_tinaco_pob": 21
   },
   {
     "nombre": "BAJIO DE LAS PALMAS",
@@ -17035,7 +17826,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 274,
     "sin_cister_viv": 395,
     "sin_cister_pob": 1501,
-    "cister_cov_viv": 669
+    "cister_cov_viv": 669,
+    "vph_tinaco": 654,
+    "sin_tinaco_viv": 15,
+    "sin_tinaco_pob": 57
   },
   {
     "nombre": "REAL DE HACIENDAS",
@@ -17100,7 +17894,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 157,
     "sin_cister_viv": 1579,
     "sin_cister_pob": 5416,
-    "cister_cov_viv": 1736
+    "cister_cov_viv": 1736,
+    "vph_tinaco": 1721,
+    "sin_tinaco_viv": 15,
+    "sin_tinaco_pob": 51
   },
   {
     "nombre": "J. GUADALUPE PERALTA GAMEZ",
@@ -17172,7 +17969,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1217,
     "sin_cister_viv": 2606,
     "sin_cister_pob": 11102,
-    "cister_cov_viv": 3823
+    "cister_cov_viv": 3823,
+    "vph_tinaco": 3402,
+    "sin_tinaco_viv": 421,
+    "sin_tinaco_pob": 1793
   },
   {
     "nombre": "VISTA DE LAS CUMBRES",
@@ -17237,7 +18037,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 432,
     "sin_cister_viv": 242,
     "sin_cister_pob": 869,
-    "cister_cov_viv": 674
+    "cister_cov_viv": 674,
+    "vph_tinaco": 600,
+    "sin_tinaco_viv": 74,
+    "sin_tinaco_pob": 266
   },
   {
     "nombre": "VISTAS DE ORIENTE",
@@ -17302,7 +18105,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1845,
     "sin_cister_viv": 271,
     "sin_cister_pob": 930,
-    "cister_cov_viv": 2116
+    "cister_cov_viv": 2116,
+    "vph_tinaco": 2085,
+    "sin_tinaco_viv": 31,
+    "sin_tinaco_pob": 106
   },
   {
     "nombre": "VALLE DE LOS CACTUS",
@@ -17367,7 +18173,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 95,
     "sin_cister_viv": 1809,
     "sin_cister_pob": 7815,
-    "cister_cov_viv": 1904
+    "cister_cov_viv": 1904,
+    "vph_tinaco": 992,
+    "sin_tinaco_viv": 912,
+    "sin_tinaco_pob": 3940
   },
   {
     "nombre": "TEPAME",
@@ -17433,7 +18242,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1,
     "sin_cister_viv": 15,
     "sin_cister_pob": 68,
-    "cister_cov_viv": 16
+    "cister_cov_viv": 16,
+    "vph_tinaco": 8,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 36
   },
   {
     "nombre": "BALCONES DE ORIENTE",
@@ -17498,7 +18310,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1352,
     "sin_cister_viv": 199,
     "sin_cister_pob": 683,
-    "cister_cov_viv": 1551
+    "cister_cov_viv": 1551,
+    "vph_tinaco": 1529,
+    "sin_tinaco_viv": 22,
+    "sin_tinaco_pob": 75
   },
   {
     "nombre": "JARDINES DE LAS PALMAS",
@@ -17563,7 +18378,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 3,
     "sin_cister_viv": 48,
     "sin_cister_pob": 212,
-    "cister_cov_viv": 51
+    "cister_cov_viv": 51,
+    "vph_tinaco": 27,
+    "sin_tinaco_viv": 24,
+    "sin_tinaco_pob": 106
   },
   {
     "nombre": "JOSE GUADALUPE POSADA",
@@ -17629,7 +18447,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 100,
     "sin_cister_viv": 28,
     "sin_cister_pob": 123,
-    "cister_cov_viv": 128
+    "cister_cov_viv": 128,
+    "vph_tinaco": 123,
+    "sin_tinaco_viv": 5,
+    "sin_tinaco_pob": 22
   },
   {
     "nombre": "SAN ANGEL",
@@ -17694,7 +18515,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 49,
     "sin_cister_viv": 97,
     "sin_cister_pob": 366,
-    "cister_cov_viv": 146
+    "cister_cov_viv": 146,
+    "vph_tinaco": 141,
+    "sin_tinaco_viv": 5,
+    "sin_tinaco_pob": 19
   },
   {
     "nombre": "HACIENDAS DE AGUASCALIENTES",
@@ -17766,7 +18590,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 307,
     "sin_cister_viv": 2632,
     "sin_cister_pob": 9659,
-    "cister_cov_viv": 2939
+    "cister_cov_viv": 2939,
+    "vph_tinaco": 2791,
+    "sin_tinaco_viv": 148,
+    "sin_tinaco_pob": 543
   },
   {
     "nombre": "SAN JORGE",
@@ -17831,7 +18658,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 50,
     "sin_cister_viv": 132,
     "sin_cister_pob": 465,
-    "cister_cov_viv": 182
+    "cister_cov_viv": 182,
+    "vph_tinaco": 178,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 14
   },
   {
     "nombre": "SOLIDARIDAD I",
@@ -17898,7 +18728,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 145,
     "sin_cister_viv": 520,
     "sin_cister_pob": 2174,
-    "cister_cov_viv": 665
+    "cister_cov_viv": 665,
+    "vph_tinaco": 461,
+    "sin_tinaco_viv": 204,
+    "sin_tinaco_pob": 853
   },
   {
     "nombre": "SOLIDARIDAD II",
@@ -17964,7 +18797,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 307,
     "sin_cister_viv": 699,
     "sin_cister_pob": 2943,
-    "cister_cov_viv": 1006
+    "cister_cov_viv": 1006,
+    "vph_tinaco": 732,
+    "sin_tinaco_viv": 274,
+    "sin_tinaco_pob": 1154
   },
   {
     "nombre": "LOMAS DEL CHAPULIN",
@@ -18029,7 +18865,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 267,
     "sin_cister_viv": 609,
     "sin_cister_pob": 2424,
-    "cister_cov_viv": 876
+    "cister_cov_viv": 876,
+    "vph_tinaco": 638,
+    "sin_tinaco_viv": 238,
+    "sin_tinaco_pob": 947
   },
   {
     "nombre": "OJOCALIENTE III",
@@ -18102,7 +18941,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 466,
     "sin_cister_viv": 2196,
     "sin_cister_pob": 8806,
-    "cister_cov_viv": 2662
+    "cister_cov_viv": 2662,
+    "vph_tinaco": 1552,
+    "sin_tinaco_viv": 1110,
+    "sin_tinaco_pob": 4451
   },
   {
     "nombre": "VILLERIAS",
@@ -18172,7 +19014,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 67,
     "sin_cister_viv": 567,
     "sin_cister_pob": 2070,
-    "cister_cov_viv": 634
+    "cister_cov_viv": 634,
+    "vph_tinaco": 605,
+    "sin_tinaco_viv": 29,
+    "sin_tinaco_pob": 106
   },
   {
     "nombre": "VILLALTA",
@@ -18239,7 +19084,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 155,
     "sin_cister_viv": 283,
     "sin_cister_pob": 1047,
-    "cister_cov_viv": 438
+    "cister_cov_viv": 438,
+    "vph_tinaco": 351,
+    "sin_tinaco_viv": 87,
+    "sin_tinaco_pob": 322
   },
   {
     "nombre": "MIRADOR DE LAS CULTURAS",
@@ -18310,7 +19158,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 883,
     "sin_cister_viv": 2978,
     "sin_cister_pob": 11197,
-    "cister_cov_viv": 3861
+    "cister_cov_viv": 3861,
+    "vph_tinaco": 3610,
+    "sin_tinaco_viv": 251,
+    "sin_tinaco_pob": 944
   },
   {
     "nombre": "LOS LAURELES",
@@ -18375,7 +19226,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 300,
     "sin_cister_viv": 721,
     "sin_cister_pob": 2725,
-    "cister_cov_viv": 1021
+    "cister_cov_viv": 1021,
+    "vph_tinaco": 955,
+    "sin_tinaco_viv": 66,
+    "sin_tinaco_pob": 249
   },
   {
     "nombre": "PASEO DE LOS CACTUS",
@@ -18440,7 +19294,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 17,
     "sin_cister_viv": 333,
     "sin_cister_pob": 1402,
-    "cister_cov_viv": 350
+    "cister_cov_viv": 350,
+    "vph_tinaco": 182,
+    "sin_tinaco_viv": 168,
+    "sin_tinaco_pob": 707
   },
   {
     "nombre": "COMUNIDAD EL ROCIO",
@@ -18505,7 +19362,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 37,
     "sin_cister_viv": 6,
     "sin_cister_pob": 20,
-    "cister_cov_viv": 43
+    "cister_cov_viv": 43,
+    "vph_tinaco": 42,
+    "sin_tinaco_viv": 1,
+    "sin_tinaco_pob": 3
   },
   {
     "nombre": "BALCONES DEL VALLE",
@@ -18570,7 +19430,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 10,
     "sin_cister_viv": 187,
     "sin_cister_pob": 678,
-    "cister_cov_viv": 197
+    "cister_cov_viv": 197,
+    "vph_tinaco": 103,
+    "sin_tinaco_viv": 94,
+    "sin_tinaco_pob": 367
   },
   {
     "nombre": "SOL NACIENTE",
@@ -18635,7 +19498,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 26,
     "sin_cister_viv": 502,
     "sin_cister_pob": 1867,
-    "cister_cov_viv": 528
+    "cister_cov_viv": 528,
+    "vph_tinaco": 275,
+    "sin_tinaco_viv": 253,
+    "sin_tinaco_pob": 941
   },
   {
     "nombre": "RIBERA DEL SOL",
@@ -18700,7 +19566,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1,
     "sin_cister_viv": 25,
     "sin_cister_pob": 83,
-    "cister_cov_viv": 26
+    "cister_cov_viv": 26,
+    "vph_tinaco": 14,
+    "sin_tinaco_viv": 12,
+    "sin_tinaco_pob": 42
   },
   {
     "nombre": "VILLA DE LAS NORIAS",
@@ -18765,7 +19634,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 36,
     "sin_cister_viv": 679,
     "sin_cister_pob": 2451,
-    "cister_cov_viv": 715
+    "cister_cov_viv": 715,
+    "vph_tinaco": 372,
+    "sin_tinaco_viv": 343,
+    "sin_tinaco_pob": 1238
   },
   {
     "nombre": "PROYECTO VILLA NOVA",
@@ -18830,7 +19702,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 8,
     "sin_cister_viv": 18,
     "sin_cister_pob": 79,
-    "cister_cov_viv": 26
+    "cister_cov_viv": 26,
+    "vph_tinaco": 24,
+    "sin_tinaco_viv": 2,
+    "sin_tinaco_pob": 9
   },
   {
     "nombre": "OJO DE AGUA DE PALMITAS",
@@ -18895,7 +19770,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 2,
     "sin_cister_viv": 41,
     "sin_cister_pob": 164,
-    "cister_cov_viv": 43
+    "cister_cov_viv": 43,
+    "vph_tinaco": 22,
+    "sin_tinaco_viv": 21,
+    "sin_tinaco_pob": 84
   },
   {
     "nombre": "EL POLVORIN (MIRADOR TV AZTECA)",
@@ -18960,7 +19838,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 2,
     "sin_cister_viv": 46,
     "sin_cister_pob": 185,
-    "cister_cov_viv": 48
+    "cister_cov_viv": 48,
+    "vph_tinaco": 25,
+    "sin_tinaco_viv": 23,
+    "sin_tinaco_pob": 92
   },
   {
     "nombre": "BALCONES DEL VALLE II",
@@ -19025,7 +19906,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 2,
     "sin_cister_viv": 46,
     "sin_cister_pob": 185,
-    "cister_cov_viv": 48
+    "cister_cov_viv": 48,
+    "vph_tinaco": 25,
+    "sin_tinaco_viv": 23,
+    "sin_tinaco_pob": 92
   },
   {
     "nombre": "OJOCALIENTE FOVISSSTE II",
@@ -19090,7 +19974,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 377,
     "sin_cister_viv": 414,
     "sin_cister_pob": 1337,
-    "cister_cov_viv": 791
+    "cister_cov_viv": 791,
+    "vph_tinaco": 605,
+    "sin_tinaco_viv": 186,
+    "sin_tinaco_pob": 601
   },
   {
     "nombre": "JARDINES DEL SOL",
@@ -19156,7 +20043,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 226,
     "sin_cister_viv": 90,
     "sin_cister_pob": 291,
-    "cister_cov_viv": 316
+    "cister_cov_viv": 316,
+    "vph_tinaco": 285,
+    "sin_tinaco_viv": 31,
+    "sin_tinaco_pob": 100
   },
   {
     "nombre": "MORELOS INFONAVIT",
@@ -19221,7 +20111,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "OJO DE AGUA IV",
@@ -19286,7 +20179,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 96,
     "sin_cister_viv": 110,
     "sin_cister_pob": 320,
-    "cister_cov_viv": 206
+    "cister_cov_viv": 206,
+    "vph_tinaco": 180,
+    "sin_tinaco_viv": 26,
+    "sin_tinaco_pob": 76
   },
   {
     "nombre": "JESUS GOMEZ PORTUGAL",
@@ -19356,7 +20252,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 493,
     "sin_cister_viv": 775,
     "sin_cister_pob": 3185,
-    "cister_cov_viv": 1268
+    "cister_cov_viv": 1268,
+    "vph_tinaco": 777,
+    "sin_tinaco_viv": 491,
+    "sin_tinaco_pob": 2018
   },
   {
     "nombre": "BONA GENS",
@@ -19423,7 +20322,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 195,
     "sin_cister_viv": 164,
     "sin_cister_pob": 535,
-    "cister_cov_viv": 359
+    "cister_cov_viv": 359,
+    "vph_tinaco": 274,
+    "sin_tinaco_viv": 85,
+    "sin_tinaco_pob": 277
   },
   {
     "nombre": "CASA BLANCA",
@@ -19489,7 +20391,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1264,
     "sin_cister_viv": 772,
     "sin_cister_pob": 2609,
-    "cister_cov_viv": 2036
+    "cister_cov_viv": 2036,
+    "vph_tinaco": 1949,
+    "sin_tinaco_viv": 87,
+    "sin_tinaco_pob": 294
   },
   {
     "nombre": "JARDINES DE LA CONVENCION",
@@ -19554,7 +20459,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 63,
     "sin_cister_viv": 72,
     "sin_cister_pob": 233,
-    "cister_cov_viv": 135
+    "cister_cov_viv": 135,
+    "vph_tinaco": 118,
+    "sin_tinaco_viv": 17,
+    "sin_tinaco_pob": 55
   },
   {
     "nombre": "MISION DE SANTA FE",
@@ -19619,7 +20527,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 216,
     "sin_cister_viv": 80,
     "sin_cister_pob": 265,
-    "cister_cov_viv": 296
+    "cister_cov_viv": 296,
+    "vph_tinaco": 289,
+    "sin_tinaco_viv": 7,
+    "sin_tinaco_pob": 23
   },
   {
     "nombre": "MORELOS I",
@@ -19692,7 +20603,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 3356,
     "sin_cister_viv": 4936,
     "sin_cister_pob": 17819,
-    "cister_cov_viv": 8292
+    "cister_cov_viv": 8292,
+    "vph_tinaco": 6452,
+    "sin_tinaco_viv": 1840,
+    "sin_tinaco_pob": 6642
   },
   {
     "nombre": "OJOCALIENTE LAS TORRES",
@@ -19757,7 +20671,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 164,
     "sin_cister_viv": 180,
     "sin_cister_pob": 567,
-    "cister_cov_viv": 344
+    "cister_cov_viv": 344,
+    "vph_tinaco": 263,
+    "sin_tinaco_viv": 81,
+    "sin_tinaco_pob": 255
   },
   {
     "nombre": "JARDINES DE CASA BLANCA",
@@ -19822,7 +20739,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 48,
     "sin_cister_viv": 47,
     "sin_cister_pob": 167,
-    "cister_cov_viv": 95
+    "cister_cov_viv": 95,
+    "vph_tinaco": 88,
+    "sin_tinaco_viv": 7,
+    "sin_tinaco_pob": 25
   },
   {
     "nombre": "VISTA DEL SOL",
@@ -19888,7 +20808,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1189,
     "sin_cister_viv": 402,
     "sin_cister_pob": 1351,
-    "cister_cov_viv": 1591
+    "cister_cov_viv": 1591,
+    "vph_tinaco": 1550,
+    "sin_tinaco_viv": 41,
+    "sin_tinaco_pob": 138
   },
   {
     "nombre": "PARQUE EL CEDAZO",
@@ -19954,7 +20877,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "JARDINES DE CASA NUEVA SEGUNDA SECCION",
@@ -20019,7 +20945,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 163,
     "sin_cister_viv": 82,
     "sin_cister_pob": 285,
-    "cister_cov_viv": 245
+    "cister_cov_viv": 245,
+    "vph_tinaco": 238,
+    "sin_tinaco_viv": 7,
+    "sin_tinaco_pob": 24
   },
   {
     "nombre": "SENSATA TECHNOLOGIES",
@@ -20084,7 +21013,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "VILLAS DE OJOCALIENTE",
@@ -20149,7 +21081,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 21,
     "sin_cister_viv": 23,
     "sin_cister_pob": 67,
-    "cister_cov_viv": 44
+    "cister_cov_viv": 44,
+    "vph_tinaco": 34,
+    "sin_tinaco_viv": 10,
+    "sin_tinaco_pob": 29
   },
   {
     "nombre": "OJOCALIENTE II",
@@ -20214,7 +21149,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 110,
     "sin_cister_viv": 121,
     "sin_cister_pob": 355,
-    "cister_cov_viv": 231
+    "cister_cov_viv": 231,
+    "vph_tinaco": 177,
+    "sin_tinaco_viv": 54,
+    "sin_tinaco_pob": 158
   },
   {
     "nombre": "OJO DE AGUA II",
@@ -20279,7 +21217,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 74,
     "sin_cister_viv": 33,
     "sin_cister_pob": 114,
-    "cister_cov_viv": 107
+    "cister_cov_viv": 107,
+    "vph_tinaco": 81,
+    "sin_tinaco_viv": 26,
+    "sin_tinaco_pob": 89
   },
   {
     "nombre": "LA CRUZ",
@@ -20344,7 +21285,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 39,
     "sin_cister_viv": 18,
     "sin_cister_pob": 79,
-    "cister_cov_viv": 57
+    "cister_cov_viv": 57,
+    "vph_tinaco": 43,
+    "sin_tinaco_viv": 14,
+    "sin_tinaco_pob": 62
   },
   {
     "nombre": "VALLE DEL CEDAZO",
@@ -20409,7 +21353,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 18,
     "sin_cister_viv": 114,
     "sin_cister_pob": 458,
-    "cister_cov_viv": 132
+    "cister_cov_viv": 132,
+    "vph_tinaco": 90,
+    "sin_tinaco_viv": 42,
+    "sin_tinaco_pob": 169
   },
   {
     "nombre": "LA HACIENDA",
@@ -20474,7 +21421,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 6,
     "sin_cister_viv": 12,
     "sin_cister_pob": 45,
-    "cister_cov_viv": 18
+    "cister_cov_viv": 18,
+    "vph_tinaco": 14,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 15
   },
   {
     "nombre": "LA MANCHA",
@@ -20539,7 +21489,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 6,
     "sin_cister_viv": 14,
     "sin_cister_pob": 50,
-    "cister_cov_viv": 20
+    "cister_cov_viv": 20,
+    "vph_tinaco": 15,
+    "sin_tinaco_viv": 5,
+    "sin_tinaco_pob": 18
   },
   {
     "nombre": "PRIMO VERDAD INEGI",
@@ -20607,7 +21560,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 172,
     "sin_cister_viv": 78,
     "sin_cister_pob": 211,
-    "cister_cov_viv": 250
+    "cister_cov_viv": 250,
+    "vph_tinaco": 226,
+    "sin_tinaco_viv": 24,
+    "sin_tinaco_pob": 65
   },
   {
     "nombre": "S.T.E.M.A. II",
@@ -20672,7 +21628,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 39,
     "sin_cister_viv": 45,
     "sin_cister_pob": 166,
-    "cister_cov_viv": 84
+    "cister_cov_viv": 84,
+    "vph_tinaco": 73,
+    "sin_tinaco_viv": 11,
+    "sin_tinaco_pob": 41
   },
   {
     "nombre": "LOS VOLCANES",
@@ -20739,7 +21698,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 318,
     "sin_cister_viv": 284,
     "sin_cister_pob": 985,
-    "cister_cov_viv": 602
+    "cister_cov_viv": 602,
+    "vph_tinaco": 519,
+    "sin_tinaco_viv": 83,
+    "sin_tinaco_pob": 288
   },
   {
     "nombre": "HORIZONTAL PLAZA ABASTOS EL CERRITO",
@@ -20804,7 +21766,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "SOLIDARIDAD IV",
@@ -20871,7 +21836,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 59,
     "sin_cister_viv": 212,
     "sin_cister_pob": 926,
-    "cister_cov_viv": 271
+    "cister_cov_viv": 271,
+    "vph_tinaco": 143,
+    "sin_tinaco_viv": 128,
+    "sin_tinaco_pob": 559
   },
   {
     "nombre": "INSTITUTO DE EDUCACION DE AGUASCALIENTES",
@@ -20936,7 +21904,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EMILIANO ZAPATA",
@@ -21005,7 +21976,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 123,
     "sin_cister_viv": 474,
     "sin_cister_pob": 2105,
-    "cister_cov_viv": 597
+    "cister_cov_viv": 597,
+    "vph_tinaco": 322,
+    "sin_tinaco_viv": 275,
+    "sin_tinaco_pob": 1221
   },
   {
     "nombre": "EL CEDAZO",
@@ -21071,7 +22045,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 34,
     "sin_cister_viv": 85,
     "sin_cister_pob": 307,
-    "cister_cov_viv": 119
+    "cister_cov_viv": 119,
+    "vph_tinaco": 84,
+    "sin_tinaco_viv": 35,
+    "sin_tinaco_pob": 126
   },
   {
     "nombre": "EX-HACIENDA OJOCALIENTE",
@@ -21136,7 +22113,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 163,
     "sin_cister_viv": 175,
     "sin_cister_pob": 658,
-    "cister_cov_viv": 338
+    "cister_cov_viv": 338,
+    "vph_tinaco": 215,
+    "sin_tinaco_viv": 123,
+    "sin_tinaco_pob": 462
   },
   {
     "nombre": "SALTO DE OJOCALIENTE",
@@ -21202,7 +22182,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 214,
     "sin_cister_viv": 532,
     "sin_cister_pob": 2389,
-    "cister_cov_viv": 746
+    "cister_cov_viv": 746,
+    "vph_tinaco": 528,
+    "sin_tinaco_viv": 218,
+    "sin_tinaco_pob": 979
   },
   {
     "nombre": "CIELO CLARO",
@@ -21267,7 +22250,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 52,
     "sin_cister_viv": 120,
     "sin_cister_pob": 452,
-    "cister_cov_viv": 172
+    "cister_cov_viv": 172,
+    "vph_tinaco": 125,
+    "sin_tinaco_viv": 47,
+    "sin_tinaco_pob": 177
   },
   {
     "nombre": "LA TERRAZA",
@@ -21332,7 +22318,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 2,
     "sin_cister_viv": 151,
     "sin_cister_pob": 601,
-    "cister_cov_viv": 153
+    "cister_cov_viv": 153,
+    "vph_tinaco": 91,
+    "sin_tinaco_viv": 62,
+    "sin_tinaco_pob": 247
   },
   {
     "nombre": "MUJERES ILUSTRES",
@@ -21402,7 +22391,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 235,
     "sin_cister_viv": 861,
     "sin_cister_pob": 3504,
-    "cister_cov_viv": 1096
+    "cister_cov_viv": 1096,
+    "vph_tinaco": 822,
+    "sin_tinaco_viv": 274,
+    "sin_tinaco_pob": 1115
   },
   {
     "nombre": "MISION DE SANTA LUCIA",
@@ -21467,7 +22459,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 988,
     "sin_cister_viv": 36,
     "sin_cister_pob": 125,
-    "cister_cov_viv": 1024
+    "cister_cov_viv": 1024,
+    "vph_tinaco": 1020,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 14
   },
   {
     "nombre": "LOMAS DEL MIRADOR",
@@ -21536,7 +22531,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 227,
     "sin_cister_viv": 1681,
     "sin_cister_pob": 6052,
-    "cister_cov_viv": 1908
+    "cister_cov_viv": 1908,
+    "vph_tinaco": 1844,
+    "sin_tinaco_viv": 64,
+    "sin_tinaco_pob": 230
   },
   {
     "nombre": "JARDINES DE CASA NUEVA PRIMERA SECCION",
@@ -21601,7 +22599,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 118,
     "sin_cister_viv": 59,
     "sin_cister_pob": 188,
-    "cister_cov_viv": 177
+    "cister_cov_viv": 177,
+    "vph_tinaco": 172,
+    "sin_tinaco_viv": 5,
+    "sin_tinaco_pob": 16
   },
   {
     "nombre": "VILLAS DE MORELOS",
@@ -21666,7 +22667,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 66,
     "sin_cister_viv": 92,
     "sin_cister_pob": 307,
-    "cister_cov_viv": 158
+    "cister_cov_viv": 158,
+    "vph_tinaco": 142,
+    "sin_tinaco_viv": 16,
+    "sin_tinaco_pob": 53
   },
   {
     "nombre": "LOS CONOS",
@@ -21731,7 +22735,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 2,
     "sin_cister_viv": 18,
     "sin_cister_pob": 91,
-    "cister_cov_viv": 20
+    "cister_cov_viv": 20,
+    "vph_tinaco": 20,
+    "sin_tinaco_viv": 0,
+    "sin_tinaco_pob": 0
   },
   {
     "nombre": "CIMA DEL CHAPULIN",
@@ -21796,7 +22803,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 38,
     "sin_cister_viv": 86,
     "sin_cister_pob": 308,
-    "cister_cov_viv": 124
+    "cister_cov_viv": 124,
+    "vph_tinaco": 90,
+    "sin_tinaco_viv": 34,
+    "sin_tinaco_pob": 122
   },
   {
     "nombre": "AGUA CLARA",
@@ -21861,7 +22871,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 49,
     "sin_cister_viv": 111,
     "sin_cister_pob": 431,
-    "cister_cov_viv": 160
+    "cister_cov_viv": 160,
+    "vph_tinaco": 116,
+    "sin_tinaco_viv": 44,
+    "sin_tinaco_pob": 171
   },
   {
     "nombre": "BALCONES DE OJOCALIENTE",
@@ -21926,7 +22939,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 116,
     "sin_cister_viv": 266,
     "sin_cister_pob": 1072,
-    "cister_cov_viv": 382
+    "cister_cov_viv": 382,
+    "vph_tinaco": 278,
+    "sin_tinaco_viv": 104,
+    "sin_tinaco_pob": 419
   },
   {
     "nombre": "VILLA TAURINA",
@@ -21991,7 +23007,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 103,
     "sin_cister_viv": 235,
     "sin_cister_pob": 862,
-    "cister_cov_viv": 338
+    "cister_cov_viv": 338,
+    "vph_tinaco": 246,
+    "sin_tinaco_viv": 92,
+    "sin_tinaco_pob": 338
   },
   {
     "nombre": "SOLIDARIDAD III",
@@ -22060,7 +23079,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 173,
     "sin_cister_viv": 396,
     "sin_cister_pob": 1742,
-    "cister_cov_viv": 569
+    "cister_cov_viv": 569,
+    "vph_tinaco": 416,
+    "sin_tinaco_viv": 153,
+    "sin_tinaco_pob": 673
   },
   {
     "nombre": "TIERRA BUENA",
@@ -22125,7 +23147,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 54,
     "sin_cister_viv": 123,
     "sin_cister_pob": 432,
-    "cister_cov_viv": 177
+    "cister_cov_viv": 177,
+    "vph_tinaco": 129,
+    "sin_tinaco_viv": 48,
+    "sin_tinaco_pob": 168
   },
   {
     "nombre": "PERIODISTAS",
@@ -22197,7 +23222,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 498,
     "sin_cister_viv": 1026,
     "sin_cister_pob": 4207,
-    "cister_cov_viv": 1524
+    "cister_cov_viv": 1524,
+    "vph_tinaco": 1226,
+    "sin_tinaco_viv": 298,
+    "sin_tinaco_pob": 1222
   },
   {
     "nombre": "DESARROLLO ESPECIAL PARQUE MUNICIPAL",
@@ -22262,7 +23290,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1,
     "sin_cister_viv": 7,
     "sin_cister_pob": 34,
-    "cister_cov_viv": 8
+    "cister_cov_viv": 8,
+    "vph_tinaco": 5,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 15
   },
   {
     "nombre": "MISION LA ALAMEDA",
@@ -22327,7 +23358,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 45,
     "sin_cister_viv": 48,
     "sin_cister_pob": 167,
-    "cister_cov_viv": 93
+    "cister_cov_viv": 93,
+    "vph_tinaco": 59,
+    "sin_tinaco_viv": 34,
+    "sin_tinaco_pob": 118
   },
   {
     "nombre": "OJOCALIENTE INEGI",
@@ -22396,7 +23430,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 423,
     "sin_cister_viv": 930,
     "sin_cister_pob": 2874,
-    "cister_cov_viv": 1353
+    "cister_cov_viv": 1353,
+    "vph_tinaco": 930,
+    "sin_tinaco_viv": 423,
+    "sin_tinaco_pob": 1307
   },
   {
     "nombre": "RINCONADA SAN ANTONIO I",
@@ -22461,7 +23498,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 10,
     "sin_cister_viv": 24,
     "sin_cister_pob": 91,
-    "cister_cov_viv": 34
+    "cister_cov_viv": 34,
+    "vph_tinaco": 25,
+    "sin_tinaco_viv": 9,
+    "sin_tinaco_pob": 34
   },
   {
     "nombre": "FUNDADORES",
@@ -22530,7 +23570,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 350,
     "sin_cister_viv": 799,
     "sin_cister_pob": 3380,
-    "cister_cov_viv": 1149
+    "cister_cov_viv": 1149,
+    "vph_tinaco": 768,
+    "sin_tinaco_viv": 381,
+    "sin_tinaco_pob": 1612
   },
   {
     "nombre": "DEL RIO",
@@ -22595,7 +23638,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "UNIVERSIDAD BONATERRA",
@@ -22660,7 +23706,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "CIUDAD INDUSTRIAL",
@@ -22725,7 +23774,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "RESIDENCIAL DEL PARQUE",
@@ -22790,7 +23842,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 651,
     "sin_cister_viv": 30,
     "sin_cister_pob": 98,
-    "cister_cov_viv": 681
+    "cister_cov_viv": 681,
+    "vph_tinaco": 575,
+    "sin_tinaco_viv": 106,
+    "sin_tinaco_pob": 347
   },
   {
     "nombre": "PIRAMIDES",
@@ -22855,7 +23910,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 614,
     "sin_cister_viv": 40,
     "sin_cister_pob": 138,
-    "cister_cov_viv": 654
+    "cister_cov_viv": 654,
+    "vph_tinaco": 637,
+    "sin_tinaco_viv": 17,
+    "sin_tinaco_pob": 59
   },
   {
     "nombre": "RUSTICOS CALPULLI",
@@ -22920,7 +23978,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 36,
     "sin_cister_viv": 43,
     "sin_cister_pob": 154,
-    "cister_cov_viv": 79
+    "cister_cov_viv": 79,
+    "vph_tinaco": 66,
+    "sin_tinaco_viv": 13,
+    "sin_tinaco_pob": 47
   },
   {
     "nombre": "TROJES DEL SUR",
@@ -22985,7 +24046,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 146,
     "sin_cister_viv": 134,
     "sin_cister_pob": 456,
-    "cister_cov_viv": 280
+    "cister_cov_viv": 280,
+    "vph_tinaco": 196,
+    "sin_tinaco_viv": 84,
+    "sin_tinaco_pob": 286
   },
   {
     "nombre": "LOMAS DEL AJEDREZ",
@@ -23057,7 +24121,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 335,
     "sin_cister_viv": 1725,
     "sin_cister_pob": 6969,
-    "cister_cov_viv": 2060
+    "cister_cov_viv": 2060,
+    "vph_tinaco": 1719,
+    "sin_tinaco_viv": 341,
+    "sin_tinaco_pob": 1378
   },
   {
     "nombre": "LOMAS DE VISTABELLA",
@@ -23122,7 +24189,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 143,
     "sin_cister_viv": 1209,
     "sin_cister_pob": 4884,
-    "cister_cov_viv": 1352
+    "cister_cov_viv": 1352,
+    "vph_tinaco": 1329,
+    "sin_tinaco_viv": 23,
+    "sin_tinaco_pob": 93
   },
   {
     "nombre": "LOMAS DE SAN JORGE",
@@ -23189,7 +24259,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 157,
     "sin_cister_viv": 359,
     "sin_cister_pob": 1371,
-    "cister_cov_viv": 516
+    "cister_cov_viv": 516,
+    "vph_tinaco": 315,
+    "sin_tinaco_viv": 201,
+    "sin_tinaco_pob": 768
   },
   {
     "nombre": "REENCUENTRO",
@@ -23255,7 +24328,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 80,
     "sin_cister_viv": 791,
     "sin_cister_pob": 3409,
-    "cister_cov_viv": 871
+    "cister_cov_viv": 871,
+    "vph_tinaco": 419,
+    "sin_tinaco_viv": 452,
+    "sin_tinaco_pob": 1948
   },
   {
     "nombre": "RINCONADA DEL PARQUE",
@@ -23321,7 +24397,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 79,
     "sin_cister_viv": 4,
     "sin_cister_pob": 13,
-    "cister_cov_viv": 83
+    "cister_cov_viv": 83,
+    "vph_tinaco": 74,
+    "sin_tinaco_viv": 9,
+    "sin_tinaco_pob": 30
   },
   {
     "nombre": "MUJERES DIVINAS",
@@ -23386,7 +24465,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 8,
     "sin_cister_viv": 30,
     "sin_cister_pob": 104,
-    "cister_cov_viv": 38
+    "cister_cov_viv": 38,
+    "vph_tinaco": 22,
+    "sin_tinaco_viv": 16,
+    "sin_tinaco_pob": 56
   },
   {
     "nombre": "VILLAS DE BONATERRA",
@@ -23451,7 +24533,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 242,
     "sin_cister_viv": 287,
     "sin_cister_pob": 976,
-    "cister_cov_viv": 529
+    "cister_cov_viv": 529,
+    "vph_tinaco": 445,
+    "sin_tinaco_viv": 84,
+    "sin_tinaco_pob": 286
   },
   {
     "nombre": "SAN PEDRO",
@@ -23518,7 +24603,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 188,
     "sin_cister_viv": 134,
     "sin_cister_pob": 527,
-    "cister_cov_viv": 322
+    "cister_cov_viv": 322,
+    "vph_tinaco": 275,
+    "sin_tinaco_viv": 47,
+    "sin_tinaco_pob": 185
   },
   {
     "nombre": "ZONA INDUSTRIAL CHIMEX",
@@ -23583,7 +24671,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 131,
     "sin_cister_viv": 86,
     "sin_cister_pob": 296,
-    "cister_cov_viv": 217
+    "cister_cov_viv": 217,
+    "vph_tinaco": 192,
+    "sin_tinaco_viv": 25,
+    "sin_tinaco_pob": 86
   },
   {
     "nombre": "POTREROS DEL OESTE",
@@ -23652,7 +24743,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1006,
     "sin_cister_viv": 440,
     "sin_cister_pob": 1681,
-    "cister_cov_viv": 1446
+    "cister_cov_viv": 1446,
+    "vph_tinaco": 1289,
+    "sin_tinaco_viv": 157,
+    "sin_tinaco_pob": 600
   },
   {
     "nombre": "VILLAS DEL AJEDREZ",
@@ -23717,7 +24811,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 25,
     "sin_cister_viv": 296,
     "sin_cister_pob": 1178,
-    "cister_cov_viv": 321
+    "cister_cov_viv": 321,
+    "vph_tinaco": 310,
+    "sin_tinaco_viv": 11,
+    "sin_tinaco_pob": 44
   },
   {
     "nombre": "VISTA ALEGRE",
@@ -23782,7 +24879,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 22,
     "sin_cister_viv": 80,
     "sin_cister_pob": 280,
-    "cister_cov_viv": 102
+    "cister_cov_viv": 102,
+    "vph_tinaco": 53,
+    "sin_tinaco_viv": 49,
+    "sin_tinaco_pob": 172
   },
   {
     "nombre": "LAURELES DEL SUR",
@@ -23847,7 +24947,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 184,
     "sin_cister_viv": 47,
     "sin_cister_pob": 158,
-    "cister_cov_viv": 231
+    "cister_cov_viv": 231,
+    "vph_tinaco": 197,
+    "sin_tinaco_viv": 34,
+    "sin_tinaco_pob": 115
   },
   {
     "nombre": "LOMAS DEL SUR [FRACCIONAMIENTO]",
@@ -23912,7 +25015,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 756,
     "sin_cister_viv": 0,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 756
+    "cister_cov_viv": 756,
+    "vph_tinaco": 756,
+    "sin_tinaco_viv": 0,
+    "sin_tinaco_pob": 0
   },
   {
     "nombre": "HACIENDA SAN MARCOS [FRACCIONAMIENTO]",
@@ -23979,7 +25085,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 0,
     "sin_cister_viv": 1887,
     "sin_cister_pob": 5856,
-    "cister_cov_viv": 1887
+    "cister_cov_viv": 1887,
+    "vph_tinaco": 121,
+    "sin_tinaco_viv": 1766,
+    "sin_tinaco_pob": 5563
   },
   {
     "nombre": "SAN SEBASTIAN",
@@ -24044,7 +25153,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 451,
     "sin_cister_viv": 283,
     "sin_cister_pob": 962,
-    "cister_cov_viv": 734
+    "cister_cov_viv": 734,
+    "vph_tinaco": 518,
+    "sin_tinaco_viv": 216,
+    "sin_tinaco_pob": 734
   },
   {
     "nombre": "SAN JAVIER",
@@ -24109,7 +25221,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 258,
     "sin_cister_viv": 162,
     "sin_cister_pob": 517,
-    "cister_cov_viv": 420
+    "cister_cov_viv": 420,
+    "vph_tinaco": 296,
+    "sin_tinaco_viv": 124,
+    "sin_tinaco_pob": 396
   },
   {
     "nombre": "VILLA SUR",
@@ -24176,7 +25291,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 221,
     "sin_cister_viv": 102,
     "sin_cister_pob": 352,
-    "cister_cov_viv": 323
+    "cister_cov_viv": 323,
+    "vph_tinaco": 246,
+    "sin_tinaco_viv": 77,
+    "sin_tinaco_pob": 266
   },
   {
     "nombre": "SAN FRANCISCO DE LOS ARTEAGA",
@@ -24241,7 +25359,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 375,
     "sin_cister_viv": 96,
     "sin_cister_pob": 310,
-    "cister_cov_viv": 471
+    "cister_cov_viv": 471,
+    "vph_tinaco": 403,
+    "sin_tinaco_viv": 68,
+    "sin_tinaco_pob": 220
   },
   {
     "nombre": "PASEOS DE SAN ANTONIO",
@@ -24307,7 +25428,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 0,
     "sin_cister_viv": 1601,
     "sin_cister_pob": 5395,
-    "cister_cov_viv": 1601
+    "cister_cov_viv": 1601,
+    "vph_tinaco": 175,
+    "sin_tinaco_viv": 1426,
+    "sin_tinaco_pob": 4962
   },
   {
     "nombre": "LUNARIA",
@@ -24372,7 +25496,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1,
     "sin_cister_viv": 190,
     "sin_cister_pob": 549,
-    "cister_cov_viv": 191
+    "cister_cov_viv": 191,
+    "vph_tinaco": 71,
+    "sin_tinaco_viv": 120,
+    "sin_tinaco_pob": 370
   },
   {
     "nombre": "VIÑEDOS DEL SUR",
@@ -24437,7 +25564,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 0,
     "sin_cister_viv": 1045,
     "sin_cister_pob": 3390,
-    "cister_cov_viv": 1045
+    "cister_cov_viv": 1045,
+    "vph_tinaco": 115,
+    "sin_tinaco_viv": 930,
+    "sin_tinaco_pob": 3069
   },
   {
     "nombre": "HACIENDA SAN MARTIN",
@@ -24502,7 +25632,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 77,
     "sin_cister_viv": 273,
     "sin_cister_pob": 871,
-    "cister_cov_viv": 350
+    "cister_cov_viv": 350,
+    "vph_tinaco": 183,
+    "sin_tinaco_viv": 167,
+    "sin_tinaco_pob": 533
   },
   {
     "nombre": "PARQUE INDUSTRIAL I",
@@ -24567,7 +25700,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "PARQUE INDUSTRIAL II",
@@ -24632,7 +25768,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "SIGLO XXI",
@@ -24697,7 +25836,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "LAS VIOLETAS",
@@ -24762,7 +25904,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 8,
     "sin_cister_viv": 0,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 8
+    "cister_cov_viv": 8,
+    "vph_tinaco": 8,
+    "sin_tinaco_viv": 0,
+    "sin_tinaco_pob": 0
   },
   {
     "nombre": "LOMAS DE LA MANDARINA",
@@ -24827,7 +25972,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 0,
     "sin_cister_viv": 20,
     "sin_cister_pob": 96,
-    "cister_cov_viv": 20
+    "cister_cov_viv": 20,
+    "vph_tinaco": 7,
+    "sin_tinaco_viv": 13,
+    "sin_tinaco_pob": 66
   },
   {
     "nombre": "ARELLANO",
@@ -24893,7 +26041,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 61,
     "sin_cister_viv": 220,
     "sin_cister_pob": 926,
-    "cister_cov_viv": 281
+    "cister_cov_viv": 281,
+    "vph_tinaco": 147,
+    "sin_tinaco_viv": 134,
+    "sin_tinaco_pob": 564
   },
   {
     "nombre": "CONJUNTO SAN FRANCISCO (SUBDIVISION)",
@@ -24958,7 +26109,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 55,
     "sin_cister_viv": 36,
     "sin_cister_pob": 135,
-    "cister_cov_viv": 91
+    "cister_cov_viv": 91,
+    "vph_tinaco": 80,
+    "sin_tinaco_viv": 11,
+    "sin_tinaco_pob": 41
   },
   {
     "nombre": "SAN FRANCISCO DEL ARENAL I",
@@ -25023,7 +26177,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 44,
     "sin_cister_viv": 48,
     "sin_cister_pob": 207,
-    "cister_cov_viv": 92
+    "cister_cov_viv": 92,
+    "vph_tinaco": 43,
+    "sin_tinaco_viv": 49,
+    "sin_tinaco_pob": 212
   },
   {
     "nombre": "CENTRAL DE ABASTOS",
@@ -25088,7 +26245,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "VILLAS DE SANTA ROSA",
@@ -25153,7 +26313,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 65,
     "sin_cister_viv": 43,
     "sin_cister_pob": 179,
-    "cister_cov_viv": 108
+    "cister_cov_viv": 108,
+    "vph_tinaco": 95,
+    "sin_tinaco_viv": 13,
+    "sin_tinaco_pob": 54
   },
   {
     "nombre": "VICENTE GUERRERO",
@@ -25220,7 +26383,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 454,
     "sin_cister_viv": 473,
     "sin_cister_pob": 2251,
-    "cister_cov_viv": 927
+    "cister_cov_viv": 927,
+    "vph_tinaco": 717,
+    "sin_tinaco_viv": 210,
+    "sin_tinaco_pob": 1000
   },
   {
     "nombre": "VISTAS DEL SUR",
@@ -25285,7 +26451,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 240,
     "sin_cister_viv": 158,
     "sin_cister_pob": 634,
-    "cister_cov_viv": 398
+    "cister_cov_viv": 398,
+    "vph_tinaco": 351,
+    "sin_tinaco_viv": 47,
+    "sin_tinaco_pob": 188
   },
   {
     "nombre": "VILLAS DEL OESTE",
@@ -25350,7 +26519,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 159,
     "sin_cister_viv": 105,
     "sin_cister_pob": 406,
-    "cister_cov_viv": 264
+    "cister_cov_viv": 264,
+    "vph_tinaco": 233,
+    "sin_tinaco_viv": 31,
+    "sin_tinaco_pob": 120
   },
   {
     "nombre": "RINCONADA DEL SUR",
@@ -25415,7 +26587,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 59,
     "sin_cister_viv": 38,
     "sin_cister_pob": 135,
-    "cister_cov_viv": 97
+    "cister_cov_viv": 97,
+    "vph_tinaco": 86,
+    "sin_tinaco_viv": 11,
+    "sin_tinaco_pob": 39
   },
   {
     "nombre": "VILLAS DEL PILAR",
@@ -25481,7 +26656,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 331,
     "sin_cister_viv": 239,
     "sin_cister_pob": 894,
-    "cister_cov_viv": 570
+    "cister_cov_viv": 570,
+    "vph_tinaco": 497,
+    "sin_tinaco_viv": 73,
+    "sin_tinaco_pob": 273
   },
   {
     "nombre": "RANCHO SANTA MONICA",
@@ -25546,7 +26724,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1105,
     "sin_cister_viv": 1196,
     "sin_cister_pob": 4078,
-    "cister_cov_viv": 2301
+    "cister_cov_viv": 2301,
+    "vph_tinaco": 1081,
+    "sin_tinaco_viv": 1220,
+    "sin_tinaco_pob": 4160
   },
   {
     "nombre": "RINCONADA SANTA MONICA",
@@ -25611,7 +26792,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 193,
     "sin_cister_viv": 209,
     "sin_cister_pob": 717,
-    "cister_cov_viv": 402
+    "cister_cov_viv": 402,
+    "vph_tinaco": 189,
+    "sin_tinaco_viv": 213,
+    "sin_tinaco_pob": 731
   },
   {
     "nombre": "PROVIDENCIA",
@@ -25676,7 +26860,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 288,
     "sin_cister_viv": 312,
     "sin_cister_pob": 1017,
-    "cister_cov_viv": 600
+    "cister_cov_viv": 600,
+    "vph_tinaco": 282,
+    "sin_tinaco_viv": 318,
+    "sin_tinaco_pob": 1037
   },
   {
     "nombre": "LA ESTANCIA",
@@ -25741,7 +26928,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 175,
     "sin_cister_viv": 115,
     "sin_cister_pob": 415,
-    "cister_cov_viv": 290
+    "cister_cov_viv": 290,
+    "vph_tinaco": 256,
+    "sin_tinaco_viv": 34,
+    "sin_tinaco_pob": 123
   },
   {
     "nombre": "LA CASITA",
@@ -25806,7 +26996,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 150,
     "sin_cister_viv": 98,
     "sin_cister_pob": 323,
-    "cister_cov_viv": 248
+    "cister_cov_viv": 248,
+    "vph_tinaco": 219,
+    "sin_tinaco_viv": 29,
+    "sin_tinaco_pob": 96
   },
   {
     "nombre": "TORRES DE SAN FRANCISCO",
@@ -25871,7 +27064,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 41,
     "sin_cister_viv": 27,
     "sin_cister_pob": 104,
-    "cister_cov_viv": 68
+    "cister_cov_viv": 68,
+    "vph_tinaco": 60,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 31
   },
   {
     "nombre": "SAN FRANCISCO DEL ARENAL II",
@@ -25937,7 +27133,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 48,
     "sin_cister_viv": 43,
     "sin_cister_pob": 150,
-    "cister_cov_viv": 91
+    "cister_cov_viv": 91,
+    "vph_tinaco": 58,
+    "sin_tinaco_viv": 33,
+    "sin_tinaco_pob": 115
   },
   {
     "nombre": "CASASOLIDA",
@@ -26002,7 +27201,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 453,
     "sin_cister_viv": 298,
     "sin_cister_pob": 1070,
-    "cister_cov_viv": 751
+    "cister_cov_viv": 751,
+    "vph_tinaco": 663,
+    "sin_tinaco_viv": 88,
+    "sin_tinaco_pob": 316
   },
   {
     "nombre": "TORRES DE SAN FRANCISCO I",
@@ -26067,7 +27269,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 10,
     "sin_cister_viv": 6,
     "sin_cister_pob": 19,
-    "cister_cov_viv": 16
+    "cister_cov_viv": 16,
+    "vph_tinaco": 14,
+    "sin_tinaco_viv": 2,
+    "sin_tinaco_pob": 6
   },
   {
     "nombre": "GRANJA SAN JUAN",
@@ -26133,7 +27338,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 32,
     "sin_cister_viv": 28,
     "sin_cister_pob": 95,
-    "cister_cov_viv": 60
+    "cister_cov_viv": 60,
+    "vph_tinaco": 38,
+    "sin_tinaco_viv": 22,
+    "sin_tinaco_pob": 75
   },
   {
     "nombre": "TORRES DE SAN FRANCISCO II",
@@ -26198,7 +27406,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "PASEOS DE SANTA MONICA",
@@ -26263,7 +27474,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 242,
     "sin_cister_viv": 262,
     "sin_cister_pob": 862,
-    "cister_cov_viv": 504
+    "cister_cov_viv": 504,
+    "vph_tinaco": 237,
+    "sin_tinaco_viv": 267,
+    "sin_tinaco_pob": 878
   },
   {
     "nombre": "TORRES DE SAN FRANCISCO III",
@@ -26328,7 +27542,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 34,
     "sin_cister_viv": 23,
     "sin_cister_pob": 87,
-    "cister_cov_viv": 57
+    "cister_cov_viv": 57,
+    "vph_tinaco": 50,
+    "sin_tinaco_viv": 7,
+    "sin_tinaco_pob": 27
   },
   {
     "nombre": "OLINDA",
@@ -26393,7 +27610,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 108,
     "sin_cister_viv": 116,
     "sin_cister_pob": 367,
-    "cister_cov_viv": 224
+    "cister_cov_viv": 224,
+    "vph_tinaco": 105,
+    "sin_tinaco_viv": 119,
+    "sin_tinaco_pob": 376
   },
   {
     "nombre": "VILLAS DE SAN JOSE",
@@ -26458,7 +27678,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 240,
     "sin_cister_viv": 158,
     "sin_cister_pob": 455,
-    "cister_cov_viv": 398
+    "cister_cov_viv": 398,
+    "vph_tinaco": 351,
+    "sin_tinaco_viv": 47,
+    "sin_tinaco_pob": 135
   },
   {
     "nombre": "VILLAS DEL MEDITERRANEO",
@@ -26523,7 +27746,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 110,
     "sin_cister_viv": 120,
     "sin_cister_pob": 428,
-    "cister_cov_viv": 230
+    "cister_cov_viv": 230,
+    "vph_tinaco": 108,
+    "sin_tinaco_viv": 122,
+    "sin_tinaco_pob": 436
   },
   {
     "nombre": "PARQUE INDUSTRIAL III",
@@ -26588,7 +27814,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "PARQUE INDUSTRIAL IV",
@@ -26653,7 +27882,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "PARQUE INDUSTRIAL V",
@@ -26718,7 +27950,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1,
     "sin_cister_viv": 2,
     "sin_cister_pob": 7,
-    "cister_cov_viv": 3
+    "cister_cov_viv": 3,
+    "vph_tinaco": 1,
+    "sin_tinaco_viv": 2,
+    "sin_tinaco_pob": 7
   },
   {
     "nombre": "JARDINES DE LA ESPERANZA",
@@ -26783,7 +28018,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1,
     "sin_cister_viv": 2,
     "sin_cister_pob": 18,
-    "cister_cov_viv": 3
+    "cister_cov_viv": 3,
+    "vph_tinaco": 1,
+    "sin_tinaco_viv": 2,
+    "sin_tinaco_pob": 18
   },
   {
     "nombre": "BARANDALES DE SAN JOSE",
@@ -26848,7 +28086,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 20,
     "sin_cister_viv": 22,
     "sin_cister_pob": 88,
-    "cister_cov_viv": 42
+    "cister_cov_viv": 42,
+    "vph_tinaco": 20,
+    "sin_tinaco_viv": 22,
+    "sin_tinaco_pob": 88
   },
   {
     "nombre": "DEL VALLE SEGUNDA SECCION",
@@ -26915,7 +28156,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 473,
     "sin_cister_viv": 69,
     "sin_cister_pob": 214,
-    "cister_cov_viv": 542
+    "cister_cov_viv": 542,
+    "vph_tinaco": 524,
+    "sin_tinaco_viv": 18,
+    "sin_tinaco_pob": 56
   },
   {
     "nombre": "PUESTA DEL SOL",
@@ -26981,7 +28225,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 405,
     "sin_cister_viv": 10,
     "sin_cister_pob": 35,
-    "cister_cov_viv": 415
+    "cister_cov_viv": 415,
+    "vph_tinaco": 169,
+    "sin_tinaco_viv": 246,
+    "sin_tinaco_pob": 866
   },
   {
     "nombre": "EL QUELITE",
@@ -27046,7 +28293,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 13,
     "sin_cister_viv": 1,
     "sin_cister_pob": 4,
-    "cister_cov_viv": 14
+    "cister_cov_viv": 14,
+    "vph_tinaco": 6,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 32
   },
   {
     "nombre": "COLINAS DEL PONIENTE",
@@ -27113,7 +28363,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 130,
     "sin_cister_viv": 37,
     "sin_cister_pob": 110,
-    "cister_cov_viv": 167
+    "cister_cov_viv": 167,
+    "vph_tinaco": 155,
+    "sin_tinaco_viv": 12,
+    "sin_tinaco_pob": 36
   },
   {
     "nombre": "RESIDENCIAL LOS PIRULES",
@@ -27178,7 +28431,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 7,
     "sin_cister_viv": 37,
     "sin_cister_pob": 134,
-    "cister_cov_viv": 44
+    "cister_cov_viv": 44,
+    "vph_tinaco": 26,
+    "sin_tinaco_viv": 18,
+    "sin_tinaco_pob": 65
   },
   {
     "nombre": "LIC. MANUEL GOMEZ MORIN",
@@ -27243,7 +28499,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 189,
     "sin_cister_viv": 27,
     "sin_cister_pob": 94,
-    "cister_cov_viv": 216
+    "cister_cov_viv": 216,
+    "vph_tinaco": 199,
+    "sin_tinaco_viv": 17,
+    "sin_tinaco_pob": 59
   },
   {
     "nombre": "VILLAS DE LA CANTERA",
@@ -27308,7 +28567,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 782,
     "sin_cister_viv": 111,
     "sin_cister_pob": 390,
-    "cister_cov_viv": 893
+    "cister_cov_viv": 893,
+    "vph_tinaco": 823,
+    "sin_tinaco_viv": 70,
+    "sin_tinaco_pob": 246
   },
   {
     "nombre": "SANTA IMELDA",
@@ -27373,7 +28635,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 151,
     "sin_cister_viv": 21,
     "sin_cister_pob": 70,
-    "cister_cov_viv": 172
+    "cister_cov_viv": 172,
+    "vph_tinaco": 159,
+    "sin_tinaco_viv": 13,
+    "sin_tinaco_pob": 43
   },
   {
     "nombre": "EX-HACIENDA LA CANTERA",
@@ -27438,7 +28703,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 52,
     "sin_cister_viv": 2,
     "sin_cister_pob": 6,
-    "cister_cov_viv": 54
+    "cister_cov_viv": 54,
+    "vph_tinaco": 24,
+    "sin_tinaco_viv": 30,
+    "sin_tinaco_pob": 95
   },
   {
     "nombre": "RESIDENCIAL GUADALUPE",
@@ -27503,7 +28771,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 36,
     "sin_cister_viv": 4,
     "sin_cister_pob": 14,
-    "cister_cov_viv": 40
+    "cister_cov_viv": 40,
+    "vph_tinaco": 37,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 11
   },
   {
     "nombre": "LA RIOJA",
@@ -27569,7 +28840,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 571,
     "sin_cister_viv": 13,
     "sin_cister_pob": 43,
-    "cister_cov_viv": 584
+    "cister_cov_viv": 584,
+    "vph_tinaco": 238,
+    "sin_tinaco_viv": 346,
+    "sin_tinaco_pob": 1135
   },
   {
     "nombre": "COTO DEL RIO",
@@ -27634,7 +28908,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "GUADALUPE",
@@ -27699,7 +28976,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "CANTERAS DE SANTA IMELDA",
@@ -27764,7 +29044,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 22,
     "sin_cister_viv": 3,
     "sin_cister_pob": 12,
-    "cister_cov_viv": 25
+    "cister_cov_viv": 25,
+    "vph_tinaco": 23,
+    "sin_tinaco_viv": 2,
+    "sin_tinaco_pob": 8
   },
   {
     "nombre": "LOS EUCALIPTOS",
@@ -27830,7 +29113,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 172,
     "sin_cister_viv": 46,
     "sin_cister_pob": 159,
-    "cister_cov_viv": 218
+    "cister_cov_viv": 218,
+    "vph_tinaco": 194,
+    "sin_tinaco_viv": 24,
+    "sin_tinaco_pob": 83
   },
   {
     "nombre": "JOSE VASCONCELOS CALDERON",
@@ -27895,7 +29181,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 48,
     "sin_cister_viv": 2,
     "sin_cister_pob": 12,
-    "cister_cov_viv": 50
+    "cister_cov_viv": 50,
+    "vph_tinaco": 23,
+    "sin_tinaco_viv": 27,
+    "sin_tinaco_pob": 158
   },
   {
     "nombre": "ISLA SAN MARCOS",
@@ -27960,7 +29249,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 7,
     "sin_cister_viv": 1,
     "sin_cister_pob": 6,
-    "cister_cov_viv": 8
+    "cister_cov_viv": 8,
+    "vph_tinaco": 7,
+    "sin_tinaco_viv": 1,
+    "sin_tinaco_pob": 6
   },
   {
     "nombre": "CANTERAS DE SAN JAVIER",
@@ -28025,7 +29317,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 213,
     "sin_cister_viv": 30,
     "sin_cister_pob": 103,
-    "cister_cov_viv": 243
+    "cister_cov_viv": 243,
+    "vph_tinaco": 224,
+    "sin_tinaco_viv": 19,
+    "sin_tinaco_pob": 65
   },
   {
     "nombre": "CANTERAS DE SAN JOSE",
@@ -28090,7 +29385,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 513,
     "sin_cister_viv": 73,
     "sin_cister_pob": 250,
-    "cister_cov_viv": 586
+    "cister_cov_viv": 586,
+    "vph_tinaco": 540,
+    "sin_tinaco_viv": 46,
+    "sin_tinaco_pob": 157
   },
   {
     "nombre": "EDUCACION ALAMOS",
@@ -28155,7 +29453,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 81,
     "sin_cister_viv": 75,
     "sin_cister_pob": 251,
-    "cister_cov_viv": 156
+    "cister_cov_viv": 156,
+    "vph_tinaco": 136,
+    "sin_tinaco_viv": 20,
+    "sin_tinaco_pob": 67
   },
   {
     "nombre": "FRANCISCO VILLA",
@@ -28221,7 +29522,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 56,
     "sin_cister_viv": 16,
     "sin_cister_pob": 58,
-    "cister_cov_viv": 72
+    "cister_cov_viv": 72,
+    "vph_tinaco": 31,
+    "sin_tinaco_viv": 41,
+    "sin_tinaco_pob": 148
   },
   {
     "nombre": "HELIODORO GARCIA",
@@ -28288,7 +29592,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "LA SOLEDAD",
@@ -28355,7 +29662,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 831,
     "sin_cister_viv": 209,
     "sin_cister_pob": 911,
-    "cister_cov_viv": 1040
+    "cister_cov_viv": 1040,
+    "vph_tinaco": 538,
+    "sin_tinaco_viv": 502,
+    "sin_tinaco_pob": 2189
   },
   {
     "nombre": "GOMEZ",
@@ -28424,7 +29734,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 256,
     "sin_cister_viv": 138,
     "sin_cister_pob": 464,
-    "cister_cov_viv": 394
+    "cister_cov_viv": 394,
+    "vph_tinaco": 351,
+    "sin_tinaco_viv": 43,
+    "sin_tinaco_pob": 144
   },
   {
     "nombre": "EL EDEN",
@@ -28489,7 +29802,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 30,
     "sin_cister_viv": 110,
     "sin_cister_pob": 452,
-    "cister_cov_viv": 140
+    "cister_cov_viv": 140,
+    "vph_tinaco": 97,
+    "sin_tinaco_viv": 43,
+    "sin_tinaco_pob": 177
   },
   {
     "nombre": "MODERNO",
@@ -28555,7 +29871,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 203,
     "sin_cister_viv": 73,
     "sin_cister_pob": 237,
-    "cister_cov_viv": 276
+    "cister_cov_viv": 276,
+    "vph_tinaco": 253,
+    "sin_tinaco_viv": 23,
+    "sin_tinaco_pob": 75
   },
   {
     "nombre": "MIRAVALLE",
@@ -28622,7 +29941,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 330,
     "sin_cister_viv": 481,
     "sin_cister_pob": 1746,
-    "cister_cov_viv": 811
+    "cister_cov_viv": 811,
+    "vph_tinaco": 604,
+    "sin_tinaco_viv": 207,
+    "sin_tinaco_pob": 751
   },
   {
     "nombre": "PANORAMA",
@@ -28687,7 +30009,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 213,
     "sin_cister_viv": 25,
     "sin_cister_pob": 82,
-    "cister_cov_viv": 238
+    "cister_cov_viv": 238,
+    "vph_tinaco": 218,
+    "sin_tinaco_viv": 20,
+    "sin_tinaco_pob": 66
   },
   {
     "nombre": "LOS PIRULES",
@@ -28753,7 +30078,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 77,
     "sin_cister_viv": 600,
     "sin_cister_pob": 2004,
-    "cister_cov_viv": 677
+    "cister_cov_viv": 677,
+    "vph_tinaco": 418,
+    "sin_tinaco_viv": 259,
+    "sin_tinaco_pob": 865
   },
   {
     "nombre": "SAN MARCOS III",
@@ -28825,7 +30153,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 623,
     "sin_cister_viv": 247,
     "sin_cister_pob": 948,
-    "cister_cov_viv": 870
+    "cister_cov_viv": 870,
+    "vph_tinaco": 757,
+    "sin_tinaco_viv": 113,
+    "sin_tinaco_pob": 434
   },
   {
     "nombre": "EL VERGEL",
@@ -28890,7 +30221,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 15,
     "sin_cister_viv": 55,
     "sin_cister_pob": 211,
-    "cister_cov_viv": 70
+    "cister_cov_viv": 70,
+    "vph_tinaco": 49,
+    "sin_tinaco_viv": 21,
+    "sin_tinaco_pob": 81
   },
   {
     "nombre": "DEL VALLE RIO SAN PEDRO",
@@ -28955,7 +30289,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 405,
     "sin_cister_viv": 106,
     "sin_cister_pob": 383,
-    "cister_cov_viv": 511
+    "cister_cov_viv": 511,
+    "vph_tinaco": 424,
+    "sin_tinaco_viv": 87,
+    "sin_tinaco_pob": 314
   },
   {
     "nombre": "VERGEL DE LA CANTERA",
@@ -29020,7 +30357,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 46,
     "sin_cister_viv": 6,
     "sin_cister_pob": 20,
-    "cister_cov_viv": 52
+    "cister_cov_viv": 52,
+    "vph_tinaco": 48,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 13
   },
   {
     "nombre": "JARDINES ETERNOS",
@@ -29085,7 +30425,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 19,
     "sin_cister_viv": 8,
     "sin_cister_pob": 38,
-    "cister_cov_viv": 27
+    "cister_cov_viv": 27,
+    "vph_tinaco": 23,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 19
   },
   {
     "nombre": "ALBERIA",
@@ -29150,7 +30493,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 60,
     "sin_cister_viv": 5,
     "sin_cister_pob": 17,
-    "cister_cov_viv": 65
+    "cister_cov_viv": 65,
+    "vph_tinaco": 23,
+    "sin_tinaco_viv": 42,
+    "sin_tinaco_pob": 144
   },
   {
     "nombre": "SEDENA",
@@ -29217,7 +30563,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 57,
     "sin_cister_viv": 16,
     "sin_cister_pob": 64,
-    "cister_cov_viv": 73
+    "cister_cov_viv": 73,
+    "vph_tinaco": 68,
+    "sin_tinaco_viv": 5,
+    "sin_tinaco_pob": 20
   },
   {
     "nombre": "CAPITAL CITY",
@@ -29282,7 +30631,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 13,
     "sin_cister_viv": 2,
     "sin_cister_pob": 9,
-    "cister_cov_viv": 15
+    "cister_cov_viv": 15,
+    "vph_tinaco": 14,
+    "sin_tinaco_viv": 1,
+    "sin_tinaco_pob": 4
   },
   {
     "nombre": "RINCONADA DE SAN JOSE",
@@ -29347,7 +30699,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "LA CONCORDIA",
@@ -29414,7 +30769,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 28,
     "sin_cister_viv": 13,
     "sin_cister_pob": 46,
-    "cister_cov_viv": 41
+    "cister_cov_viv": 41,
+    "vph_tinaco": 34,
+    "sin_tinaco_viv": 7,
+    "sin_tinaco_pob": 25
   },
   {
     "nombre": "J. GUADALUPE POSADA",
@@ -29479,7 +30837,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 101,
     "sin_cister_viv": 86,
     "sin_cister_pob": 253,
-    "cister_cov_viv": 187
+    "cister_cov_viv": 187,
+    "vph_tinaco": 161,
+    "sin_tinaco_viv": 26,
+    "sin_tinaco_pob": 76
   },
   {
     "nombre": "JARDINES DEL LAGO",
@@ -29544,7 +30905,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 249,
     "sin_cister_viv": 11,
     "sin_cister_pob": 43,
-    "cister_cov_viv": 260
+    "cister_cov_viv": 260,
+    "vph_tinaco": 117,
+    "sin_tinaco_viv": 143,
+    "sin_tinaco_pob": 558
   },
   {
     "nombre": "TROJES DE SAN AGUSTIN",
@@ -29609,7 +30973,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 49,
     "sin_cister_viv": 2,
     "sin_cister_pob": 8,
-    "cister_cov_viv": 51
+    "cister_cov_viv": 51,
+    "vph_tinaco": 23,
+    "sin_tinaco_viv": 28,
+    "sin_tinaco_pob": 118
   },
   {
     "nombre": "PORTA CANTERAS",
@@ -29674,7 +31041,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 127,
     "sin_cister_viv": 25,
     "sin_cister_pob": 89,
-    "cister_cov_viv": 152
+    "cister_cov_viv": 152,
+    "vph_tinaco": 83,
+    "sin_tinaco_viv": 69,
+    "sin_tinaco_pob": 245
   },
   {
     "nombre": "LOMA BONITA",
@@ -29740,7 +31110,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 583,
     "sin_cister_viv": 101,
     "sin_cister_pob": 409,
-    "cister_cov_viv": 684
+    "cister_cov_viv": 684,
+    "vph_tinaco": 425,
+    "sin_tinaco_viv": 259,
+    "sin_tinaco_pob": 1049
   },
   {
     "nombre": "CANTERAS DE SAN AGUSTIN",
@@ -29805,7 +31178,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 306,
     "sin_cister_viv": 13,
     "sin_cister_pob": 50,
-    "cister_cov_viv": 319
+    "cister_cov_viv": 319,
+    "vph_tinaco": 144,
+    "sin_tinaco_viv": 175,
+    "sin_tinaco_pob": 670
   },
   {
     "nombre": "FUENTES DEL LAGO",
@@ -29872,7 +31248,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 914,
     "sin_cister_viv": 101,
     "sin_cister_pob": 316,
-    "cister_cov_viv": 1015
+    "cister_cov_viv": 1015,
+    "vph_tinaco": 551,
+    "sin_tinaco_viv": 464,
+    "sin_tinaco_pob": 1452
   },
   {
     "nombre": "CURTIDORES",
@@ -29939,7 +31318,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 175,
     "sin_cister_viv": 52,
     "sin_cister_pob": 229,
-    "cister_cov_viv": 227
+    "cister_cov_viv": 227,
+    "vph_tinaco": 191,
+    "sin_tinaco_viv": 36,
+    "sin_tinaco_pob": 158
   },
   {
     "nombre": "BUENOS AIRES",
@@ -30006,7 +31388,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 197,
     "sin_cister_viv": 86,
     "sin_cister_pob": 298,
-    "cister_cov_viv": 283
+    "cister_cov_viv": 283,
+    "vph_tinaco": 246,
+    "sin_tinaco_viv": 37,
+    "sin_tinaco_pob": 128
   },
   {
     "nombre": "COLINAS DEL RIO",
@@ -30079,7 +31464,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 1253,
     "sin_cister_viv": 466,
     "sin_cister_pob": 1403,
-    "cister_cov_viv": 1719
+    "cister_cov_viv": 1719,
+    "vph_tinaco": 1660,
+    "sin_tinaco_viv": 59,
+    "sin_tinaco_pob": 178
   },
   {
     "nombre": "OLIVARES SANTANA",
@@ -30149,7 +31537,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 558,
     "sin_cister_viv": 92,
     "sin_cister_pob": 333,
-    "cister_cov_viv": 650
+    "cister_cov_viv": 650,
+    "vph_tinaco": 595,
+    "sin_tinaco_viv": 55,
+    "sin_tinaco_pob": 199
   },
   {
     "nombre": "SOLEDAD LARREATEGUI",
@@ -30214,7 +31605,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 28,
     "sin_cister_viv": 21,
     "sin_cister_pob": 53,
-    "cister_cov_viv": 49
+    "cister_cov_viv": 49,
+    "vph_tinaco": 41,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 20
   },
   {
     "nombre": "VALLE DE SAN IGNACIO (EL FILSO)",
@@ -30280,7 +31674,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 12,
     "sin_cister_viv": 45,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 57
+    "cister_cov_viv": 57,
+    "vph_tinaco": 8,
+    "sin_tinaco_viv": 49,
+    "sin_tinaco_pob": 0
   },
   {
     "nombre": "XENIA RESIDENCIAL [CONDOMINIO]",
@@ -30345,7 +31742,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 49,
     "sin_cister_viv": 2,
     "sin_cister_pob": 7,
-    "cister_cov_viv": 51
+    "cister_cov_viv": 51,
+    "vph_tinaco": 23,
+    "sin_tinaco_viv": 28,
+    "sin_tinaco_pob": 98
   },
   {
     "nombre": "MISION DE SAN JERONIMO",
@@ -30410,7 +31810,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 100,
     "sin_cister_viv": 8,
     "sin_cister_pob": 25,
-    "cister_cov_viv": 108
+    "cister_cov_viv": 108,
+    "vph_tinaco": 39,
+    "sin_tinaco_viv": 69,
+    "sin_tinaco_pob": 219
   },
   {
     "nombre": "LA AURORA [FRACCIONAMIENTO]",
@@ -30475,7 +31878,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 165,
     "sin_cister_viv": 682,
     "sin_cister_pob": 2005,
-    "cister_cov_viv": 847
+    "cister_cov_viv": 847,
+    "vph_tinaco": 125,
+    "sin_tinaco_viv": 722,
+    "sin_tinaco_pob": 2123
   },
   {
     "nombre": "RESIDENCIAL SAN NICOLAS [BAÑOS LA CANTERA]",
@@ -30540,7 +31946,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 585,
     "sin_cister_viv": 26,
     "sin_cister_pob": 95,
-    "cister_cov_viv": 611
+    "cister_cov_viv": 611,
+    "vph_tinaco": 276,
+    "sin_tinaco_viv": 335,
+    "sin_tinaco_pob": 1229
   },
   {
     "nombre": "TECNOPOLO POCITOS II",
@@ -30605,7 +32014,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 30,
     "sin_cister_viv": 4,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 34
+    "cister_cov_viv": 34,
+    "vph_tinaco": 6,
+    "sin_tinaco_viv": 28,
+    "sin_tinaco_pob": 0
   },
   {
     "nombre": "JARDINES ETERNOS II",
@@ -30670,7 +32082,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "MISION DE JUAN PABLO II",
@@ -30735,7 +32150,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 3,
     "sin_cister_viv": 11,
     "sin_cister_pob": 28,
-    "cister_cov_viv": 14
+    "cister_cov_viv": 14,
+    "vph_tinaco": 10,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 10
   },
   {
     "nombre": "SAN IGNACIO III",
@@ -30800,7 +32218,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "SAN MARTIN (LA CANTERA)",
@@ -30865,7 +32286,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "SAN IGNACIO II",
@@ -30930,7 +32354,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "RESERVA SEMENIC BOSQUE SERENO",
@@ -30995,7 +32422,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 434,
     "sin_cister_viv": 36,
     "sin_cister_pob": 105,
-    "cister_cov_viv": 470
+    "cister_cov_viv": 470,
+    "vph_tinaco": 170,
+    "sin_tinaco_viv": 300,
+    "sin_tinaco_pob": 876
   },
   {
     "nombre": "RESIDENCIAL BOSQUE SERENO",
@@ -31060,7 +32490,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 580,
     "sin_cister_viv": 48,
     "sin_cister_pob": 165,
-    "cister_cov_viv": 628
+    "cister_cov_viv": 628,
+    "vph_tinaco": 227,
+    "sin_tinaco_viv": 401,
+    "sin_tinaco_pob": 1379
   },
   {
     "nombre": "TAHONA RESIDENCIAL",
@@ -31125,7 +32558,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "LOS FRESNOS [RESIDENCIAL CAMPESTRE]",
@@ -31192,7 +32628,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 191,
     "sin_cister_viv": 61,
     "sin_cister_pob": 245,
-    "cister_cov_viv": 252
+    "cister_cov_viv": 252,
+    "vph_tinaco": 118,
+    "sin_tinaco_viv": 134,
+    "sin_tinaco_pob": 539
   },
   {
     "nombre": "LA AURORA 2",
@@ -31259,7 +32698,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 33,
     "sin_cister_viv": 22,
     "sin_cister_pob": 73,
-    "cister_cov_viv": 55
+    "cister_cov_viv": 55,
+    "vph_tinaco": 21,
+    "sin_tinaco_viv": 34,
+    "sin_tinaco_pob": 113
   },
   {
     "nombre": "RINCONADA DE SAN IGNACIO",
@@ -31324,7 +32766,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 2,
     "sin_cister_viv": 8,
     "sin_cister_pob": 30,
-    "cister_cov_viv": 10
+    "cister_cov_viv": 10,
+    "vph_tinaco": 1,
+    "sin_tinaco_viv": 9,
+    "sin_tinaco_pob": 34
   },
   {
     "nombre": "VETERANOS DE LA REVOLUCIÓN",
@@ -31389,7 +32834,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 24,
     "sin_cister_viv": 1,
     "sin_cister_pob": 5,
-    "cister_cov_viv": 25
+    "cister_cov_viv": 25,
+    "vph_tinaco": 11,
+    "sin_tinaco_viv": 14,
+    "sin_tinaco_pob": 65
   },
   {
     "nombre": "PLAYAS DE GUADALUPE",
@@ -31455,7 +32903,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 33,
     "sin_cister_viv": 1,
     "sin_cister_pob": 6,
-    "cister_cov_viv": 34
+    "cister_cov_viv": 34,
+    "vph_tinaco": 14,
+    "sin_tinaco_viv": 20,
+    "sin_tinaco_pob": 113
   },
   {
     "nombre": "LOS NEGRITOS",
@@ -31520,7 +32971,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 39,
     "sin_cister_viv": 2,
     "sin_cister_pob": 8,
-    "cister_cov_viv": 41
+    "cister_cov_viv": 41,
+    "vph_tinaco": 19,
+    "sin_tinaco_viv": 22,
+    "sin_tinaco_pob": 86
   },
   {
     "nombre": "LOS OLIVOS [QUINTA]",
@@ -31585,7 +33039,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 52,
     "sin_cister_viv": 7,
     "sin_cister_pob": 23,
-    "cister_cov_viv": 59
+    "cister_cov_viv": 59,
+    "vph_tinaco": 10,
+    "sin_tinaco_viv": 49,
+    "sin_tinaco_pob": 163
   },
   {
     "nombre": "RESIDENCIAL DENALI",
@@ -31650,7 +33107,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 84,
     "sin_cister_viv": 7,
     "sin_cister_pob": 23,
-    "cister_cov_viv": 91
+    "cister_cov_viv": 91,
+    "vph_tinaco": 33,
+    "sin_tinaco_viv": 58,
+    "sin_tinaco_pob": 189
   },
   {
     "nombre": "COYOTES",
@@ -31715,7 +33175,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 71,
     "sin_cister_viv": 3,
     "sin_cister_pob": 13,
-    "cister_cov_viv": 74
+    "cister_cov_viv": 74,
+    "vph_tinaco": 33,
+    "sin_tinaco_viv": 41,
+    "sin_tinaco_pob": 176
   },
   {
     "nombre": "SAN FELIPE [VIÑEDOS]",
@@ -31780,7 +33243,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 0,
     "sin_cister_viv": 113,
     "sin_cister_pob": 424,
-    "cister_cov_viv": 113
+    "cister_cov_viv": 113,
+    "vph_tinaco": 0,
+    "sin_tinaco_viv": 113,
+    "sin_tinaco_pob": 424
   },
   {
     "nombre": "LA PERLA",
@@ -31845,7 +33311,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 18,
     "sin_cister_viv": 76,
     "sin_cister_pob": 340,
-    "cister_cov_viv": 94
+    "cister_cov_viv": 94,
+    "vph_tinaco": 14,
+    "sin_tinaco_viv": 80,
+    "sin_tinaco_pob": 358
   },
   {
     "nombre": "HACIENDA NUEVA",
@@ -31910,7 +33379,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 110,
     "sin_cister_viv": 14,
     "sin_cister_pob": 65,
-    "cister_cov_viv": 124
+    "cister_cov_viv": 124,
+    "vph_tinaco": 21,
+    "sin_tinaco_viv": 103,
+    "sin_tinaco_pob": 478
   },
   {
     "nombre": "PUNTA DEL CIELO",
@@ -31975,7 +33447,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 110,
     "sin_cister_viv": 14,
     "sin_cister_pob": 65,
-    "cister_cov_viv": 124
+    "cister_cov_viv": 124,
+    "vph_tinaco": 21,
+    "sin_tinaco_viv": 103,
+    "sin_tinaco_pob": 478
   },
   {
     "nombre": "PUNTA DEL CIELO [FRACCIONAMIENTO RESIDENCIAL]",
@@ -32040,7 +33515,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 188,
     "sin_cister_viv": 24,
     "sin_cister_pob": 68,
-    "cister_cov_viv": 212
+    "cister_cov_viv": 212,
+    "vph_tinaco": 35,
+    "sin_tinaco_viv": 177,
+    "sin_tinaco_pob": 504
   },
   {
     "nombre": "SAN IGNACIO",
@@ -32107,7 +33585,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 286,
     "sin_cister_viv": 151,
     "sin_cister_pob": 642,
-    "cister_cov_viv": 437
+    "cister_cov_viv": 437,
+    "vph_tinaco": 123,
+    "sin_tinaco_viv": 314,
+    "sin_tinaco_pob": 1334
   },
   {
     "nombre": "LA LOMA DE LOS NEGRITOS",
@@ -32172,7 +33653,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 455,
     "sin_cister_viv": 20,
     "sin_cister_pob": 85,
-    "cister_cov_viv": 475
+    "cister_cov_viv": 475,
+    "vph_tinaco": 214,
+    "sin_tinaco_viv": 261,
+    "sin_tinaco_pob": 1107
   },
   {
     "nombre": "LOMAS DEL CAMPESTRE",
@@ -32238,7 +33722,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 284,
     "sin_cister_viv": 5,
     "sin_cister_pob": 16,
-    "cister_cov_viv": 289
+    "cister_cov_viv": 289,
+    "vph_tinaco": 251,
+    "sin_tinaco_viv": 38,
+    "sin_tinaco_pob": 120
   },
   {
     "nombre": "CAMPESTRE PRIMERA SECCION",
@@ -32303,7 +33790,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 36,
     "sin_cister_viv": 30,
     "sin_cister_pob": 110,
-    "cister_cov_viv": 66
+    "cister_cov_viv": 66,
+    "vph_tinaco": 50,
+    "sin_tinaco_viv": 16,
+    "sin_tinaco_pob": 59
   },
   {
     "nombre": "CALICANTOS II",
@@ -32368,7 +33858,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 74,
     "sin_cister_viv": 23,
     "sin_cister_pob": 102,
-    "cister_cov_viv": 97
+    "cister_cov_viv": 97,
+    "vph_tinaco": 45,
+    "sin_tinaco_viv": 52,
+    "sin_tinaco_pob": 230
   },
   {
     "nombre": "LOS ARCOS",
@@ -32434,7 +33927,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 211,
     "sin_cister_viv": 33,
     "sin_cister_pob": 118,
-    "cister_cov_viv": 244
+    "cister_cov_viv": 244,
+    "vph_tinaco": 230,
+    "sin_tinaco_viv": 14,
+    "sin_tinaco_pob": 50
   },
   {
     "nombre": "BOSQUES DEL PRADO SUR",
@@ -32500,7 +33996,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 353,
     "sin_cister_viv": 33,
     "sin_cister_pob": 106,
-    "cister_cov_viv": 386
+    "cister_cov_viv": 386,
+    "vph_tinaco": 329,
+    "sin_tinaco_viv": 57,
+    "sin_tinaco_pob": 182
   },
   {
     "nombre": "COLINAS DE SAN IGNACIO",
@@ -32565,7 +34064,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 13,
     "sin_cister_viv": 10,
     "sin_cister_pob": 29,
-    "cister_cov_viv": 23
+    "cister_cov_viv": 23,
+    "vph_tinaco": 22,
+    "sin_tinaco_viv": 1,
+    "sin_tinaco_pob": 3
   },
   {
     "nombre": "LA RINCONADA",
@@ -32631,7 +34133,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 75,
     "sin_cister_viv": 12,
     "sin_cister_pob": 37,
-    "cister_cov_viv": 87
+    "cister_cov_viv": 87,
+    "vph_tinaco": 77,
+    "sin_tinaco_viv": 10,
+    "sin_tinaco_pob": 31
   },
   {
     "nombre": "PRIMO VERDAD",
@@ -32696,7 +34201,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 64,
     "sin_cister_viv": 53,
     "sin_cister_pob": 216,
-    "cister_cov_viv": 117
+    "cister_cov_viv": 117,
+    "vph_tinaco": 89,
+    "sin_tinaco_viv": 28,
+    "sin_tinaco_pob": 114
   },
   {
     "nombre": "TROJES DEL SOL",
@@ -32761,7 +34269,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 47,
     "sin_cister_viv": 3,
     "sin_cister_pob": 11,
-    "cister_cov_viv": 50
+    "cister_cov_viv": 50,
+    "vph_tinaco": 29,
+    "sin_tinaco_viv": 21,
+    "sin_tinaco_pob": 77
   },
   {
     "nombre": "UGASA",
@@ -32827,7 +34338,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "MISION DEL CAMPANARIO",
@@ -32892,7 +34406,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 177,
     "sin_cister_viv": 11,
     "sin_cister_pob": 43,
-    "cister_cov_viv": 188
+    "cister_cov_viv": 188,
+    "vph_tinaco": 109,
+    "sin_tinaco_viv": 79,
+    "sin_tinaco_pob": 307
   },
   {
     "nombre": "CENTRO COMERCIAL AGROPECUARIO",
@@ -32957,7 +34474,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 5,
     "sin_cister_viv": 0,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 5
+    "cister_cov_viv": 5,
+    "vph_tinaco": 4,
+    "sin_tinaco_viv": 1,
+    "sin_tinaco_pob": 3
   },
   {
     "nombre": "CERRADA DE LA MISION",
@@ -33022,7 +34542,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "EJIDO SAN JOSE DE LOS POCITO",
@@ -33087,7 +34610,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 65,
     "sin_cister_viv": 21,
     "sin_cister_pob": 95,
-    "cister_cov_viv": 86
+    "cister_cov_viv": 86,
+    "vph_tinaco": 40,
+    "sin_tinaco_viv": 46,
+    "sin_tinaco_pob": 208
   },
   {
     "nombre": "LOMAS DE SAN JOSE DE LOS POCITOS",
@@ -33152,7 +34678,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 113,
     "sin_cister_viv": 37,
     "sin_cister_pob": 157,
-    "cister_cov_viv": 150
+    "cister_cov_viv": 150,
+    "vph_tinaco": 70,
+    "sin_tinaco_viv": 80,
+    "sin_tinaco_pob": 340
   },
   {
     "nombre": "JARDINES DEL CAMPESTRE",
@@ -33217,7 +34746,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 119,
     "sin_cister_viv": 3,
     "sin_cister_pob": 12,
-    "cister_cov_viv": 122
+    "cister_cov_viv": 122,
+    "vph_tinaco": 90,
+    "sin_tinaco_viv": 32,
+    "sin_tinaco_pob": 123
   },
   {
     "nombre": "LA HERRADURA",
@@ -33282,7 +34814,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 214,
     "sin_cister_viv": 5,
     "sin_cister_pob": 19,
-    "cister_cov_viv": 219
+    "cister_cov_viv": 219,
+    "vph_tinaco": 161,
+    "sin_tinaco_viv": 58,
+    "sin_tinaco_pob": 223
   },
   {
     "nombre": "VALLE REAL",
@@ -33347,7 +34882,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 105,
     "sin_cister_viv": 7,
     "sin_cister_pob": 24,
-    "cister_cov_viv": 112
+    "cister_cov_viv": 112,
+    "vph_tinaco": 65,
+    "sin_tinaco_viv": 47,
+    "sin_tinaco_pob": 164
   },
   {
     "nombre": "TROJES DE ALONSO I",
@@ -33413,7 +34951,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 555,
     "sin_cister_viv": 192,
     "sin_cister_pob": 747,
-    "cister_cov_viv": 747
+    "cister_cov_viv": 747,
+    "vph_tinaco": 454,
+    "sin_tinaco_viv": 293,
+    "sin_tinaco_pob": 1140
   },
   {
     "nombre": "COTO SAN XAVIER",
@@ -33478,7 +35019,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 35,
     "sin_cister_viv": 2,
     "sin_cister_pob": 5,
-    "cister_cov_viv": 37
+    "cister_cov_viv": 37,
+    "vph_tinaco": 36,
+    "sin_tinaco_viv": 1,
+    "sin_tinaco_pob": 3
   },
   {
     "nombre": "TROJES DE ALONSO II",
@@ -33543,7 +35087,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 20,
     "sin_cister_viv": 1,
     "sin_cister_pob": 3,
-    "cister_cov_viv": 21
+    "cister_cov_viv": 21,
+    "vph_tinaco": 18,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 8
   },
   {
     "nombre": "FUNDICION",
@@ -33608,7 +35155,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 42,
     "sin_cister_viv": 2,
     "sin_cister_pob": 5,
-    "cister_cov_viv": 44
+    "cister_cov_viv": 44,
+    "vph_tinaco": 43,
+    "sin_tinaco_viv": 1,
+    "sin_tinaco_pob": 3
   },
   {
     "nombre": "TROJES DE CRISTAL",
@@ -33673,7 +35223,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 86,
     "sin_cister_viv": 5,
     "sin_cister_pob": 16,
-    "cister_cov_viv": 91
+    "cister_cov_viv": 91,
+    "vph_tinaco": 53,
+    "sin_tinaco_viv": 38,
+    "sin_tinaco_pob": 122
   },
   {
     "nombre": "SANTA FE",
@@ -33738,7 +35291,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 48,
     "sin_cister_viv": 17,
     "sin_cister_pob": 50,
-    "cister_cov_viv": 65
+    "cister_cov_viv": 65,
+    "vph_tinaco": 44,
+    "sin_tinaco_viv": 21,
+    "sin_tinaco_pob": 62
   },
   {
     "nombre": "CAMPESTRE SEGUNDA SECCION",
@@ -33803,7 +35359,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 100,
     "sin_cister_viv": 2,
     "sin_cister_pob": 6,
-    "cister_cov_viv": 102
+    "cister_cov_viv": 102,
+    "vph_tinaco": 75,
+    "sin_tinaco_viv": 27,
+    "sin_tinaco_pob": 85
   },
   {
     "nombre": "CAMPESTRE CUARTA SECCION",
@@ -33868,7 +35427,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 25,
     "sin_cister_viv": 21,
     "sin_cister_pob": 83,
-    "cister_cov_viv": 46
+    "cister_cov_viv": 46,
+    "vph_tinaco": 35,
+    "sin_tinaco_viv": 11,
+    "sin_tinaco_pob": 43
   },
   {
     "nombre": "BALDIO CALICANTOS I",
@@ -33933,7 +35495,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "CALICANTOS III",
@@ -33998,7 +35563,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 18,
     "sin_cister_viv": 1,
     "sin_cister_pob": 3,
-    "cister_cov_viv": 19
+    "cister_cov_viv": 19,
+    "vph_tinaco": 11,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 27
   },
   {
     "nombre": "LAS ARBOLEDAS",
@@ -34064,7 +35632,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 496,
     "sin_cister_viv": 30,
     "sin_cister_pob": 98,
-    "cister_cov_viv": 526
+    "cister_cov_viv": 526,
+    "vph_tinaco": 507,
+    "sin_tinaco_viv": 19,
+    "sin_tinaco_pob": 62
   },
   {
     "nombre": "BOSQUES DEL PRADO NORTE",
@@ -34131,7 +35702,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 213,
     "sin_cister_viv": 12,
     "sin_cister_pob": 39,
-    "cister_cov_viv": 225
+    "cister_cov_viv": 225,
+    "vph_tinaco": 199,
+    "sin_tinaco_viv": 26,
+    "sin_tinaco_pob": 84
   },
   {
     "nombre": "LOS BOSQUES",
@@ -34198,7 +35772,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 433,
     "sin_cister_viv": 10,
     "sin_cister_pob": 30,
-    "cister_cov_viv": 443
+    "cister_cov_viv": 443,
+    "vph_tinaco": 391,
+    "sin_tinaco_viv": 52,
+    "sin_tinaco_pob": 158
   },
   {
     "nombre": "LAS BRISAS",
@@ -34267,7 +35844,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 509,
     "sin_cister_viv": 50,
     "sin_cister_pob": 175,
-    "cister_cov_viv": 559
+    "cister_cov_viv": 559,
+    "vph_tinaco": 530,
+    "sin_tinaco_viv": 29,
+    "sin_tinaco_pob": 102
   },
   {
     "nombre": "GRANJAS CAMPESTRE",
@@ -34332,7 +35912,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 104,
     "sin_cister_viv": 2,
     "sin_cister_pob": 7,
-    "cister_cov_viv": 106
+    "cister_cov_viv": 106,
+    "vph_tinaco": 89,
+    "sin_tinaco_viv": 17,
+    "sin_tinaco_pob": 59
   },
   {
     "nombre": "LOS CALICANTOS",
@@ -34397,7 +35980,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 57,
     "sin_cister_viv": 4,
     "sin_cister_pob": 24,
-    "cister_cov_viv": 61
+    "cister_cov_viv": 61,
+    "vph_tinaco": 35,
+    "sin_tinaco_viv": 26,
+    "sin_tinaco_pob": 154
   },
   {
     "nombre": "FATIMA",
@@ -34464,7 +36050,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 499,
     "sin_cister_viv": 43,
     "sin_cister_pob": 151,
-    "cister_cov_viv": 542
+    "cister_cov_viv": 542,
+    "vph_tinaco": 458,
+    "sin_tinaco_viv": 84,
+    "sin_tinaco_pob": 295
   },
   {
     "nombre": "LA FUNDICION",
@@ -34531,7 +36120,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 212,
     "sin_cister_viv": 48,
     "sin_cister_pob": 158,
-    "cister_cov_viv": 260
+    "cister_cov_viv": 260,
+    "vph_tinaco": 253,
+    "sin_tinaco_viv": 7,
+    "sin_tinaco_pob": 23
   },
   {
     "nombre": "LAS HADAS",
@@ -34597,7 +36189,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 101,
     "sin_cister_viv": 16,
     "sin_cister_pob": 62,
-    "cister_cov_viv": 117
+    "cister_cov_viv": 117,
+    "vph_tinaco": 110,
+    "sin_tinaco_viv": 7,
+    "sin_tinaco_pob": 27
   },
   {
     "nombre": "INDEPENDENCIA",
@@ -34662,7 +36257,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 227,
     "sin_cister_viv": 28,
     "sin_cister_pob": 95,
-    "cister_cov_viv": 255
+    "cister_cov_viv": 255,
+    "vph_tinaco": 218,
+    "sin_tinaco_viv": 37,
+    "sin_tinaco_pob": 126
   },
   {
     "nombre": "INDUSTRIAL II",
@@ -34730,7 +36328,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "JARDINES DE LA CONCEPCION II",
@@ -34795,7 +36396,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 480,
     "sin_cister_viv": 39,
     "sin_cister_pob": 141,
-    "cister_cov_viv": 519
+    "cister_cov_viv": 519,
+    "vph_tinaco": 436,
+    "sin_tinaco_viv": 83,
+    "sin_tinaco_pob": 300
   },
   {
     "nombre": "JARDINES DE LA CONCEPCION I",
@@ -34860,7 +36464,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 163,
     "sin_cister_viv": 3,
     "sin_cister_pob": 10,
-    "cister_cov_viv": 166
+    "cister_cov_viv": 166,
+    "vph_tinaco": 139,
+    "sin_tinaco_viv": 27,
+    "sin_tinaco_pob": 86
   },
   {
     "nombre": "EL PLATEADO",
@@ -34925,7 +36532,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 291,
     "sin_cister_viv": 21,
     "sin_cister_pob": 68,
-    "cister_cov_viv": 312
+    "cister_cov_viv": 312,
+    "vph_tinaco": 267,
+    "sin_tinaco_viv": 45,
+    "sin_tinaco_pob": 146
   },
   {
     "nombre": "VILLAS DE LAS TROJES",
@@ -34990,7 +36600,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 24,
     "sin_cister_viv": 0,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 24
+    "cister_cov_viv": 24,
+    "vph_tinaco": 20,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 13
   },
   {
     "nombre": "SAN JOSE DEL ARENAL I",
@@ -35057,7 +36670,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 730,
     "sin_cister_viv": 91,
     "sin_cister_pob": 324,
-    "cister_cov_viv": 821
+    "cister_cov_viv": 821,
+    "vph_tinaco": 708,
+    "sin_tinaco_viv": 113,
+    "sin_tinaco_pob": 402
   },
   {
     "nombre": "LOS SAUCES",
@@ -35122,7 +36738,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 230,
     "sin_cister_viv": 180,
     "sin_cister_pob": 563,
-    "cister_cov_viv": 410
+    "cister_cov_viv": 410,
+    "vph_tinaco": 394,
+    "sin_tinaco_viv": 16,
+    "sin_tinaco_pob": 50
   },
   {
     "nombre": "TROJES DE ORIENTE II",
@@ -35187,7 +36806,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 198,
     "sin_cister_viv": 3,
     "sin_cister_pob": 10,
-    "cister_cov_viv": 201
+    "cister_cov_viv": 201,
+    "vph_tinaco": 169,
+    "sin_tinaco_viv": 32,
+    "sin_tinaco_pob": 108
   },
   {
     "nombre": "VALLE DE LAS TROJES",
@@ -35252,7 +36874,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 133,
     "sin_cister_viv": 2,
     "sin_cister_pob": 7,
-    "cister_cov_viv": 135
+    "cister_cov_viv": 135,
+    "vph_tinaco": 113,
+    "sin_tinaco_viv": 22,
+    "sin_tinaco_pob": 76
   },
   {
     "nombre": "VALLE DEL CAMPESTRE",
@@ -35317,7 +36942,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 152,
     "sin_cister_viv": 3,
     "sin_cister_pob": 9,
-    "cister_cov_viv": 155
+    "cister_cov_viv": 155,
+    "vph_tinaco": 130,
+    "sin_tinaco_viv": 25,
+    "sin_tinaco_pob": 78
   },
   {
     "nombre": "LOS VERGELES",
@@ -35383,7 +37011,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 130,
     "sin_cister_viv": 22,
     "sin_cister_pob": 87,
-    "cister_cov_viv": 152
+    "cister_cov_viv": 152,
+    "vph_tinaco": 113,
+    "sin_tinaco_viv": 39,
+    "sin_tinaco_pob": 154
   },
   {
     "nombre": "VILLAS DE LA UNIVERSIDAD",
@@ -35448,7 +37079,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 70,
     "sin_cister_viv": 2,
     "sin_cister_pob": 6,
-    "cister_cov_viv": 72
+    "cister_cov_viv": 72,
+    "vph_tinaco": 72,
+    "sin_tinaco_viv": 0,
+    "sin_tinaco_pob": 0
   },
   {
     "nombre": "VILLAS DE MONTENEGRO",
@@ -35513,7 +37147,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 25,
     "sin_cister_viv": 0,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 25
+    "cister_cov_viv": 25,
+    "vph_tinaco": 21,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 13
   },
   {
     "nombre": "VILLAS DE SAN NICOLAS",
@@ -35578,7 +37215,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 217,
     "sin_cister_viv": 4,
     "sin_cister_pob": 13,
-    "cister_cov_viv": 221
+    "cister_cov_viv": 221,
+    "vph_tinaco": 186,
+    "sin_tinaco_viv": 35,
+    "sin_tinaco_pob": 116
   },
   {
     "nombre": "TROJES DE ALONSO III",
@@ -35646,7 +37286,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "UNIVERSIDAD AUTONOMA DE AGUASCALIENTES I",
@@ -35711,7 +37354,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "AGROPECUARIO",
@@ -35776,7 +37422,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "VALLE DEL CAMPANARIO",
@@ -35842,7 +37491,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 20,
     "sin_cister_viv": 3,
     "sin_cister_pob": 12,
-    "cister_cov_viv": 23
+    "cister_cov_viv": 23,
+    "vph_tinaco": 12,
+    "sin_tinaco_viv": 11,
+    "sin_tinaco_pob": 46
   },
   {
     "nombre": "LA ENRAMADA",
@@ -35908,7 +37560,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 75,
     "sin_cister_viv": 13,
     "sin_cister_pob": 43,
-    "cister_cov_viv": 88
+    "cister_cov_viv": 88,
+    "vph_tinaco": 70,
+    "sin_tinaco_viv": 18,
+    "sin_tinaco_pob": 59
   },
   {
     "nombre": "LAS CAVAS",
@@ -35973,7 +37628,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 89,
     "sin_cister_viv": 36,
     "sin_cister_pob": 116,
-    "cister_cov_viv": 125
+    "cister_cov_viv": 125,
+    "vph_tinaco": 88,
+    "sin_tinaco_viv": 37,
+    "sin_tinaco_pob": 120
   },
   {
     "nombre": "MARAVILLAS",
@@ -36041,7 +37699,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 4,
     "sin_cister_viv": 3,
     "sin_cister_pob": 7,
-    "cister_cov_viv": 7
+    "cister_cov_viv": 7,
+    "vph_tinaco": 5,
+    "sin_tinaco_viv": 2,
+    "sin_tinaco_pob": 5
   },
   {
     "nombre": "CAMPESTRE TERCERA SECCION",
@@ -36106,7 +37767,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 108,
     "sin_cister_viv": 2,
     "sin_cister_pob": 6,
-    "cister_cov_viv": 110
+    "cister_cov_viv": 110,
+    "vph_tinaco": 81,
+    "sin_tinaco_viv": 29,
+    "sin_tinaco_pob": 87
   },
   {
     "nombre": "EL PUENTE",
@@ -36171,7 +37835,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 35,
     "sin_cister_viv": 28,
     "sin_cister_pob": 85,
-    "cister_cov_viv": 63
+    "cister_cov_viv": 63,
+    "vph_tinaco": 60,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 9
   },
   {
     "nombre": "SAN TELMO NORTE",
@@ -36236,7 +37903,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 86,
     "sin_cister_viv": 31,
     "sin_cister_pob": 107,
-    "cister_cov_viv": 117
+    "cister_cov_viv": 117,
+    "vph_tinaco": 80,
+    "sin_tinaco_viv": 37,
+    "sin_tinaco_pob": 127
   },
   {
     "nombre": "TROJES DE ORIENTE III",
@@ -36301,7 +37971,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "DOMINIUM",
@@ -36366,7 +38039,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 43,
     "sin_cister_viv": 3,
     "sin_cister_pob": 9,
-    "cister_cov_viv": 46
+    "cister_cov_viv": 46,
+    "vph_tinaco": 45,
+    "sin_tinaco_viv": 1,
+    "sin_tinaco_pob": 3
   },
   {
     "nombre": "ZONA INDUSTRIAL CALHIDRA",
@@ -36432,7 +38108,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 42,
     "sin_cister_viv": 7,
     "sin_cister_pob": 23,
-    "cister_cov_viv": 49
+    "cister_cov_viv": 49,
+    "vph_tinaco": 46,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 10
   },
   {
     "nombre": "LA GRASA",
@@ -36499,7 +38178,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 104,
     "sin_cister_viv": 39,
     "sin_cister_pob": 120,
-    "cister_cov_viv": 143
+    "cister_cov_viv": 143,
+    "vph_tinaco": 132,
+    "sin_tinaco_viv": 11,
+    "sin_tinaco_pob": 34
   },
   {
     "nombre": "TROJES DE ORIENTE (SUBDIVISION)",
@@ -36564,7 +38246,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "UNIVERSIDAD AUTONOMA DE AGUASCALIENTES II",
@@ -36629,7 +38314,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "VALLE DE SANTA TERESA",
@@ -36694,7 +38382,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 20,
     "sin_cister_viv": 0,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 20
+    "cister_cov_viv": 20,
+    "vph_tinaco": 17,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 10
   },
   {
     "nombre": "RESIDENCIAL SAN PEDRO",
@@ -36759,7 +38450,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 81,
     "sin_cister_viv": 1,
     "sin_cister_pob": 3,
-    "cister_cov_viv": 82
+    "cister_cov_viv": 82,
+    "vph_tinaco": 69,
+    "sin_tinaco_viv": 13,
+    "sin_tinaco_pob": 33
   },
   {
     "nombre": "LOS POCITOS",
@@ -36824,7 +38518,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 343,
     "sin_cister_viv": 110,
     "sin_cister_pob": 551,
-    "cister_cov_viv": 453
+    "cister_cov_viv": 453,
+    "vph_tinaco": 213,
+    "sin_tinaco_viv": 240,
+    "sin_tinaco_pob": 1202
   },
   {
     "nombre": "LAS QUINTAS",
@@ -36889,7 +38586,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 24,
     "sin_cister_viv": 8,
     "sin_cister_pob": 26,
-    "cister_cov_viv": 32
+    "cister_cov_viv": 32,
+    "vph_tinaco": 15,
+    "sin_tinaco_viv": 17,
+    "sin_tinaco_pob": 55
   },
   {
     "nombre": "CERRADA DEL VALLE",
@@ -36954,7 +38654,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "SANTA MARIA",
@@ -37019,7 +38722,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 68,
     "sin_cister_viv": 22,
     "sin_cister_pob": 88,
-    "cister_cov_viv": 90
+    "cister_cov_viv": 90,
+    "vph_tinaco": 42,
+    "sin_tinaco_viv": 48,
+    "sin_tinaco_pob": 192
   },
   {
     "nombre": "CLUB CAMPESTRE",
@@ -37084,7 +38790,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 25,
     "sin_cister_viv": 21,
     "sin_cister_pob": 64,
-    "cister_cov_viv": 46
+    "cister_cov_viv": 46,
+    "vph_tinaco": 35,
+    "sin_tinaco_viv": 11,
+    "sin_tinaco_pob": 34
   },
   {
     "nombre": "EL ROBLE",
@@ -37149,7 +38858,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 27,
     "sin_cister_viv": 3,
     "sin_cister_pob": 13,
-    "cister_cov_viv": 30
+    "cister_cov_viv": 30,
+    "vph_tinaco": 26,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 17
   },
   {
     "nombre": "VILLA DE LAS TROJES",
@@ -37214,7 +38926,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 48,
     "sin_cister_viv": 1,
     "sin_cister_pob": 3,
-    "cister_cov_viv": 49
+    "cister_cov_viv": 49,
+    "vph_tinaco": 41,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 26
   },
   {
     "nombre": "VILLAS DE SAN FRANCISCO",
@@ -37279,7 +38994,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 87,
     "sin_cister_viv": 6,
     "sin_cister_pob": 19,
-    "cister_cov_viv": 93
+    "cister_cov_viv": 93,
+    "vph_tinaco": 79,
+    "sin_tinaco_viv": 14,
+    "sin_tinaco_pob": 44
   },
   {
     "nombre": "PALMA REAL",
@@ -37344,7 +39062,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 36,
     "sin_cister_viv": 2,
     "sin_cister_pob": 7,
-    "cister_cov_viv": 38
+    "cister_cov_viv": 38,
+    "vph_tinaco": 37,
+    "sin_tinaco_viv": 1,
+    "sin_tinaco_pob": 3
   },
   {
     "nombre": "LA TROJE",
@@ -37409,7 +39130,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 10,
     "sin_cister_viv": 3,
     "sin_cister_pob": 10,
-    "cister_cov_viv": 13
+    "cister_cov_viv": 13,
+    "vph_tinaco": 9,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 14
   },
   {
     "nombre": "LAS MISIONES",
@@ -37474,7 +39198,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 28,
     "sin_cister_viv": 2,
     "sin_cister_pob": 7,
-    "cister_cov_viv": 30
+    "cister_cov_viv": 30,
+    "vph_tinaco": 17,
+    "sin_tinaco_viv": 13,
+    "sin_tinaco_pob": 47
   },
   {
     "nombre": "TROJES DE ORIENTE I",
@@ -37539,7 +39266,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "PRIVADA BENJAMIN MENDEZ",
@@ -37604,7 +39334,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "PALMAS DEL PEDREGAL",
@@ -37669,7 +39402,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 50,
     "sin_cister_viv": 6,
     "sin_cister_pob": 20,
-    "cister_cov_viv": 56
+    "cister_cov_viv": 56,
+    "vph_tinaco": 48,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 26
   },
   {
     "nombre": "NUEVA RINCONADA",
@@ -37734,7 +39470,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 62,
     "sin_cister_viv": 8,
     "sin_cister_pob": 24,
-    "cister_cov_viv": 70
+    "cister_cov_viv": 70,
+    "vph_tinaco": 60,
+    "sin_tinaco_viv": 10,
+    "sin_tinaco_pob": 30
   },
   {
     "nombre": "LA JOYA",
@@ -37799,7 +39538,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 24,
     "sin_cister_viv": 8,
     "sin_cister_pob": 36,
-    "cister_cov_viv": 32
+    "cister_cov_viv": 32,
+    "vph_tinaco": 15,
+    "sin_tinaco_viv": 17,
+    "sin_tinaco_pob": 77
   },
   {
     "nombre": "TECNOPOLO POCITOS",
@@ -37864,7 +39606,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "LOS JARALES",
@@ -37929,7 +39674,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "CALICANTOS I",
@@ -37994,7 +39742,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 17,
     "sin_cister_viv": 1,
     "sin_cister_pob": 4,
-    "cister_cov_viv": 18
+    "cister_cov_viv": 18,
+    "vph_tinaco": 10,
+    "sin_tinaco_viv": 8,
+    "sin_tinaco_pob": 32
   },
   {
     "nombre": "VILLAS DEL VERGEL",
@@ -38059,7 +39810,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 8,
     "sin_cister_viv": 1,
     "sin_cister_pob": 3,
-    "cister_cov_viv": 9
+    "cister_cov_viv": 9,
+    "vph_tinaco": 8,
+    "sin_tinaco_viv": 1,
+    "sin_tinaco_pob": 3
   },
   {
     "nombre": "RINCONADA DE LOS ALAMOS",
@@ -38124,7 +39878,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "CERRADA EL CAMPANARIO I",
@@ -38189,7 +39946,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "LINEA DE FUEGO",
@@ -38254,7 +40014,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "LA QUERENCIA",
@@ -38319,7 +40082,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 182,
     "sin_cister_viv": 59,
     "sin_cister_pob": 205,
-    "cister_cov_viv": 241
+    "cister_cov_viv": 241,
+    "vph_tinaco": 113,
+    "sin_tinaco_viv": 128,
+    "sin_tinaco_pob": 445
   },
   {
     "nombre": "CERRADA EL MOLINO",
@@ -38384,7 +40150,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "MARSELLA",
@@ -38449,7 +40218,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 11,
     "sin_cister_viv": 0,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 11
+    "cister_cov_viv": 11,
+    "vph_tinaco": 9,
+    "sin_tinaco_viv": 2,
+    "sin_tinaco_pob": 7
   },
   {
     "nombre": "RESIDENCIAL CEDROS",
@@ -38514,7 +40286,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 14,
     "sin_cister_viv": 5,
     "sin_cister_pob": 19,
-    "cister_cov_viv": 19
+    "cister_cov_viv": 19,
+    "vph_tinaco": 13,
+    "sin_tinaco_viv": 6,
+    "sin_tinaco_pob": 23
   },
   {
     "nombre": "PUERTO LAS HADAS",
@@ -38579,7 +40354,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 30,
     "sin_cister_viv": 1,
     "sin_cister_pob": 4,
-    "cister_cov_viv": 31
+    "cister_cov_viv": 31,
+    "vph_tinaco": 26,
+    "sin_tinaco_viv": 5,
+    "sin_tinaco_pob": 18
   },
   {
     "nombre": "PULGAS PANDAS SUR",
@@ -38644,7 +40422,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 266,
     "sin_cister_viv": 22,
     "sin_cister_pob": 79,
-    "cister_cov_viv": 288
+    "cister_cov_viv": 288,
+    "vph_tinaco": 242,
+    "sin_tinaco_viv": 46,
+    "sin_tinaco_pob": 166
   },
   {
     "nombre": "RINCONADA LOS BOSQUES",
@@ -38709,7 +40490,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 81,
     "sin_cister_viv": 2,
     "sin_cister_pob": 7,
-    "cister_cov_viv": 83
+    "cister_cov_viv": 83,
+    "vph_tinaco": 79,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 14
   },
   {
     "nombre": "MISION DE SANTIAGO",
@@ -38774,7 +40558,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 6,
     "sin_cister_viv": 0,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 6
+    "cister_cov_viv": 6,
+    "vph_tinaco": 3,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 12
   },
   {
     "nombre": "TERZETTO",
@@ -38839,7 +40626,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 33,
     "sin_cister_viv": 2,
     "sin_cister_pob": 8,
-    "cister_cov_viv": 35
+    "cister_cov_viv": 35,
+    "vph_tinaco": 20,
+    "sin_tinaco_viv": 15,
+    "sin_tinaco_pob": 58
   },
   {
     "nombre": "RESIDENCIAL PULGAS PANDAS NORTE",
@@ -38904,7 +40694,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 212,
     "sin_cister_viv": 17,
     "sin_cister_pob": 56,
-    "cister_cov_viv": 229
+    "cister_cov_viv": 229,
+    "vph_tinaco": 192,
+    "sin_tinaco_viv": 37,
+    "sin_tinaco_pob": 122
   },
   {
     "nombre": "SAN JOSE DEL ARENAL II",
@@ -38969,7 +40762,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 75,
     "sin_cister_viv": 9,
     "sin_cister_pob": 28,
-    "cister_cov_viv": 84
+    "cister_cov_viv": 84,
+    "vph_tinaco": 72,
+    "sin_tinaco_viv": 12,
+    "sin_tinaco_pob": 37
   },
   {
     "nombre": "CENTRO COMERCIAL DISTRIBUIDOR DE BASICOS",
@@ -39034,7 +40830,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "RANCHO SAN ANTONIO",
@@ -39099,7 +40898,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 48,
     "sin_cister_viv": 1,
     "sin_cister_pob": 4,
-    "cister_cov_viv": 49
+    "cister_cov_viv": 49,
+    "vph_tinaco": 36,
+    "sin_tinaco_viv": 13,
+    "sin_tinaco_pob": 48
   },
   {
     "nombre": "PORTON DE SANTA CLARA",
@@ -39164,7 +40966,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 24,
     "sin_cister_viv": 1,
     "sin_cister_pob": 3,
-    "cister_cov_viv": 25
+    "cister_cov_viv": 25,
+    "vph_tinaco": 15,
+    "sin_tinaco_viv": 10,
+    "sin_tinaco_pob": 31
   },
   {
     "nombre": "PUERTA NAVARRA",
@@ -39229,7 +41034,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 16,
     "sin_cister_viv": 1,
     "sin_cister_pob": 4,
-    "cister_cov_viv": 17
+    "cister_cov_viv": 17,
+    "vph_tinaco": 17,
+    "sin_tinaco_viv": 0,
+    "sin_tinaco_pob": 0
   },
   {
     "nombre": "TROJES DE SAN CRISTOBAL II",
@@ -39294,7 +41102,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 40,
     "sin_cister_viv": 14,
     "sin_cister_pob": 45,
-    "cister_cov_viv": 54
+    "cister_cov_viv": 54,
+    "vph_tinaco": 37,
+    "sin_tinaco_viv": 17,
+    "sin_tinaco_pob": 54
   },
   {
     "nombre": "ANDREA",
@@ -39359,7 +41170,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 16,
     "sin_cister_viv": 1,
     "sin_cister_pob": 4,
-    "cister_cov_viv": 17
+    "cister_cov_viv": 17,
+    "vph_tinaco": 17,
+    "sin_tinaco_viv": 0,
+    "sin_tinaco_pob": 0
   },
   {
     "nombre": "VALLE DEL MEZQUITAL",
@@ -39424,7 +41238,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 9,
     "sin_cister_viv": 4,
     "sin_cister_pob": 10,
-    "cister_cov_viv": 13
+    "cister_cov_viv": 13,
+    "vph_tinaco": 9,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 10
   },
   {
     "nombre": "CONTADERO",
@@ -39489,7 +41306,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 59,
     "sin_cister_viv": 19,
     "sin_cister_pob": 64,
-    "cister_cov_viv": 78
+    "cister_cov_viv": 78,
+    "vph_tinaco": 37,
+    "sin_tinaco_viv": 41,
+    "sin_tinaco_pob": 139
   },
   {
     "nombre": "LA PUNTA CAMPESTRE",
@@ -39554,7 +41374,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 51,
     "sin_cister_viv": 16,
     "sin_cister_pob": 59,
-    "cister_cov_viv": 67
+    "cister_cov_viv": 67,
+    "vph_tinaco": 31,
+    "sin_tinaco_viv": 36,
+    "sin_tinaco_pob": 133
   },
   {
     "nombre": "RINCON ANDALUZ",
@@ -39619,7 +41442,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 70,
     "sin_cister_viv": 22,
     "sin_cister_pob": 91,
-    "cister_cov_viv": 92
+    "cister_cov_viv": 92,
+    "vph_tinaco": 43,
+    "sin_tinaco_viv": 49,
+    "sin_tinaco_pob": 203
   },
   {
     "nombre": "RINCONADA CUAHUTHEMOC",
@@ -39684,7 +41510,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 30,
     "sin_cister_viv": 11,
     "sin_cister_pob": 42,
-    "cister_cov_viv": 41
+    "cister_cov_viv": 41,
+    "vph_tinaco": 28,
+    "sin_tinaco_viv": 13,
+    "sin_tinaco_pob": 50
   },
   {
     "nombre": "MAMPOSTEO",
@@ -39749,7 +41578,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "RAMON ROMO FRANCO",
@@ -39814,7 +41646,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 66,
     "sin_cister_viv": 24,
     "sin_cister_pob": 77,
-    "cister_cov_viv": 90
+    "cister_cov_viv": 90,
+    "vph_tinaco": 76,
+    "sin_tinaco_viv": 14,
+    "sin_tinaco_pob": 45
   },
   {
     "nombre": "DIAMANTE",
@@ -39879,7 +41714,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "VILLAS DEL CAMPESTRE",
@@ -39944,7 +41782,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 54,
     "sin_cister_viv": 1,
     "sin_cister_pob": 4,
-    "cister_cov_viv": 55
+    "cister_cov_viv": 55,
+    "vph_tinaco": 46,
+    "sin_tinaco_viv": 9,
+    "sin_tinaco_pob": 32
   },
   {
     "nombre": "RISCO",
@@ -40009,7 +41850,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "LA PALOMA",
@@ -40074,7 +41918,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 123,
     "sin_cister_viv": 39,
     "sin_cister_pob": 143,
-    "cister_cov_viv": 162
+    "cister_cov_viv": 162,
+    "vph_tinaco": 75,
+    "sin_tinaco_viv": 87,
+    "sin_tinaco_pob": 319
   },
   {
     "nombre": "BARRIO DE SANTIAGO",
@@ -40139,7 +41986,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 17,
     "sin_cister_viv": 5,
     "sin_cister_pob": 21,
-    "cister_cov_viv": 22
+    "cister_cov_viv": 22,
+    "vph_tinaco": 10,
+    "sin_tinaco_viv": 12,
+    "sin_tinaco_pob": 50
   },
   {
     "nombre": "PLAZA SAN MARCOS",
@@ -40204,7 +42054,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "RESIDENCIAL CAMPESTRE CLUB DE GOLF NORTE",
@@ -40269,7 +42122,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 148,
     "sin_cister_viv": 48,
     "sin_cister_pob": 203,
-    "cister_cov_viv": 196
+    "cister_cov_viv": 196,
+    "vph_tinaco": 92,
+    "sin_tinaco_viv": 104,
+    "sin_tinaco_pob": 439
   },
   {
     "nombre": "SANTIAGO DE COMPOSTELA",
@@ -40334,7 +42190,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 72,
     "sin_cister_viv": 4,
     "sin_cister_pob": 14,
-    "cister_cov_viv": 76
+    "cister_cov_viv": 76,
+    "vph_tinaco": 44,
+    "sin_tinaco_viv": 32,
+    "sin_tinaco_pob": 114
   },
   {
     "nombre": "RINCONADA TABACHINES",
@@ -40399,7 +42258,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 8,
     "sin_cister_viv": 1,
     "sin_cister_pob": 3,
-    "cister_cov_viv": 9
+    "cister_cov_viv": 9,
+    "vph_tinaco": 5,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 13
   },
   {
     "nombre": "LA PLAZUELA",
@@ -40464,7 +42326,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 45,
     "sin_cister_viv": 14,
     "sin_cister_pob": 52,
-    "cister_cov_viv": 59
+    "cister_cov_viv": 59,
+    "vph_tinaco": 28,
+    "sin_tinaco_viv": 31,
+    "sin_tinaco_pob": 116
   },
   {
     "nombre": "SAN TELMO",
@@ -40529,7 +42394,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 86,
     "sin_cister_viv": 28,
     "sin_cister_pob": 123,
-    "cister_cov_viv": 114
+    "cister_cov_viv": 114,
+    "vph_tinaco": 52,
+    "sin_tinaco_viv": 62,
+    "sin_tinaco_pob": 272
   },
   {
     "nombre": "RESIDENCIAL DEL REAL",
@@ -40594,7 +42462,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 27,
     "sin_cister_viv": 2,
     "sin_cister_pob": 7,
-    "cister_cov_viv": 29
+    "cister_cov_viv": 29,
+    "vph_tinaco": 28,
+    "sin_tinaco_viv": 1,
+    "sin_tinaco_pob": 4
   },
   {
     "nombre": "SAN CAYETANO",
@@ -40662,7 +42533,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 923,
     "sin_cister_viv": 46,
     "sin_cister_pob": 150,
-    "cister_cov_viv": 969
+    "cister_cov_viv": 969,
+    "vph_tinaco": 950,
+    "sin_tinaco_viv": 19,
+    "sin_tinaco_pob": 62
   },
   {
     "nombre": "VILLAS DE SAN ALONSO",
@@ -40727,7 +42601,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "CERRADA LA MEZQUITERA",
@@ -40792,7 +42669,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "ANTIGUA HACIENDA DE CARDONA",
@@ -40857,7 +42737,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 27,
     "sin_cister_viv": 0,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 27
+    "cister_cov_viv": 27,
+    "vph_tinaco": 23,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 13
   },
   {
     "nombre": "CERRADA EL CAMPANARIO II",
@@ -40922,7 +42805,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "ANDORA RESIDENCIAL",
@@ -40987,7 +42873,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "PRIVILLEGE",
@@ -41052,7 +42941,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 6,
     "sin_cister_viv": 0,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 6
+    "cister_cov_viv": 6,
+    "vph_tinaco": 5,
+    "sin_tinaco_viv": 1,
+    "sin_tinaco_pob": 4
   },
   {
     "nombre": "ARROYO EL MOLINO",
@@ -41117,7 +43009,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 188,
     "sin_cister_viv": 120,
     "sin_cister_pob": 354,
-    "cister_cov_viv": 308
+    "cister_cov_viv": 308,
+    "vph_tinaco": 242,
+    "sin_tinaco_viv": 66,
+    "sin_tinaco_pob": 195
   },
   {
     "nombre": "TALAMANTES PONCE",
@@ -41182,7 +43077,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 184,
     "sin_cister_viv": 117,
     "sin_cister_pob": 449,
-    "cister_cov_viv": 301
+    "cister_cov_viv": 301,
+    "vph_tinaco": 237,
+    "sin_tinaco_viv": 64,
+    "sin_tinaco_pob": 246
   },
   {
     "nombre": "LAS TROJES",
@@ -41247,7 +43145,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "RESIDENCIAL ALTARIA",
@@ -41312,7 +43213,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 35,
     "sin_cister_viv": 10,
     "sin_cister_pob": 37,
-    "cister_cov_viv": 45
+    "cister_cov_viv": 45,
+    "vph_tinaco": 36,
+    "sin_tinaco_viv": 9,
+    "sin_tinaco_pob": 33
   },
   {
     "nombre": "ANDALUZ",
@@ -41377,7 +43281,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 256,
     "sin_cister_viv": 83,
     "sin_cister_pob": 330,
-    "cister_cov_viv": 339
+    "cister_cov_viv": 339,
+    "vph_tinaco": 159,
+    "sin_tinaco_viv": 180,
+    "sin_tinaco_pob": 715
   },
   {
     "nombre": "ARROYO DE LA HACIENDA",
@@ -41443,7 +43350,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 41,
     "sin_cister_viv": 7,
     "sin_cister_pob": 17,
-    "cister_cov_viv": 48
+    "cister_cov_viv": 48,
+    "vph_tinaco": 38,
+    "sin_tinaco_viv": 10,
+    "sin_tinaco_pob": 24
   },
   {
     "nombre": "ALIANZA FERROCARRILERA",
@@ -41509,7 +43419,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 200,
     "sin_cister_viv": 120,
     "sin_cister_pob": 499,
-    "cister_cov_viv": 320
+    "cister_cov_viv": 320,
+    "vph_tinaco": 273,
+    "sin_tinaco_viv": 47,
+    "sin_tinaco_pob": 196
   },
   {
     "nombre": "LAS CUMBRES II",
@@ -41574,7 +43487,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 433,
     "sin_cister_viv": 909,
     "sin_cister_pob": 3218,
-    "cister_cov_viv": 1342
+    "cister_cov_viv": 1342,
+    "vph_tinaco": 979,
+    "sin_tinaco_viv": 363,
+    "sin_tinaco_pob": 1285
   },
   {
     "nombre": "VILLA DE NUESTRA SEÑORA DE LA ASUNCION SECTOR SAN MARCOS",
@@ -41642,7 +43558,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 668,
     "sin_cister_viv": 511,
     "sin_cister_pob": 1983,
-    "cister_cov_viv": 1179
+    "cister_cov_viv": 1179,
+    "vph_tinaco": 1008,
+    "sin_tinaco_viv": 171,
+    "sin_tinaco_pob": 663
   },
   {
     "nombre": "AURRERA CUMBRES",
@@ -41707,7 +43626,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 27,
     "sin_cister_viv": 58,
     "sin_cister_pob": 198,
-    "cister_cov_viv": 85
+    "cister_cov_viv": 85,
+    "vph_tinaco": 62,
+    "sin_tinaco_viv": 23,
+    "sin_tinaco_pob": 78
   },
   {
     "nombre": "LIBERTAD",
@@ -41777,7 +43699,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 486,
     "sin_cister_viv": 451,
     "sin_cister_pob": 1578,
-    "cister_cov_viv": 937
+    "cister_cov_viv": 937,
+    "vph_tinaco": 817,
+    "sin_tinaco_viv": 120,
+    "sin_tinaco_pob": 420
   },
   {
     "nombre": "SOBERANA CONVENCION REVOLUCIONARIA",
@@ -41842,7 +43767,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 618,
     "sin_cister_viv": 394,
     "sin_cister_pob": 1450,
-    "cister_cov_viv": 1012
+    "cister_cov_viv": 1012,
+    "vph_tinaco": 796,
+    "sin_tinaco_viv": 216,
+    "sin_tinaco_pob": 795
   },
   {
     "nombre": "POZO BRAVO SUR",
@@ -41907,7 +43835,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 580,
     "sin_cister_viv": 47,
     "sin_cister_pob": 165,
-    "cister_cov_viv": 627
+    "cister_cov_viv": 627,
+    "vph_tinaco": 609,
+    "sin_tinaco_viv": 18,
+    "sin_tinaco_pob": 63
   },
   {
     "nombre": "RINCONADA POZO BRAVO",
@@ -41972,7 +43903,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 26,
     "sin_cister_viv": 33,
     "sin_cister_pob": 122,
-    "cister_cov_viv": 59
+    "cister_cov_viv": 59,
+    "vph_tinaco": 57,
+    "sin_tinaco_viv": 2,
+    "sin_tinaco_pob": 7
   },
   {
     "nombre": "CONSTITUCION",
@@ -42039,7 +43973,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 711,
     "sin_cister_viv": 428,
     "sin_cister_pob": 1772,
-    "cister_cov_viv": 1139
+    "cister_cov_viv": 1139,
+    "vph_tinaco": 884,
+    "sin_tinaco_viv": 255,
+    "sin_tinaco_pob": 1056
   },
   {
     "nombre": "PARRAS",
@@ -42106,7 +44043,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 564,
     "sin_cister_viv": 211,
     "sin_cister_pob": 667,
-    "cister_cov_viv": 775
+    "cister_cov_viv": 775,
+    "vph_tinaco": 702,
+    "sin_tinaco_viv": 73,
+    "sin_tinaco_pob": 231
   },
   {
     "nombre": "PENSADORES MEXICANOS",
@@ -42171,7 +44111,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 241,
     "sin_cister_viv": 508,
     "sin_cister_pob": 1890,
-    "cister_cov_viv": 749
+    "cister_cov_viv": 749,
+    "vph_tinaco": 546,
+    "sin_tinaco_viv": 203,
+    "sin_tinaco_pob": 755
   },
   {
     "nombre": "PINTORES MEXICANOS",
@@ -42236,7 +44179,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 277,
     "sin_cister_viv": 582,
     "sin_cister_pob": 2485,
-    "cister_cov_viv": 859
+    "cister_cov_viv": 859,
+    "vph_tinaco": 626,
+    "sin_tinaco_viv": 233,
+    "sin_tinaco_pob": 995
   },
   {
     "nombre": "CONJUNTO LOS NARANJOS",
@@ -42303,7 +44249,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 165,
     "sin_cister_viv": 116,
     "sin_cister_pob": 403,
-    "cister_cov_viv": 281
+    "cister_cov_viv": 281,
+    "vph_tinaco": 228,
+    "sin_tinaco_viv": 53,
+    "sin_tinaco_pob": 184
   },
   {
     "nombre": "VILLAS DE LA CONVENCION",
@@ -42370,7 +44319,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 65,
     "sin_cister_viv": 51,
     "sin_cister_pob": 177,
-    "cister_cov_viv": 116
+    "cister_cov_viv": 116,
+    "vph_tinaco": 94,
+    "sin_tinaco_viv": 22,
+    "sin_tinaco_pob": 76
   },
   {
     "nombre": "VILLAS DEL COBANO",
@@ -42435,7 +44387,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 74,
     "sin_cister_viv": 119,
     "sin_cister_pob": 433,
-    "cister_cov_viv": 193
+    "cister_cov_viv": 193,
+    "vph_tinaco": 164,
+    "sin_tinaco_viv": 29,
+    "sin_tinaco_pob": 106
   },
   {
     "nombre": "BOSQUES DEL PRADO ORIENTE",
@@ -42500,7 +44455,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 169,
     "sin_cister_viv": 72,
     "sin_cister_pob": 276,
-    "cister_cov_viv": 241
+    "cister_cov_viv": 241,
+    "vph_tinaco": 205,
+    "sin_tinaco_viv": 36,
+    "sin_tinaco_pob": 138
   },
   {
     "nombre": "LOMAS DE ORIENTE",
@@ -42566,7 +44524,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 353,
     "sin_cister_viv": 680,
     "sin_cister_pob": 2468,
-    "cister_cov_viv": 1033
+    "cister_cov_viv": 1033,
+    "vph_tinaco": 662,
+    "sin_tinaco_viv": 371,
+    "sin_tinaco_pob": 1347
   },
   {
     "nombre": "LOMA DE LA ASUNCION",
@@ -42631,7 +44592,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 35,
     "sin_cister_viv": 73,
     "sin_cister_pob": 285,
-    "cister_cov_viv": 108
+    "cister_cov_viv": 108,
+    "vph_tinaco": 79,
+    "sin_tinaco_viv": 29,
+    "sin_tinaco_pob": 113
   },
   {
     "nombre": "VILLA DE NUESTRA SEÑORA DE LA ASUNCION SECTOR ENCINO",
@@ -42697,7 +44661,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 965,
     "sin_cister_viv": 147,
     "sin_cister_pob": 519,
-    "cister_cov_viv": 1112
+    "cister_cov_viv": 1112,
+    "vph_tinaco": 960,
+    "sin_tinaco_viv": 152,
+    "sin_tinaco_pob": 537
   },
   {
     "nombre": "EL ROSEDAL",
@@ -42763,7 +44730,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 259,
     "sin_cister_viv": 28,
     "sin_cister_pob": 102,
-    "cister_cov_viv": 287
+    "cister_cov_viv": 287,
+    "vph_tinaco": 280,
+    "sin_tinaco_viv": 7,
+    "sin_tinaco_pob": 26
   },
   {
     "nombre": "CERRO ALTO",
@@ -42828,7 +44798,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 93,
     "sin_cister_viv": 195,
     "sin_cister_pob": 751,
-    "cister_cov_viv": 288
+    "cister_cov_viv": 288,
+    "vph_tinaco": 210,
+    "sin_tinaco_viv": 78,
+    "sin_tinaco_pob": 300
   },
   {
     "nombre": "VILLA DE NUESTRA SEÑORA DE LA ASUNCION SECTOR ALAMEDA",
@@ -42895,7 +44868,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 497,
     "sin_cister_viv": 784,
     "sin_cister_pob": 2987,
-    "cister_cov_viv": 1281
+    "cister_cov_viv": 1281,
+    "vph_tinaco": 1169,
+    "sin_tinaco_viv": 112,
+    "sin_tinaco_pob": 427
   },
   {
     "nombre": "VILLA TERESA",
@@ -42962,7 +44938,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 998,
     "sin_cister_viv": 199,
     "sin_cister_pob": 665,
-    "cister_cov_viv": 1197
+    "cister_cov_viv": 1197,
+    "vph_tinaco": 1112,
+    "sin_tinaco_viv": 85,
+    "sin_tinaco_pob": 284
   },
   {
     "nombre": "INSTITUTO CUMBRES",
@@ -43027,7 +45006,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "SANTA MARGARITA",
@@ -43092,7 +45074,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 18,
     "sin_cister_viv": 37,
     "sin_cister_pob": 148,
-    "cister_cov_viv": 55
+    "cister_cov_viv": 55,
+    "vph_tinaco": 40,
+    "sin_tinaco_viv": 15,
+    "sin_tinaco_pob": 60
   },
   {
     "nombre": "SAN JOSE DE POZO BRAVO",
@@ -43158,7 +45143,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 202,
     "sin_cister_viv": 106,
     "sin_cister_pob": 381,
-    "cister_cov_viv": 308
+    "cister_cov_viv": 308,
+    "vph_tinaco": 237,
+    "sin_tinaco_viv": 71,
+    "sin_tinaco_pob": 255
   },
   {
     "nombre": "POZO BRAVO",
@@ -43226,7 +45214,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 418,
     "sin_cister_viv": 278,
     "sin_cister_pob": 979,
-    "cister_cov_viv": 696
+    "cister_cov_viv": 696,
+    "vph_tinaco": 593,
+    "sin_tinaco_viv": 103,
+    "sin_tinaco_pob": 363
   },
   {
     "nombre": "BENITO PALOMINO DENA",
@@ -43292,7 +45283,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 190,
     "sin_cister_viv": 1155,
     "sin_cister_pob": 5094,
-    "cister_cov_viv": 1345
+    "cister_cov_viv": 1345,
+    "vph_tinaco": 609,
+    "sin_tinaco_viv": 736,
+    "sin_tinaco_pob": 3246
   },
   {
     "nombre": "VILLA DE NUESTRA SEÑORA DE LA ASUNCION SECTOR ESTACION",
@@ -43361,7 +45355,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 334,
     "sin_cister_viv": 2462,
     "sin_cister_pob": 9602,
-    "cister_cov_viv": 2796
+    "cister_cov_viv": 2796,
+    "vph_tinaco": 1486,
+    "sin_tinaco_viv": 1310,
+    "sin_tinaco_pob": 5109
   },
   {
     "nombre": "VILLA DE NUESTRA SEÑORA DE LA ASUNCION SECTOR GUADALUPE",
@@ -43431,7 +45428,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 850,
     "sin_cister_viv": 2726,
     "sin_cister_pob": 10222,
-    "cister_cov_viv": 3576
+    "cister_cov_viv": 3576,
+    "vph_tinaco": 2422,
+    "sin_tinaco_viv": 1154,
+    "sin_tinaco_pob": 4328
   },
   {
     "nombre": "BONAFORTUNA",
@@ -43496,7 +45496,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 3,
     "sin_cister_viv": 0,
     "sin_cister_pob": 0,
-    "cister_cov_viv": 3
+    "cister_cov_viv": 3,
+    "vph_tinaco": 3,
+    "sin_tinaco_viv": 0,
+    "sin_tinaco_pob": 0
   },
   {
     "nombre": "VILLA ITALIANA",
@@ -43561,7 +45564,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 11,
     "sin_cister_viv": 1,
     "sin_cister_pob": 4,
-    "cister_cov_viv": 12
+    "cister_cov_viv": 12,
+    "vph_tinaco": 12,
+    "sin_tinaco_viv": 0,
+    "sin_tinaco_pob": 0
   },
   {
     "nombre": "RINCONADA DEL PUERTECITO",
@@ -43627,7 +45633,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 112,
     "sin_cister_viv": 336,
     "sin_cister_pob": 1183,
-    "cister_cov_viv": 448
+    "cister_cov_viv": 448,
+    "vph_tinaco": 183,
+    "sin_tinaco_viv": 265,
+    "sin_tinaco_pob": 933
   },
   {
     "nombre": "CARTAGENA",
@@ -43692,7 +45701,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 693,
     "sin_cister_viv": 441,
     "sin_cister_pob": 1561,
-    "cister_cov_viv": 1134
+    "cister_cov_viv": 1134,
+    "vph_tinaco": 892,
+    "sin_tinaco_viv": 242,
+    "sin_tinaco_pob": 857
   },
   {
     "nombre": "LAS PLAZAS [CONDOMINIO]",
@@ -43757,7 +45769,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 242,
     "sin_cister_viv": 154,
     "sin_cister_pob": 598,
-    "cister_cov_viv": 396
+    "cister_cov_viv": 396,
+    "vph_tinaco": 311,
+    "sin_tinaco_viv": 85,
+    "sin_tinaco_pob": 330
   },
   {
     "nombre": "MONTEBELLO DELLA STANZA",
@@ -43822,7 +45837,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 849,
     "sin_cister_viv": 181,
     "sin_cister_pob": 541,
-    "cister_cov_viv": 1030
+    "cister_cov_viv": 1030,
+    "vph_tinaco": 765,
+    "sin_tinaco_viv": 265,
+    "sin_tinaco_pob": 792
   },
   {
     "nombre": "VILLA MONTAÑA",
@@ -43889,7 +45907,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 113,
     "sin_cister_viv": 3174,
     "sin_cister_pob": 11666,
-    "cister_cov_viv": 3287
+    "cister_cov_viv": 3287,
+    "vph_tinaco": 938,
+    "sin_tinaco_viv": 2349,
+    "sin_tinaco_pob": 9889
   },
   {
     "nombre": "SANTA REGINA",
@@ -43954,7 +45975,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 58,
     "sin_cister_viv": 123,
     "sin_cister_pob": 415,
-    "cister_cov_viv": 181
+    "cister_cov_viv": 181,
+    "vph_tinaco": 132,
+    "sin_tinaco_viv": 49,
+    "sin_tinaco_pob": 165
   },
   {
     "nombre": "PROYECTO LOMAS DE ORIENTE",
@@ -44021,7 +46045,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "JESUS MARIA",
@@ -44086,7 +46113,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 10,
     "sin_cister_viv": 6,
     "sin_cister_pob": 17,
-    "cister_cov_viv": 16
+    "cister_cov_viv": 16,
+    "vph_tinaco": 13,
+    "sin_tinaco_viv": 3,
+    "sin_tinaco_pob": 8
   },
   {
     "nombre": "PREDIO BALDIO",
@@ -44153,7 +46183,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 2,
     "sin_cister_viv": 4,
     "sin_cister_pob": 11,
-    "cister_cov_viv": 6
+    "cister_cov_viv": 6,
+    "vph_tinaco": 4,
+    "sin_tinaco_viv": 2,
+    "sin_tinaco_pob": 5
   },
   {
     "nombre": "PARQUE INDUSTRIAL DEL VALLE DE AGUASCALIENTES (PIVA)",
@@ -44218,7 +46251,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 35,
     "sin_cister_viv": 22,
     "sin_cister_pob": 92,
-    "cister_cov_viv": 57
+    "cister_cov_viv": 57,
+    "vph_tinaco": 45,
+    "sin_tinaco_viv": 12,
+    "sin_tinaco_pob": 50
   },
   {
     "nombre": "EL PUERTECITO",
@@ -44288,7 +46324,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 93,
     "sin_cister_viv": 1016,
     "sin_cister_pob": 3820,
-    "cister_cov_viv": 1109
+    "cister_cov_viv": 1109,
+    "vph_tinaco": 522,
+    "sin_tinaco_viv": 587,
+    "sin_tinaco_pob": 2207
   },
   {
     "nombre": "VILLA LOMA DORADA",
@@ -44356,7 +46395,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 83,
     "sin_cister_viv": 1078,
     "sin_cister_pob": 3999,
-    "cister_cov_viv": 1161
+    "cister_cov_viv": 1161,
+    "vph_tinaco": 690,
+    "sin_tinaco_viv": 471,
+    "sin_tinaco_pob": 1747
   },
   {
     "nombre": "EL GUADALUPANO (SUBDIVISION)",
@@ -44421,7 +46463,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 12,
     "sin_cister_viv": 17,
     "sin_cister_pob": 69,
-    "cister_cov_viv": 29
+    "cister_cov_viv": 29,
+    "vph_tinaco": 10,
+    "sin_tinaco_viv": 19,
+    "sin_tinaco_pob": 77
   },
   {
     "nombre": "LOS LAURELES II",
@@ -44486,7 +46531,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 16,
     "sin_cister_viv": 39,
     "sin_cister_pob": 132,
-    "cister_cov_viv": 55
+    "cister_cov_viv": 55,
+    "vph_tinaco": 51,
+    "sin_tinaco_viv": 4,
+    "sin_tinaco_pob": 14
   },
   {
     "nombre": "LOMAS DE BELLAVISTA",
@@ -44551,7 +46599,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 55,
     "sin_cister_viv": 324,
     "sin_cister_pob": 1383,
-    "cister_cov_viv": 379
+    "cister_cov_viv": 379,
+    "vph_tinaco": 351,
+    "sin_tinaco_viv": 28,
+    "sin_tinaco_pob": 120
   },
   {
     "nombre": "CLAUSTROS LOMA DORADA",
@@ -44616,7 +46667,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 11,
     "sin_cister_viv": 212,
     "sin_cister_pob": 767,
-    "cister_cov_viv": 223
+    "cister_cov_viv": 223,
+    "vph_tinaco": 83,
+    "sin_tinaco_viv": 140,
+    "sin_tinaco_pob": 507
   },
   {
     "nombre": "VILLAS DE LA LOMA",
@@ -44683,7 +46737,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 37,
     "sin_cister_viv": 291,
     "sin_cister_pob": 1179,
-    "cister_cov_viv": 328
+    "cister_cov_viv": 328,
+    "vph_tinaco": 299,
+    "sin_tinaco_viv": 29,
+    "sin_tinaco_pob": 117
   },
   {
     "nombre": "MIRADORES DE SANTA ELENA",
@@ -44749,7 +46806,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 61,
     "sin_cister_viv": 304,
     "sin_cister_pob": 1249,
-    "cister_cov_viv": 365
+    "cister_cov_viv": 365,
+    "vph_tinaco": 323,
+    "sin_tinaco_viv": 42,
+    "sin_tinaco_pob": 173
   },
   {
     "nombre": "NATURALEZA",
@@ -44814,7 +46874,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 11,
     "sin_cister_viv": 178,
     "sin_cister_pob": 674,
-    "cister_cov_viv": 189
+    "cister_cov_viv": 189,
+    "vph_tinaco": 98,
+    "sin_tinaco_viv": 91,
+    "sin_tinaco_pob": 368
   },
   {
     "nombre": "BALDIO LAS CUMBRES I",
@@ -44879,7 +46942,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "VILLAS DE LAS FUENTES",
@@ -44946,7 +47012,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 464,
     "sin_cister_viv": 654,
     "sin_cister_pob": 2498,
-    "cister_cov_viv": 1118
+    "cister_cov_viv": 1118,
+    "vph_tinaco": 1017,
+    "sin_tinaco_viv": 101,
+    "sin_tinaco_pob": 386
   },
   {
     "nombre": "NATURA",
@@ -45012,7 +47081,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 234,
     "sin_cister_viv": 1248,
     "sin_cister_pob": 4568,
-    "cister_cov_viv": 1482
+    "cister_cov_viv": 1482,
+    "vph_tinaco": 745,
+    "sin_tinaco_viv": 737,
+    "sin_tinaco_pob": 2697
   },
   {
     "nombre": "LA HOJARASCA",
@@ -45079,7 +47151,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 125,
     "sin_cister_viv": 260,
     "sin_cister_pob": 1058,
-    "cister_cov_viv": 385
+    "cister_cov_viv": 385,
+    "vph_tinaco": 146,
+    "sin_tinaco_viv": 239,
+    "sin_tinaco_pob": 973
   },
   {
     "nombre": "LA FLORIDA II",
@@ -45144,7 +47219,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 3,
     "sin_cister_viv": 54,
     "sin_cister_pob": 207,
-    "cister_cov_viv": 57
+    "cister_cov_viv": 57,
+    "vph_tinaco": 21,
+    "sin_tinaco_viv": 36,
+    "sin_tinaco_pob": 141
   },
   {
     "nombre": "LOMAS DE LAS FUENTES",
@@ -45209,7 +47287,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": null,
     "sin_cister_viv": null,
     "sin_cister_pob": null,
-    "cister_cov_viv": 0
+    "cister_cov_viv": 0,
+    "vph_tinaco": null,
+    "sin_tinaco_viv": null,
+    "sin_tinaco_pob": null
   },
   {
     "nombre": "VILLAS DE DON ANTONIO",
@@ -45275,7 +47356,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 55,
     "sin_cister_viv": 559,
     "sin_cister_pob": 2024,
-    "cister_cov_viv": 614
+    "cister_cov_viv": 614,
+    "vph_tinaco": 521,
+    "sin_tinaco_viv": 93,
+    "sin_tinaco_pob": 337
   },
   {
     "nombre": "VILLA LOMA DORADA II",
@@ -45342,7 +47426,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 2,
     "sin_cister_viv": 22,
     "sin_cister_pob": 70,
-    "cister_cov_viv": 24
+    "cister_cov_viv": 24,
+    "vph_tinaco": 15,
+    "sin_tinaco_viv": 9,
+    "sin_tinaco_pob": 29
   },
   {
     "nombre": "LA FLORIDA l",
@@ -45407,7 +47494,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 34,
     "sin_cister_viv": 633,
     "sin_cister_pob": 1950,
-    "cister_cov_viv": 667
+    "cister_cov_viv": 667,
+    "vph_tinaco": 250,
+    "sin_tinaco_viv": 417,
+    "sin_tinaco_pob": 1284
   },
   {
     "nombre": "ANEXO BENITO PALOMINO DENA",
@@ -45473,7 +47563,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 32,
     "sin_cister_viv": 463,
     "sin_cister_pob": 2167,
-    "cister_cov_viv": 495
+    "cister_cov_viv": 495,
+    "vph_tinaco": 269,
+    "sin_tinaco_viv": 226,
+    "sin_tinaco_pob": 1058
   },
   {
     "nombre": "VISTAS DEL VALLE",
@@ -45538,7 +47631,10 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 10,
     "sin_cister_viv": 16,
     "sin_cister_pob": 70,
-    "cister_cov_viv": 26
+    "cister_cov_viv": 26,
+    "vph_tinaco": 13,
+    "sin_tinaco_viv": 13,
+    "sin_tinaco_pob": 57
   },
   {
     "nombre": "VILLAS DE SANTA TERESITA",
@@ -45603,6 +47699,9 @@ const CENSO_LOCALIDADES = [
     "vph_cister": 12,
     "sin_cister_viv": 227,
     "sin_cister_pob": 1081,
-    "cister_cov_viv": 239
+    "cister_cov_viv": 239,
+    "vph_tinaco": 89,
+    "sin_tinaco_viv": 150,
+    "sin_tinaco_pob": 736
   }
 ];

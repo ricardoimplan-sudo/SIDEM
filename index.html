@@ -3322,7 +3322,7 @@
   </script>
 
   <!-- SCRIPTS Y CONTROL -->
-  <script src="assets/js/censo_data.js?v=20261215_cisterna_v1"></script>
+  <script src="assets/js/censo_data.js?v=20261215_cisterna_tinaco_v2"></script>
   <script src="assets/js/data.js?v=20261215_ags_oficial"></script>
   <script src="assets/js/equipamiento_data.js?v=20261119_v5_solid_lines"></script>
   <script src="assets/js/equipamiento.js?v=20261119_v5_solid_lines"></script>
@@ -5892,6 +5892,9 @@
       const sinCisterViv = Number(d.sin_cister_viv) || 0;
       const sinCisterPob = Number(d.sin_cister_pob) || 0;
       const sinCisterPct = (d.sin_cister_pct !== undefined) ? Number(d.sin_cister_pct).toFixed(1) : '0.0';
+      const sinTinacoViv = Number(d.sin_tinaco_viv) || 0;
+      const sinTinacoPob = Number(d.sin_tinaco_pob) || 0;
+      const sinTinacoPct = (d.sin_tinaco_pct !== undefined) ? Number(d.sin_tinaco_pct).toFixed(1) : '0.0';
       const cisterCovPct = (d.cister_cov_pct !== undefined) ? Number(d.cister_cov_pct).toFixed(1) : '100.0';
       const cisterNotaCov = Number(cisterCovPct) < 99.5 ? ` &bull; Cob. SCINCE ${cisterCovPct}%` : '';
 
@@ -5932,7 +5935,7 @@
       return `
         <div class="space-y-4">
           <!-- Encabezado resumen de ficha -->
-          <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
             <div class="bg-blue-50/70 p-3.5 rounded-xl border border-blue-200/80">
               <span class="text-[10px] uppercase font-bold text-blue-800">Población Total</span>
               <div class="text-xl font-black text-brand-navy mt-0.5">${formatNum(pob)}</div>
@@ -5957,6 +5960,11 @@
               <span class="text-[10px] uppercase font-bold text-cyan-900">Sin Cisterna</span>
               <div class="text-xl font-black text-cyan-800 mt-0.5">${formatNum(sinCisterPob)} <span class="text-xs font-bold">hab.*</span></div>
               <span class="text-[10px] text-cyan-700 font-semibold">${formatNum(sinCisterViv)} viv. (${sinCisterPct}%${cisterNotaCov})</span>
+            </div>
+            <div class="bg-teal-50/90 p-3.5 rounded-xl border border-teal-200">
+              <span class="text-[10px] uppercase font-bold text-teal-900">Sin Tinaco</span>
+              <div class="text-xl font-black text-teal-800 mt-0.5">${formatNum(sinTinacoPob)} <span class="text-xs font-bold">hab.*</span></div>
+              <span class="text-[10px] text-teal-700 font-semibold">${formatNum(sinTinacoViv)} viv. (${sinTinacoPct}%${cisterNotaCov})</span>
             </div>
           </div>
 
@@ -6007,7 +6015,7 @@
               </h4>
               <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">${pctConServViv}% viviendas con los 3 servicios</span>
             </div>
-            <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2.5 text-xs">
+            <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-2.5 text-xs">
               <div class="bg-emerald-50/70 p-2.5 rounded-xl border border-emerald-200">
                 <span class="text-emerald-800 block text-[10px] font-bold">Con 3 Serv. Completos</span>
                 <strong class="text-emerald-900 text-sm font-black">${formatNum(cServ)} viv.</strong>
@@ -6043,9 +6051,14 @@
                 <strong class="text-cyan-950 text-sm font-black">${formatNum(sinCisterPob)} hab.</strong>
                 <span class="block text-[10px] text-cyan-800">${formatNum(sinCisterViv)} viv. (${sinCisterPct}%)</span>
               </div>
+              <div class="bg-teal-50/80 p-2.5 rounded-xl border border-teal-300">
+                <span class="text-teal-900 block text-[10px] font-bold">Sin Tinaco*</span>
+                <strong class="text-teal-950 text-sm font-black">${formatNum(sinTinacoPob)} hab.</strong>
+                <span class="block text-[10px] text-teal-800">${formatNum(sinTinacoViv)} viv. (${sinTinacoPct}%)</span>
+              </div>
             </div>
             <p class="text-[10px] text-slate-500 leading-snug">
-              * Nota INEGI 2020: Los indicadores de servicios básicos (agua, drenaje y luz) se censan por vivienda particular habitada (<code>TVIVPARHAB</code>, <code>VPH_C_SERV</code>); el número de personas afectadas se estima multiplicando por el promedio de ocupantes reales por vivienda de cada colonia, y el cruce <strong>Sin IMSS y Sin Servicios Básicos</strong> aplica la tasa local de población sin IMSS sobre dichos habitantes. El dato <strong>Sin Cisterna</strong> cruza el indicador <code>VPH_CISTER</code> de las secciones electorales (<code>SECCIONES_INFO GRAL</code>) sobre las viviendas particulares habitadas de cada colonia (cobertura municipal 97.4%${cisterNotaCov}).
+              * Nota INEGI 2020: Los indicadores de servicios básicos (agua, drenaje y luz) se censan por vivienda particular habitada (<code>TVIVPARHAB</code>, <code>VPH_C_SERV</code>); el número de personas afectadas se estima multiplicando por el promedio de ocupantes reales por vivienda de cada colonia, y el cruce <strong>Sin IMSS y Sin Servicios Básicos</strong> aplica la tasa local de población sin IMSS sobre dichos habitantes. Los indicadores <strong>Sin Cisterna</strong> (<code>VPH_CISTER</code>) y <strong>Sin Tinaco</strong> (<code>VPH_TINACO</code>) cruzan los datos de las secciones electorales (<code>SECCIONES_INFO GRAL</code>) sobre las viviendas particulares habitadas (<code>TVIVPARHAB</code>) de cada colonia (cobertura municipal 97.4%${cisterNotaCov}).
             </p>
           </div>
 
@@ -6251,6 +6264,9 @@
           const sinCisterViv = Number(d.sin_cister_viv) || 0;
           const sinCisterPob = Number(d.sin_cister_pob) || 0;
           const sinCisterPct = (d.sin_cister_pct !== undefined) ? Number(d.sin_cister_pct).toFixed(1) : '0.0';
+          const sinTinacoViv = Number(d.sin_tinaco_viv) || 0;
+          const sinTinacoPob = Number(d.sin_tinaco_pob) || 0;
+          const sinTinacoPct = (d.sin_tinaco_pct !== undefined) ? Number(d.sin_tinaco_pct).toFixed(1) : '0.0';
           const cisterCovPct = (d.cister_cov_pct !== undefined) ? Number(d.cister_cov_pct).toFixed(1) : '100.0';
           const cisterCobSuffix = Number(cisterCovPct) < 99.5 ? ` &bull; cob. ${cisterCovPct}%` : '';
           const pctSinImss = pob > 0 ? (sinImss / pob * 100).toFixed(1) : '0.0';
@@ -6296,6 +6312,10 @@
                   <div class="flex items-center justify-between bg-cyan-50/80 px-2.5 py-1.5 rounded-lg border border-cyan-200">
                     <span class="text-cyan-900 font-semibold">Sin Cisterna:</span>
                     <strong class="text-cyan-950 font-extrabold">${formatNum(sinCisterPob)} hab. <span class="text-[10px] font-normal">(${formatNum(sinCisterViv)} viv.${cisterCobSuffix})</span></strong>
+                  </div>
+                  <div class="flex items-center justify-between bg-teal-50/80 px-2.5 py-1.5 rounded-lg border border-teal-200">
+                    <span class="text-teal-900 font-semibold">Sin Tinaco:</span>
+                    <strong class="text-teal-950 font-extrabold">${formatNum(sinTinacoPob)} hab. <span class="text-[10px] font-normal">(${formatNum(sinTinacoViv)} viv.${cisterCobSuffix})</span></strong>
                   </div>
                 </div>
               </div>
