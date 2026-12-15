@@ -3326,6 +3326,7 @@
   <!-- SCRIPTS Y CONTROL -->
   <script src="assets/js/censo_data.js?v=20261215_audit_reconciled_v3"></script>
   <script src="assets/js/data.js?v=20261215_metricas_exactas"></script>
+  <script src="assets/js/delegaciones_geo.js?v=20261215_del2025_v1"></script>
   <script src="assets/js/equipamiento_data.js?v=20261119_v5_solid_lines"></script>
   <script src="assets/js/equipamiento.js?v=20261119_v5_solid_lines"></script>
   <script src="assets/js/obras_data.js?v=20261016_378_v11"></script>
@@ -4116,24 +4117,26 @@
     let heroCapaTopo = null;
     let heroCapaOscuro = null;
     let heroDelegacionesMarkers = {};
+    let heroDelegacionesPolys = {};
+    let heroDelegacionesGeoLayer = null;
 
     const DELEGACIONES_AGS = [
-      { id: "Calvillito", nombre: "Delegación Calvillito", lat: 21.8150, lng: -102.2050, poblacion: "10,164 hab.", color: "#EC4899", icono: "mountain", desc: "Demarcación suroriente suburbana con vocación agropecuaria y comunidades tradicionales." },
-      { id: "Cañada Honda", nombre: "Delegación Cañada Honda", lat: 21.9950, lng: -102.1980, poblacion: "20,830 hab.", color: "#10B981", icono: "trees", desc: "Comunidad del nororiente municipal con vocación ejidal, educativa y agrícola." },
-      { id: "Centro Oriente", nombre: "Delegación Centro Oriente", lat: 21.8845, lng: -102.2850, poblacion: "61,360 hab.", color: "#E11482", icono: "landmark", desc: "Sector tradicional que abarca La Purísima, San Pablo, Gremial y corredor Alameda." },
-      { id: "Centro Poniente", nombre: "Delegación Centro Poniente", lat: 21.8820, lng: -102.2990, poblacion: "48,998 hab.", color: "#E11482", icono: "landmark", desc: "Corazón histórico, comercial y administrativo de Aguascalientes y Plaza de la Patria." },
-      { id: "Guadalupe Peralta", nombre: "Delegación Guadalupe Peralta", lat: 21.8830, lng: -102.2410, poblacion: "93,667 hab.", color: "#009FB9", icono: "home", desc: "Importante sector habitacional y comercial del oriente con rápido crecimiento." },
-      { id: "Insurgentes", nombre: "Delegación Insurgentes", lat: 21.8550, lng: -102.3200, poblacion: "88,400 hab.", color: "#72B626", icono: "activity", desc: "Zona poniente y surponiente con vocación mixta, vivienda y equipamientos comunitarios." },
-      { id: "Morelos", nombre: "Delegación Morelos", lat: 21.8590, lng: -102.2650, poblacion: "67,163 hab.", color: "#F5A800", icono: "truck", desc: "Zona sur industrial, comercial y de servicios de transporte e infraestructura." },
-      { id: "Mujeres Ilustres", nombre: "Delegación Mujeres Ilustres", lat: 21.8480, lng: -102.2530, poblacion: "80,091 hab.", color: "#8B5CF6", icono: "heart", desc: "Sector habitacional del suroriente con desarrollos modernos y centros comunitarios." },
-      { id: "Ojocaliente", nombre: "Delegación Ojocaliente", lat: 21.8920, lng: -102.2560, poblacion: "63,982 hab.", color: "#3B82F6", icono: "layers", desc: "Demarcación oriente con amplia zona residencial, parques y corredores de servicios." },
-      { id: "Peñuelas", nombre: "Delegación Peñuelas", lat: 21.7250, lng: -102.2780, poblacion: "18,099 hab.", color: "#6366F1", icono: "map-pin", desc: "Sector sur conectado con el Aeropuerto Internacional y parques industriales automotrices." },
-      { id: "Pocitos", nombre: "Delegación Pocitos", lat: 21.9180, lng: -102.3250, poblacion: "65,614 hab.", color: "#0A3B66", icono: "compass", desc: "Zona norte residencial, corporativa y universitaria (UAA) de alta plusvalía." },
-      { id: "Pozo Bravo", nombre: "Delegación Pozo Bravo", lat: 21.9280, lng: -102.2790, poblacion: "88,700 hab.", color: "#0284C7", icono: "compass", desc: "Sector norte habitacional conectado con Av. Constitución y Tercer Anillo." },
-      { id: "Salto de los Salado", nombre: "Delegación Salto de los Salado", lat: 21.7580, lng: -102.3450, poblacion: "9,944 hab.", color: "#14B8A6", icono: "trees", desc: "Comunidad del surponiente con gran valor natural, reservas ejidales y paisaje rural." },
-      { id: "San Marcos", nombre: "Delegación San Marcos", lat: 21.8790, lng: -102.3120, poblacion: "68,972 hab.", color: "#D97706", icono: "award", desc: "Sector poniente tradicional, sede de la Feria Nacional de San Marcos e Isla San Marcos." },
-      { id: "Santa Anita", nombre: "Delegación Santa Anita", lat: 21.8980, lng: -102.2690, poblacion: "71,937 hab.", color: "#059669", icono: "sun", desc: "Demarcación nororiente con gran arraigo, comercios locales e infraestructura deportiva." },
-      { id: "Villas de Nuestra Señora de la Asunción", nombre: "Delegación Villas de N.S.A.", lat: 21.9350, lng: -102.2580, poblacion: "87,479 hab.", color: "#009FB9", icono: "home", desc: "Zona nororiente de mayor densidad poblacional y desarrollo habitacional del municipio." }
+      { id: "Calvillito", nombre: "Delegación Calvillito", lat: 21.7695, lng: -102.1892, poblacion: "10,164 hab.", color: "#EC4899", icono: "mountain", desc: "Demarcación suroriente suburbana con vocación agropecuaria y comunidades tradicionales." },
+      { id: "Cañada Honda", nombre: "Delegación Cañada Honda", lat: 21.9667, lng: -102.1733, poblacion: "20,830 hab.", color: "#10B981", icono: "trees", desc: "Comunidad del nororiente municipal con vocación ejidal, educativa y agrícola." },
+      { id: "Centro Oriente", nombre: "Delegación Centro Oriente", lat: 21.8833, lng: -102.2795, poblacion: "61,360 hab.", color: "#E11482", icono: "landmark", desc: "Sector tradicional que abarca La Purísima, San Pablo, Gremial y corredor Alameda." },
+      { id: "Centro Poniente", nombre: "Delegación Centro Poniente", lat: 21.8681, lng: -102.3054, poblacion: "48,998 hab.", color: "#E11482", icono: "landmark", desc: "Corazón histórico, comercial y administrativo de Aguascalientes y Plaza de la Patria." },
+      { id: "Guadalupe Peralta", nombre: "Delegación Guadalupe Peralta", lat: 21.8758, lng: -102.2333, poblacion: "93,667 hab.", color: "#009FB9", icono: "home", desc: "Importante sector habitacional y comercial del oriente con rápido crecimiento." },
+      { id: "Insurgentes", nombre: "Delegación Insurgentes", lat: 21.8207, lng: -102.3097, poblacion: "88,400 hab.", color: "#72B626", icono: "activity", desc: "Zona poniente y surponiente con vocación mixta, vivienda y equipamientos comunitarios." },
+      { id: "Morelos", nombre: "Delegación Morelos", lat: 21.8496, lng: -102.2747, poblacion: "67,163 hab.", color: "#F5A800", icono: "truck", desc: "Zona sur industrial, comercial y de servicios de transporte e infraestructura." },
+      { id: "Mujeres Ilustres", nombre: "Delegación Mujeres Ilustres", lat: 21.8207, lng: -102.2616, poblacion: "80,091 hab.", color: "#8B5CF6", icono: "heart", desc: "Sector habitacional del suroriente con desarrollos modernos y centros comunitarios." },
+      { id: "Ojocaliente", nombre: "Delegación Ojocaliente", lat: 21.8773, lng: -102.2523, poblacion: "63,982 hab.", color: "#3B82F6", icono: "layers", desc: "Demarcación oriente con amplia zona residencial, parques y corredores de servicios." },
+      { id: "Peñuelas", nombre: "Delegación Peñuelas", lat: 21.7076, lng: -102.3309, poblacion: "18,099 hab.", color: "#6366F1", icono: "map-pin", desc: "Sector sur conectado con el Aeropuerto Internacional y parques industriales automotrices." },
+      { id: "Pocitos", nombre: "Delegación Pocitos", lat: 21.9164, lng: -102.3134, poblacion: "65,614 hab.", color: "#0A3B66", icono: "compass", desc: "Zona norte residencial, corporativa y universitaria (UAA) de alta plusvalía." },
+      { id: "Pozo Bravo", nombre: "Delegación Pozo Bravo", lat: 21.9360, lng: -102.2746, poblacion: "88,700 hab.", color: "#0284C7", icono: "compass", desc: "Sector norte habitacional conectado con Av. Constitución y Tercer Anillo." },
+      { id: "Salto de los Salado", nombre: "Delegación Salto de los Salado", lat: 21.7832, lng: -102.4525, poblacion: "9,944 hab.", color: "#14B8A6", icono: "trees", desc: "Comunidad del surponiente con gran valor natural, reservas ejidales y paisaje rural." },
+      { id: "San Marcos", nombre: "Delegación San Marcos", lat: 21.8779, lng: -102.3468, poblacion: "68,972 hab.", color: "#D97706", icono: "award", desc: "Sector poniente tradicional, sede de la Feria Nacional de San Marcos e Isla San Marcos." },
+      { id: "Santa Anita", nombre: "Delegación Santa Anita", lat: 21.9080, lng: -102.2669, poblacion: "71,937 hab.", color: "#059669", icono: "sun", desc: "Demarcación nororiente con gran arraigo, comercios locales e infraestructura deportiva." },
+      { id: "Villas de Nuestra Señora de la Asunción", nombre: "Delegación Villas de N.S.A.", lat: 21.9222, lng: -102.2421, poblacion: "87,479 hab.", color: "#009FB9", icono: "home", desc: "Zona nororiente de mayor densidad poblacional y desarrollo habitacional del municipio." }
     ];
 
     const HITOS_URBANOS_AGS = [
@@ -4185,15 +4188,57 @@
 
         heroCapaCalles.addTo(mapHero);
 
-        // Limite Municipal y Buffer
-        L.circle([21.8853, -102.2916], {
-          color: '#009FB9',
-          weight: 2,
-          dashArray: '6, 6',
-          fillColor: '#0A3B66',
-          fillOpacity: 0.05,
-          radius: 13500
-        }).addTo(mapHero).bindPopup('<b>Municipio de Aguascalientes</b><br>Territorio Municipal &bull; IMPLAN');
+        // Demarcación Oficial de las 16 Delegaciones (Delegaciones2025.kmz)
+        if (window.DELEGACIONES_GEOJSON && window.DELEGACIONES_GEOJSON.features) {
+          heroDelegacionesGeoLayer = L.geoJSON(window.DELEGACIONES_GEOJSON, {
+            style: function() {
+              return {
+                color: '#E11482',
+                weight: 2,
+                opacity: 0.9,
+                fillColor: '#E11482',
+                fillOpacity: 0.08
+              };
+            },
+            onEachFeature: function(feature, layer) {
+              const fid = feature.properties && feature.properties.id;
+              const fNom = (feature.properties && feature.properties.nombre) || fid || 'Delegación';
+              const cObj = (typeof CENSO_DELEGACIONES !== 'undefined' && CENSO_DELEGACIONES[fid]) ? CENSO_DELEGACIONES[fid] : null;
+              const pobStr = cObj && cObj.pobtot ? Number(cObj.pobtot).toLocaleString('es-MX') + ' hab.' : '';
+              if (fid) heroDelegacionesPolys[fid] = layer;
+              layer.bindTooltip(pobStr ? `<strong>${fNom}</strong><br>${pobStr}` : `<strong>${fNom}</strong>`, {
+                sticky: true,
+                direction: 'top',
+                className: 'text-xs font-sans'
+              });
+              layer.on({
+                mouseover: function(e) {
+                  e.target.setStyle({ weight: 3.5, fillOpacity: 0.22 });
+                },
+                mouseout: function(e) {
+                  if (heroDelegacionesGeoLayer) heroDelegacionesGeoLayer.resetStyle(e.target);
+                },
+                click: function() {
+                  if (fid && heroDelegacionesMarkers[fid]) {
+                    heroDelegacionesMarkers[fid].marker.openPopup();
+                  }
+                }
+              });
+            }
+          }).addTo(mapHero);
+          try {
+            mapHero.fitBounds(heroDelegacionesGeoLayer.getBounds(), { padding: [12, 12] });
+          } catch (err) {}
+        } else {
+          L.circle([21.8853, -102.2916], {
+            color: '#009FB9',
+            weight: 2,
+            dashArray: '6, 6',
+            fillColor: '#0A3B66',
+            fillOpacity: 0.05,
+            radius: 13500
+          }).addTo(mapHero).bindPopup('<b>Municipio de Aguascalientes</b><br>Territorio Municipal &bull; IMPLAN');
+        }
 
         // Marcadores de Delegaciones
         DELEGACIONES_AGS.forEach(d => {
@@ -4304,11 +4349,17 @@
     function irADelegacionHero(delegacionId) {
       if (!mapHero || !delegacionId || !heroDelegacionesMarkers[delegacionId]) return;
       const target = heroDelegacionesMarkers[delegacionId];
-      
-      mapHero.flyTo([target.data.lat, target.data.lng], 14, {
-        animate: true,
-        duration: 1.2
-      });
+      const poly = heroDelegacionesPolys[delegacionId];
+
+      if (heroDelegacionesGeoLayer) {
+        heroDelegacionesGeoLayer.eachLayer(l => heroDelegacionesGeoLayer.resetStyle(l));
+      }
+      if (poly) {
+        poly.setStyle({ weight: 3.5, fillOpacity: 0.22 });
+        mapHero.flyToBounds(poly.getBounds(), { padding: [24, 24], maxZoom: 13.5, duration: 1.2 });
+      } else {
+        mapHero.flyTo([target.data.lat, target.data.lng], 14, { animate: true, duration: 1.2 });
+      }
 
       setTimeout(() => {
         target.marker.openPopup();
@@ -4317,7 +4368,12 @@
 
     function centrarMapaHero() {
       if (!mapHero) return;
-      mapHero.flyTo([21.8853, -102.2916], 11.5, { duration: 1 });
+      if (heroDelegacionesGeoLayer) {
+        heroDelegacionesGeoLayer.eachLayer(l => heroDelegacionesGeoLayer.resetStyle(l));
+        mapHero.flyToBounds(heroDelegacionesGeoLayer.getBounds(), { padding: [12, 12], duration: 1 });
+      } else {
+        mapHero.flyTo([21.8853, -102.2916], 11.5, { duration: 1 });
+      }
       const sel = document.getElementById('heroSelectDelegacion');
       if (sel) sel.value = "";
     }
