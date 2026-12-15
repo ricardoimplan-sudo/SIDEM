@@ -806,7 +806,7 @@
                 <i data-lucide="home" class="w-4 h-4"></i>
               </div>
             </div>
-            <div id="kpiVivHab" class="text-2xl sm:text-3xl font-extrabold text-emerald-700 font-display mt-2">263,952</div>
+            <div id="kpiVivHab" class="text-2xl sm:text-3xl font-extrabold text-emerald-700 font-display mt-2">265,180</div>
           </div>
           <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between text-[11px]">
             <span class="text-slate-500">Promedio de ocupantes:</span>
@@ -3322,7 +3322,7 @@
   </script>
 
   <!-- SCRIPTS Y CONTROL -->
-  <script src="assets/js/censo_data.js?v=20261215_cisterna_tinaco_v2"></script>
+  <script src="assets/js/censo_data.js?v=20261215_audit_reconciled_v3"></script>
   <script src="assets/js/data.js?v=20261215_metricas_exactas"></script>
   <script src="assets/js/equipamiento_data.js?v=20261119_v5_solid_lines"></script>
   <script src="assets/js/equipamiento.js?v=20261119_v5_solid_lines"></script>
@@ -5733,7 +5733,7 @@
       if (elPobTot) elPobTot.textContent = formatNum(d.pobtot);
       if (elPobFem) elPobFem.textContent = `${formatPct(d.pct_fem)} Mujeres`;
       if (elPobMas) elPobMas.textContent = `${formatPct(d.pct_mas)} Hombres`;
-      if (elVivHab) elVivHab.textContent = formatNum(d.vivpar_hab);
+      if (elVivHab) elVivHab.textContent = formatNum(d.tvivparhab || d.vivpar_hab);
       if (elPromOcup) elPromOcup.textContent = `${(Number(d.prom_ocup) || 0).toFixed(2)} hab/viv`;
       if (elPEA) elPEA.textContent = formatNum(d.pea);
       if (elPEAPct) elPEAPct.textContent = `${formatPct(d.pct_pea)} de la población`;
@@ -6190,7 +6190,7 @@
                 </div>
                 <div class="bg-white p-2 rounded-xl border border-slate-200">
                   <span class="text-slate-400 block text-[10px] font-semibold">Viv. Hab.</span>
-                  <strong class="text-slate-800">${formatNum(d.vivpar_hab)}</strong>
+                  <strong class="text-slate-800">${formatNum(d.tvivparhab || d.vivpar_hab)}</strong>
                   <span class="block text-[9px] text-slate-400">${promOcup.toFixed(2)} hab/v</span>
                 </div>
                 <div class="bg-white p-2 rounded-xl border border-slate-200">
@@ -6289,7 +6289,7 @@
                     <span class="text-[10px] text-slate-500 font-medium">${formatNum(pob)} hab. &bull; ${countCol} col.</span>
                     ${dlBadges ? `<div class="text-[9px] font-bold text-indigo-700 mt-0.5">${dlBadges}${dfBadges ? ' &bull; ' + dfBadges : ''}</div>` : ''}
                   </div>
-                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-100/80 text-brand-navy shrink-0">${formatNum(d.vivpar_hab)} viv.</span>
+                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-100/80 text-brand-navy shrink-0">${formatNum(d.tvivparhab || d.vivpar_hab)} viv.</span>
                 </div>
 
                 <div class="mt-3 space-y-1.5 text-[11px]">
@@ -6350,6 +6350,10 @@
             </button>
           </div>
           ${pillsHtml}
+          <div class="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200/80 text-[11px] text-slate-600">
+            <span><strong class="text-brand-navy">Cuadre Poblacional (INEGI 2020):</strong> 16 Delegaciones (677 col.) = <strong class="text-slate-900">945,400 hab. (99.62%)</strong> + <strong class="text-slate-800">3,590 hab. (0.38%)</strong> en localidades rurales dispersas sin polígono = <strong class="text-brand-navy">948,990 hab.</strong> total municipal.</span>
+            <span><strong class="text-emerald-800">Viviendas Part. Habitadas:</strong> <strong class="text-slate-900">265,180 viv.</strong> (100% cuadradas en las 16 delegaciones)</span>
+          </div>
           <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-3.5">
             ${cardsHtml}
           </div>
