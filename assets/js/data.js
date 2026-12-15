@@ -743,25 +743,67 @@ var PIMAGS_DATA = {
   // Catálogo Completo de Infografías y Campañas Oficiales (H. Ayuntamiento de Aguascalientes & IMPLAN)
   infografias: [
     {
-      id: "info-barrenador",
-      titulo: "¡Protege a tu mascota del gusano barrenador!",
-      categoria: "Salud Animal & Bienestar",
-      dependencia: "PROESPA & Gobierno del Estado de Aguascalientes",
-      resumen: "Medidas preventivas inmediatas, identificación de lesiones, síntomas de alerta y canales de atención de Regulación Sanitaria para protección animal.",
-      descripcionDetallada: "Campaña epidemiológica y sanitaria preventiva ante el riesgo del gusano barrenador del ganado y animales de compañía. Se orienta a la población a revisar heridas en mascotas, mantener higiene en zonas rurales y urbanas, y reportar casos sospechosos inmediatamente a las brigadas de sanidad animal.",
+      id: "info-tetocadecidir",
+      titulo: "Presupuesto Participativo 2027: ¡Te Toca Decidir!",
+      categoria: "Participación Ciudadana",
+      dependencia: "Secretaría del H. Ayuntamiento & IMPLAN",
+      resumen: "Convocatoria oficial para presentar propuestas ciudadanas de equipamiento, rehabilitación y espacios públicos con un fondo autorizado de $24,500,000.00.",
+      descripcionDetallada: "Mecanismo de gestión y participación ciudadana del H. Ayuntamiento de Aguascalientes mediante el cual las y los habitantes proponen y eligen proyectos vecinales de espacios públicos, recreativos y deportivos. Recepción de propuestas del 01 al 30 de diciembre de 2026.",
       acciones: [
-        "Revisión diaria del pelaje y heridas expuestas en mascotas y ganado",
-        "Aplicación de antisépticos y repelentes veterinarios certificados",
-        "Reporte telefónico inmediato ante presencia de larvas en tejidos vivos",
-        "Atención médica veterinaria gratuita y orientación en centros autorizados"
+        "Recepción de proyectos ciudadanos del 01 al 30 de diciembre de 2026",
+        "Fondo municipal autorizado de $24,500,000.00 para ejercicio fiscal 2027",
+        "Evaluación técnica de factibilidad urbana por IMPLAN y SEDUM",
+        "Consulta ciudadana programada el 19 de febrero y ejecución desde marzo de 2027"
       ],
-      telefono: "449 688 4162 / 449 392 4441 (Ext. 1017)",
-      horario: "Lunes a Viernes de 8:00 a 16:00 hrs. (Urgencias 24 hrs)",
-      ubicacion: "Coordinación General de Salud y Regulación Sanitaria del Estado",
-      imagen: "assets/img/infografias/gusano_barrenador_oficial.png",
-      badge: "Oficial &bull; PROESPA",
-      enlace: "https://www.ags.gob.mx/",
-      color: "#E11482"
+      telefono: "(449) 910 1010 / Secretaría del H. Ayuntamiento",
+      horario: "Lunes a Viernes de 8:00 a 14:30 hrs. (Hasta 30 dic 2026)",
+      ubicacion: "Secretaría del H. Ayuntamiento y Dirección General de Gobierno, Palacio Municipal",
+      imagen: "assets/img/infografias/13_tetoca_decidir_2027.jpg",
+      badge: "Oficial &bull; Te Toca Decidir 2027",
+      enlace: "https://ags.gob.mx/publicidad/tetocadecidir.pdf",
+      color: "#16A34A"
+    },
+    {
+      id: "info-miaa-pagos",
+      titulo: "MIAA: Paga tu Servicio de Agua en Línea",
+      categoria: "Agua Potable y Pagos Digitales",
+      dependencia: "Modelo Integral de Aguas de Aguascalientes (MIAA)",
+      resumen: "Realiza el pago de tu recibo de agua potable en línea de forma segura, sin traslados ni filas, y reporta fugas o incidencias las 24 horas.",
+      descripcionDetallada: "Portal oficial transaccional de MIAA para consultar adeudos, descargar comprobantes y efectuar pagos seguros por internet, además de canalizar atención ciudadana inmediata ante fugas o mantenimiento de la red hidráulica.",
+      acciones: [
+        "Consulta de saldo y pago seguro en línea sin traslados ni filas",
+        "Atención y reporte de fugas 24/7 a través de la Línea 073",
+        "Canal de atención directa por WhatsApp al 449 469 9943",
+        "Modernización continua de infraestructura hidráulica y sanitaria municipal"
+      ],
+      telefono: "Línea 073 / WhatsApp: 449 469 9943",
+      horario: "Pago en Línea 24/7 / Atención Telefónica 073 las 24 hrs.",
+      ubicacion: "Modelo Integral de Aguas de Aguascalientes (MIAA)",
+      imagen: "assets/img/infografias/14_miaa_pago_linea.jpg",
+      badge: "MIAA &bull; Pago Seguro",
+      enlace: "https://www.miaa.mx/",
+      color: "#0284C7"
+    },
+    {
+      id: "info-multipagos",
+      titulo: "Visita el Nuevo Centro Multipagos Municipio Ags",
+      categoria: "Finanzas y Servicios Digitales",
+      dependencia: "Secretaría de Finanzas del Municipio de Aguascalientes",
+      resumen: "Nuevo portal unificado para realizar pagos municipales con tarjeta, transferencia o referencia bancaria de manera ágil y segura desde tu celular.",
+      descripcionDetallada: "Plataforma renovada de recaudación digital del Municipio de Aguascalientes que centraliza en un solo sitio el pago de predial, multas, licencias comerciales y trámites administrativos municipales.",
+      acciones: [
+        "Pago en línea de impuesto predial, licencias y multas desde cualquier dispositivo",
+        "Múltiples métodos de pago bancario, SPEI y referencias digitales",
+        "Descarga instantánea de recibo oficial y facturación electrónica",
+        "Atención digital disponible las 24 horas del día todo el año"
+      ],
+      telefono: "(449) 910 1010 Ext. 7100 / 7120",
+      horario: "Atención Digital 24/7 / Cajas: L-V 8:00 a 15:00 hrs.",
+      ubicacion: "Palacio Municipal, Plaza de la Patria s/n, Zona Centro",
+      imagen: "assets/img/infografias/15_multipagos_2026.png",
+      badge: "Multipagos &bull; Pagos en Línea",
+      enlace: "https://epagosmunicipio.ags.gob.mx/",
+      color: "#F97316"
     },
     {
       id: "info-numero-oficial",
@@ -926,7 +968,7 @@ var PIMAGS_DATA = {
       telefono: "(449) 994 6640 / (449) 994 6600",
       horario: "Lunes a Viernes de 8:00 a 16:00 hrs.",
       ubicacion: "Av. Aguascalientes Ote. y Av. Barberena Vega, Fracc. Municipio Libre",
-      imagen: "assets/img/infografias/08_issp_seguridad.png",
+      imagen: "assets/img/infografias/16_issp_convocatoria.png",
       badge: "SSPM &bull; Seguridad Pública",
       enlace: "https://ags.gob.mx/issp/",
       color: "#009FB9"
@@ -954,66 +996,24 @@ var PIMAGS_DATA = {
     },
     {
       id: "info-servicios-publicos",
-      titulo: "Mantenimiento Integral de Servicios Públicos Municipales",
-      categoria: "Servicios Urbanos",
-      dependencia: "Secretaría de Servicios Públicos (SSP)",
-      resumen: "Atención constante en modernización de luminarias LED, mantenimiento de áreas verdes, poda de árboles en riesgo y recolección eficiente de residuos.",
-      descripcionDetallada: "Operatividad permanente de las Direcciones de Alumbrado Público, Parques y Jardines, y Limpia y Aseo Público para conservar a Aguascalientes como una de las ciudades más limpias, iluminadas y arboladas de México.",
+      titulo: "Más Equipados: Servicios Públicos y Bomberos",
+      categoria: "Servicios Urbanos y Protección",
+      dependencia: "Secretaría de Servicios Públicos (SSP) & Bomberos",
+      resumen: "Incorporación de nuevo equipamiento y camión apaga incendios, además de atención constante en alumbrado LED, áreas verdes y recolección de residuos.",
+      descripcionDetallada: "Fortalecimiento del parque vehicular operativo municipal junto con las Direcciones de Alumbrado Público, Parques y Jardines, y Limpia y Aseo Público para conservar una ciudad segura, iluminada y limpia.",
       acciones: [
+        "Incorporación de nuevas unidades de respuesta y camión apaga incendios",
         "Sustitución y mantenimiento de luminarias de vapor de sodio por tecnología LED",
         "Rutas diarias de recolección de basura domiciliaria y contenedores",
-        "Mantenimiento fitosanitario de camellones, jardines y parques urbanos",
-        "Operativos especiales de desazolve, barrido mecánico y lavado de plazas"
+        "Mantenimiento fitosanitario de camellones, jardines y parques urbanos"
       ],
       telefono: "(449) 910 1010 Ext. 2100 / Línea 072",
       horario: "Lunes a Domingo las 24 hrs.",
       ubicacion: "Silvestre Gómez s/n, Col. Primo Verdad, Aguascalientes",
       imagen: "assets/img/infografias/10_servicios_publicos.jpg",
-      badge: "SSP &bull; Servicios Públicos",
+      badge: "SSP &bull; Más Equipados",
       enlace: "https://www.ags.gob.mx/",
       color: "#F5A800"
-    },
-    {
-      id: "info-mitos-leyendas",
-      titulo: "Mitos y Leyendas en Panteones Históricos de Aguascalientes",
-      categoria: "Tradición, Cultura y Espectáculos",
-      dependencia: "Dirección de Panteones Municipales & Instituto Municipal Aguascalentense para la Cultura (IMAC)",
-      resumen: "Tradición hidrocálida de recorridos nocturnos con actores profesionales en el Panteón de la Cruz y Panteón de los Ángeles durante la temporada de Día de Muertos.",
-      descripcionDetallada: "Espectáculo cultural y teatral multipremiado que revive las leyendas urbanas, mitos coloniales e historias populares de Aguascalientes dentro de los monumentales mausoleos de cantera de los siglos XIX y XX.",
-      acciones: [
-        "Recorridos guiados nocturnos teatralizados en el Panteón de la Cruz",
-        "Puesta en escena con actores profesionales, iluminación y efectos especiales",
-        "Venta de boletos digital en línea y en taquillas del CAM",
-        "Fomento a la preservación del patrimonio funerario y cultural"
-      ],
-      telefono: "(449) 915 3012 / (449) 929 4047",
-      horario: "Temporada Octubre - Noviembre (Funciones de 19:00 a 23:00 hrs.)",
-      ubicacion: "Panteón de la Cruz (Calle Guadalupe s/n, Barrio de Guadalupe)",
-      imagen: "assets/img/infografias/11_mitos_leyendas.jpg",
-      badge: "Tradición &bull; Mitos y Leyendas",
-      enlace: "https://boleteo.com.mx/mitos-y-leyendas-2026.html",
-      color: "#E11482"
-    },
-    {
-      id: "info-medio-ambiente-enriqueta",
-      titulo: "Premio Municipal al Mérito Ambiental 'Enriqueta Medellín'",
-      categoria: "Medio Ambiente y Sustentabilidad",
-      dependencia: "Secretaría de Medio Ambiente y Desarrollo Sustentable (SEMADESU)",
-      resumen: "Galardón anual otorgado a proyectos ciudadanos, educativos y empresariales que promueven la conservación del agua, arbolado y ecosistemas locales.",
-      descripcionDetallada: "Reconocimiento institucional instituido por el Cabildo de Aguascalientes en honor a la destacada activista ecológica Enriqueta Medellín Legorreta, premiando las mejores prácticas de mitigación ambiental y cuidado del agua.",
-      acciones: [
-        "Categorías: Escuelas, Empresas, Organizaciones Civiles y Ciudadanía",
-        "Reconocimiento económico y presea oficial entregada en sesión de Cabildo",
-        "Financiamiento y acompañamiento técnico a proyectos ganadores",
-        "Publicación de la memoria ambiental de iniciativas destacadas"
-      ],
-      telefono: "(449) 910 1010 Ext. 3500 / 3505",
-      horario: "Lunes a Viernes de 8:00 a 15:30 hrs.",
-      ubicacion: "Calle Zaragoza #605, Zona Centro, Aguascalientes",
-      imagen: "assets/img/infografias/12_medio_ambiente_enriqueta.png",
-      badge: "SEMADESU &bull; Mérito Ambiental",
-      enlace: "https://ags.gob.mx/premios/enriquetamedellin/",
-      color: "#72B626"
     }
   ]
 };
