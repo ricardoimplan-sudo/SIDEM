@@ -100,8 +100,8 @@
       
       <!-- Cabecera Institucional -->
       <div class="text-center space-y-3">
-        <div class="inline-flex p-3 rounded-2xl bg-white/10 border border-white/20 shadow-inner">
-          <img src="assets/img/logos/logo-municipio-ags-white.png?v=20261216_logo1" alt="Municipio de Aguascalientes" class="h-14 w-auto object-contain drop-shadow" />
+        <div class="inline-flex p-3.5 rounded-2xl bg-white shadow-xl border border-white/40">
+          <img src="assets/img/logos/logo-implan-25aniv.png?v=20261216_auth1" alt="IMPLAN Aguascalientes 25 Aniversario" class="h-28 sm:h-32 w-auto object-contain" />
         </div>
         <div>
           <h2 class="text-xl sm:text-2xl font-extrabold font-display tracking-tight text-white">Acceso al Portal PIMAgs</h2>
@@ -147,8 +147,8 @@
             <span>Niveles de Acceso Disponibles:</span>
           </div>
           <p class="leading-relaxed text-slate-300">
-            &bull; <strong class="text-white">Solo Lectura:</strong> Acceso completo para visualización y consulta.<br>
-            &bull; <strong class="text-white">Editor / Administrador:</strong> Permisos avanzados y gestión integral.
+            &bull; <strong class="text-white">Acceso Público:</strong> Consulta ciudadana de datos censales, equipamiento, movilidad y visor público.<br>
+            &bull; <strong class="text-white">Presidencia Municipal:</strong> Acceso integral completo a toda la plataforma y módulos estratégicos.
           </p>
         </div>
 
@@ -269,10 +269,10 @@
         <button onclick="cambiarSeccion('inicio')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="home" class="w-4 h-4 text-amber-300"></i><span>Inicio</span></button>
         <button onclick="cambiarSeccion('censal')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="users" class="w-4 h-4 text-emerald-400"></i><span>Censal</span></button>
         <button onclick="cambiarSeccion('equipamiento')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="building-2" class="w-4 h-4 text-violet-400"></i><span>Equipamiento</span></button>
-        <button onclick="cambiarSeccion('obra')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="hard-hat" class="w-4 h-4 text-orange-400"></i><span>Obra Pública</span></button>
+        <button id="mobBtnObra" onclick="cambiarSeccion('obra')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="hard-hat" class="w-4 h-4 text-orange-400"></i><span>Obra Pública</span></button>
         <button onclick="cambiarSeccion('movilidad')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="bus" class="w-4 h-4 text-lime-400"></i><span>Movilidad</span></button>
-        <button onclick="cambiarSeccion('agua')" class="text-left px-3 py-2.5 rounded-lg bg-sky-900/80 hover:bg-sky-800 text-sky-200 border border-sky-500/40 font-bold flex items-center gap-2"><i data-lucide="droplet" class="w-4 h-4 text-cyan-400"></i><span>Agua Potable</span></button>
-        <button onclick="cambiarSeccion('politico')" class="text-left px-3 py-2.5 rounded-lg bg-blue-900/80 hover:bg-blue-800 text-blue-200 border border-blue-500/40 font-bold flex items-center gap-2"><i data-lucide="vote" class="w-4 h-4 text-sky-400"></i><span>Simpatía Política</span></button>
+        <button id="mobBtnAgua" onclick="cambiarSeccion('agua')" class="text-left px-3 py-2.5 rounded-lg bg-sky-900/80 hover:bg-sky-800 text-sky-200 border border-sky-500/40 font-bold flex items-center gap-2"><i data-lucide="droplet" class="w-4 h-4 text-cyan-400"></i><span>Agua Potable</span></button>
+        <button id="mobBtnPolitico" onclick="cambiarSeccion('politico')" class="text-left px-3 py-2.5 rounded-lg bg-blue-900/80 hover:bg-blue-800 text-blue-200 border border-blue-500/40 font-bold flex items-center gap-2"><i data-lucide="vote" class="w-4 h-4 text-sky-400"></i><span>Simpatía Política</span></button>
         <button onclick="cambiarSeccion('visor')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="map" class="w-4 h-4 text-teal-300"></i><span>Visor IDEAgs</span></button>
         <button onclick="cambiarSeccion('infografias')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="bar-chart-3" class="w-4 h-4 text-rose-400"></i><span>Infografías</span></button>
         <button onclick="cambiarSeccion('solicitudes')" class="col-span-2 text-left px-3 py-2.5 rounded-lg bg-brand-magenta text-white font-bold flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-pink-100"></i><span>Solicitudes</span></button>
@@ -581,7 +581,7 @@
       </div>
 
       <!-- BANNER DIRECTO: AGUA POTABLE - RENOVACIÓN DE TUBERÍAS MIAA -->
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div id="bannerAguaInicio" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div onclick="cambiarSeccion('agua')" class="group relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#031e36] via-[#052849] to-[#041c30] p-6 sm:p-8 border border-sky-500/40 shadow-2xl cursor-pointer hover:border-cyan-400 transition-all duration-300">
           <div class="absolute right-0 top-0 w-96 h-full bg-cyan-500/10 blur-3xl pointer-events-none group-hover:bg-cyan-500/20 transition duration-500"></div>
           <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
@@ -611,7 +611,7 @@
       </div>
 
       <!-- BANNER DIRECTO: SIMPATÍA POLÍTICA Y ESTRATEGIA TERRITORIAL (VP) -->
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div id="bannerPoliticoInicio" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div onclick="cambiarSeccion('politico')" class="group relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#03152c] via-[#092244] to-[#041224] p-6 sm:p-8 border border-blue-500/40 shadow-2xl cursor-pointer hover:border-cyan-400 transition-all duration-300">
           <div class="absolute right-0 top-0 w-96 h-full bg-blue-500/10 blur-3xl pointer-events-none group-hover:bg-blue-500/20 transition duration-500"></div>
           <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
@@ -1879,7 +1879,7 @@
             <div class="space-y-2.5 pt-3 text-xs">
               
               <!-- Capa: Secciones Territoriales / Electorales -->
-              <label class="flex items-center justify-between p-2 rounded-xl hover:bg-indigo-50/60 cursor-pointer border border-indigo-200/80 bg-indigo-50/30">
+              <label id="labelCapaSecciones" class="flex items-center justify-between p-2 rounded-xl hover:bg-indigo-50/60 cursor-pointer border border-indigo-200/80 bg-indigo-50/30">
                 <div class="flex items-center gap-2.5">
                   <input type="checkbox" id="chkCapaSecciones" onchange="toggleCapaVisor('secciones', this.checked)" checked class="rounded text-indigo-600 focus:ring-indigo-500 cursor-pointer">
                   <div>
@@ -1921,12 +1921,12 @@
               </label>
 
               <!-- Capa 3: Obras Públicas -->
-              <label class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 cursor-pointer border border-slate-100">
+              <label id="labelCapaObras" class="flex items-center justify-between p-2 rounded-xl hover:bg-slate-50 cursor-pointer border border-slate-100">
                 <div class="flex items-center gap-2.5">
                   <input type="checkbox" id="chkCapaObras" onchange="toggleCapaVisor('obras', this.checked)" checked class="rounded text-brand-navy focus:ring-brand-cyan cursor-pointer">
                   <div>
                     <span class="font-bold text-slate-800 block">Obra Pública 2022-2026</span>
-                    <span class="text-[10px] text-slate-500">378 obras georreferenciadas</span>
+                    <span id="labelCapaObrasDesc" class="text-[10px] text-slate-500">378 obras georreferenciadas</span>
                   </div>
                 </div>
                 <svg viewBox="0 0 24 24" class="w-4 h-4 text-[#009FB9] shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" title="Obra Pública"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
@@ -2101,7 +2101,7 @@
                 <svg viewBox="0 0 24 24" class="w-4 h-4 text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" title="Paradas Combi"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
               </label>
               <!-- Separador Agua Potable MIAA -->
-              <div class="pt-2.5 pb-1 border-t border-slate-200">
+              <div id="visorSeparadorAgua" class="pt-2.5 pb-1 border-t border-slate-200">
                 <span class="text-[10px] font-extrabold text-slate-500 uppercase tracking-wider block flex items-center gap-1.5">
                   <i data-lucide="droplet" class="w-3.5 h-3.5 text-sky-600"></i>
                   <span>Agua Potable (MIAA / CCAPAMA)</span>
@@ -2109,7 +2109,7 @@
               </div>
 
               <!-- Capa: Red Agua Potable Municipal -->
-              <label class="flex items-center justify-between p-2 rounded-xl hover:bg-sky-50/60 cursor-pointer border border-sky-200/80 bg-sky-50/30">
+              <label id="labelCapaAguaVisor" class="flex items-center justify-between p-2 rounded-xl hover:bg-sky-50/60 cursor-pointer border border-sky-200/80 bg-sky-50/30">
                 <div class="flex items-center gap-2.5">
                   <input type="checkbox" id="chkCapaAguaVisor" onchange="toggleCapaVisor('agua_potable', this.checked)" class="rounded text-sky-600 focus:ring-sky-500 cursor-pointer">
                   <div>
@@ -3247,7 +3247,7 @@
           <ul class="space-y-2 text-xs">
             <li><a href="#censal" onclick="cambiarSeccion('censal')" class="hover:text-white transition">Información Censal</a></li>
             <li><a href="#equipamiento" onclick="cambiarSeccion('equipamiento')" class="hover:text-white transition">Equipamiento Urbano</a></li>
-            <li><a href="#obra" onclick="cambiarSeccion('obra')" class="hover:text-white transition">Obra Pública</a></li>
+            <li id="footerLinkObra"><a href="#obra" onclick="cambiarSeccion('obra')" class="hover:text-white transition">Obra Pública</a></li>
             <li><a href="#movilidad" onclick="cambiarSeccion('movilidad')" class="hover:text-white transition">Movilidad Urbana</a></li>
             <li><a href="#visor" onclick="cambiarSeccion('visor')" class="hover:text-white transition">Visor IDEAgs</a></li>
             <li><a href="#infografias" onclick="cambiarSeccion('infografias')" class="hover:text-white transition">Infografías</a></li>
@@ -3283,7 +3283,11 @@
 
       <div class="border-t border-white/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
         <p>&copy; 2026 IMPLAN Aguascalientes &bull; H. Ayuntamiento de Aguascalientes.</p>
-        <p class="text-slate-400">PIMAgs v2.0</p>
+        <div class="flex items-center gap-3">
+          <span id="footerRolLabel" class="text-[11px] text-cyan-300 font-semibold"></span>
+          <button onclick="cerrarSesionPimags()" class="text-[11px] text-slate-400 hover:text-white underline transition cursor-pointer">Cambiar clave / Salir</button>
+          <p class="text-slate-400">PIMAgs v2.0</p>
+        </div>
       </div>
     </div>
   </footer>
@@ -3340,7 +3344,7 @@
   <script src="assets/js/servicios_publicos.js?v=20261215_visor_icons_v1"></script>
   <script src="assets/js/movilidad_data.js?v=20261113_v4"></script>
   <script src="assets/js/movilidad_paradas.js?v=20261113_v4"></script>
-  <script src="assets/js/movilidad.js?v=20261216_mipunto_visor_v2"></script>
+  <script src="assets/js/movilidad.js?v=20261216_roles_v1"></script>
   <script src="assets/js/agua_potable_data.js?v=20261119_v5_solid_lines"></script>
   <script src="assets/js/agua_potable.js?v=20261216_clean"></script>
   <script src="assets/js/politico_data.js?v=20261113_v2_fixed"></script>
@@ -3633,7 +3637,12 @@
     function renderizarMetricas() {
       const cont = document.getElementById('contenedorMetricas');
       if (!cont || !PIMAGS_DATA.metricas) return;
-      cont.innerHTML = PIMAGS_DATA.metricas.map(m => {
+      const esPub = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
+      const lista = esPub ? PIMAGS_DATA.metricas.filter(m => m.id !== 'obras') : PIMAGS_DATA.metricas;
+      cont.className = esPub
+        ? 'grid grid-cols-1 sm:grid-cols-3 gap-4'
+        : 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4';
+      cont.innerHTML = lista.map(m => {
         let valorDisplay = m.valor;
         if (m.id === 'poblacion' && typeof CENSO_MUNICIPAL !== 'undefined' && CENSO_MUNICIPAL.pobtot) {
           valorDisplay = Number(CENSO_MUNICIPAL.pobtot).toLocaleString('es-MX');
@@ -3959,6 +3968,11 @@
     window.addEventListener('resize', resizeAllLeafletMaps);
 
     function cambiarSeccion(seccionId) {
+      if (typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) {
+        if (['obra', 'agua', 'politico'].includes(seccionId)) {
+          seccionId = 'inicio';
+        }
+      }
       document.querySelectorAll('main > section').forEach(sec => {
         sec.classList.add('hidden');
         sec.classList.remove('seccion-activa');
@@ -4468,10 +4482,12 @@
         visorCapaCalles.addTo(window.mapPimags);
 
         // Inicializar Grupos de Capas
-        // 0. Inicializar Capa de Secciónes Electorales / Territoriales (505 polígonos)
-        inicializarCapaSecciones();
-        if (visorCapas.secciones) {
-          visorCapas.secciones.addTo(window.mapPimags);
+        // 0. Inicializar Capa de Secciones Electorales / Territoriales (solo Presidencia Municipal)
+        if (!(typeof window.esAccesoPublico === 'function' && window.esAccesoPublico())) {
+          inicializarCapaSecciones();
+          if (visorCapas.secciones) {
+            visorCapas.secciones.addTo(window.mapPimags);
+          }
         }
 
         visorCapas.delegaciones = L.layerGroup().addTo(window.mapPimags);
@@ -4499,43 +4515,8 @@
           `);
         });
 
-        // 2. Obras Públicas destacadas y Tramos
-        if (window.OBRAS_DATA && window.OBRAS_DATA.length > 0) {
-          const iconObraVisor = window.crearIconoVisor('obra', '#009FB9', 16);
-          window.OBRAS_DATA.forEach(o => {
-            const gMapUrl = (o.lat && o.lng) ? `https://www.google.com/maps/search/?api=1&query=${o.lat},${o.lng}` : null;
-            const popupObraHtml = `
-              <div class="p-2 space-y-1.5 text-xs font-sans max-w-[240px]">
-                <div class="flex items-center justify-between gap-1">
-                  <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-cyan-100 text-brand-navy">${o.rubro || 'Obra'}</span>
-                  <span class="text-[9px] font-bold px-1 py-0.5 rounded bg-slate-100 text-slate-700">${o.anio}</span>
-                </div>
-                <strong class="text-slate-900 font-bold block leading-tight">${o.nombre || o.clave}</strong>
-                <div class="text-emerald-600 font-extrabold text-[11px]">${o.monto > 0 ? Number(o.monto).toLocaleString('es-MX', { style: 'currency', currency: 'MXN' }) : 'Por determinar'}</div>
-                ${o.distancia ? `<div class="text-[10px] text-amber-700 font-semibold">Longitud: ${o.distancia}</div>` : ''}
-                ${o.colonia ? `<div class="text-[10px] text-slate-500 truncate">${o.colonia}</div>` : ''}
-                ${gMapUrl ? `
-                  <a href="${gMapUrl}" target="_blank" rel="noopener" class="mt-1 w-full py-1 px-2 bg-brand-navy hover:bg-blue-900 text-white font-bold rounded-lg text-[10px] transition flex items-center justify-center gap-1 shadow-sm">
-                    <i data-lucide="external-link" class="w-3 h-3"></i>
-                    <span>Google Maps</span>
-                  </a>
-                ` : ''}
-              </div>
-            `;
-
-            if (o.tipoGeom === 'LineString' && o.linea && o.linea.length > 0) {
-              L.polyline(o.linea, {
-                color: '#009FB9',
-                weight: 4,
-                opacity: 0.85
-              }).addTo(visorCapas.obras).bindPopup(popupObraHtml);
-            } else if (o.lat && o.lng) {
-              L.marker([o.lat, o.lng], {
-                icon: iconObraVisor
-              }).addTo(visorCapas.obras).bindPopup(popupObraHtml);
-            }
-          });
-        }
+        // 2. Obras Públicas destacadas y Tramos (en Acceso Público: solo puntos de obra)
+        poblarCapaObrasVisor();
 
         // 3. Vías Oficiales (La red vial municipal se carga de forma precisa e interactiva)
 
@@ -4581,6 +4562,71 @@
       } catch (e) {
         console.error("Error al cargar mapa visor:", e);
       }
+    }
+
+    function poblarCapaObrasVisor() {
+      if (!visorCapas || !visorCapas.obras || !window.OBRAS_DATA || !window.OBRAS_DATA.length) return;
+      visorCapas.obras.clearLayers();
+      const esPub = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
+      const iconObraVisor = window.crearIconoVisor('obra', '#009FB9', 16);
+
+      window.OBRAS_DATA.forEach(o => {
+        let pLat = o.lat, pLng = o.lng;
+        if ((!pLat || !pLng) && Array.isArray(o.linea) && o.linea.length > 0) {
+          const mid = o.linea[Math.floor(o.linea.length / 2)];
+          if (mid && mid.length >= 2) { pLat = mid[0]; pLng = mid[1]; }
+        }
+
+        if (esPub) {
+          if (pLat && pLng) {
+            L.circleMarker([pLat, pLng], {
+              radius: 5,
+              color: '#0A3B66',
+              weight: 1.5,
+              fillColor: '#009FB9',
+              fillOpacity: 0.9
+            }).addTo(visorCapas.obras).bindPopup(`
+              <div class="p-2 text-xs font-sans">
+                <strong class="text-brand-navy font-bold block">Punto de Obra Pública</strong>
+                <span class="text-[11px] text-slate-600 block">${o.rubro || 'Infraestructura Municipal'}</span>
+              </div>
+            `);
+          }
+          return;
+        }
+
+        const gMapUrl = (pLat && pLng) ? `https://www.google.com/maps/search/?api=1&query=${pLat},${pLng}` : null;
+        const popupObraHtml = `
+          <div class="p-2 space-y-1.5 text-xs font-sans max-w-[240px]">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-cyan-100 text-brand-navy">${o.rubro || 'Obra'}</span>
+              <span class="text-[9px] font-bold px-1 py-0.5 rounded bg-slate-100 text-slate-700">${o.anio}</span>
+            </div>
+            <strong class="text-slate-900 font-bold block leading-tight">${o.nombre || o.clave}</strong>
+            <div class="text-emerald-600 font-extrabold text-[11px]">${o.monto > 0 ? Number(o.monto).toLocaleString('es-MX', { style: 'currency', currency: 'MXN' }) : 'Por determinar'}</div>
+            ${o.distancia ? `<div class="text-[10px] text-amber-700 font-semibold">Longitud: ${o.distancia}</div>` : ''}
+            ${o.colonia ? `<div class="text-[10px] text-slate-500 truncate">${o.colonia}</div>` : ''}
+            ${gMapUrl ? `
+              <a href="${gMapUrl}" target="_blank" rel="noopener" class="mt-1 w-full py-1 px-2 bg-brand-navy hover:bg-blue-900 text-white font-bold rounded-lg text-[10px] transition flex items-center justify-center gap-1 shadow-sm">
+                <i data-lucide="external-link" class="w-3 h-3"></i>
+                <span>Google Maps</span>
+              </a>
+            ` : ''}
+          </div>
+        `;
+
+        if (o.tipoGeom === 'LineString' && o.linea && o.linea.length > 0) {
+          L.polyline(o.linea, {
+            color: '#009FB9',
+            weight: 4,
+            opacity: 0.85
+          }).addTo(visorCapas.obras).bindPopup(popupObraHtml);
+        } else if (pLat && pLng) {
+          L.marker([pLat, pLng], {
+            icon: iconObraVisor
+          }).addTo(visorCapas.obras).bindPopup(popupObraHtml);
+        }
+      });
     }
 
     function activarMiPuntoEnVisor() {
@@ -4633,6 +4679,7 @@
       if (!window.mapPimags) return;
 
       if (nombreCapa === 'secciones') {
+        if (typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) return;
         if (activo) {
           if (!visorCapas.secciones) {
             inicializarCapaSecciones();
@@ -4786,6 +4833,7 @@
 
       // Carga perezosa de la Red de Agua Potable MIAA
       if (nombreCapa === 'agua_potable') {
+        if (typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) return;
         if (activo) {
           if (!visorCapas.agua_potable) {
             visorCapas.agua_potable = L.featureGroup();
@@ -5271,8 +5319,9 @@
         }
       });
 
-      // 0. Secciones Electorales / Territoriales (505 Secciones)
-      if (window.SECCIONES_GEOJSON && Array.isArray(window.SECCIONES_GEOJSON.features)) {
+      // 0. Secciones Electorales / Territoriales (505 Secciones - oculto en Acceso Público)
+      const esPubVisor = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
+      if (!esPubVisor && window.SECCIONES_GEOJSON && Array.isArray(window.SECCIONES_GEOJSON.features)) {
         const isNumOnly = /^\d+$/.test(q);
         for (let i = 0; i < window.SECCIONES_GEOJSON.features.length; i++) {
           const p = window.SECCIONES_GEOJSON.features[i].properties;
@@ -5358,8 +5407,8 @@
         }
       }
 
-      // 3. Obras Públicas
-      if (window.OBRAS_DATA && Array.isArray(window.OBRAS_DATA)) {
+      // 3. Obras Públicas (oculto en buscador de Acceso Público)
+      if (!esPubVisor && window.OBRAS_DATA && Array.isArray(window.OBRAS_DATA)) {
         for (let i = 0; i < window.OBRAS_DATA.length; i++) {
           const o = window.OBRAS_DATA[i];
           if (o.nombre && o.nombre.toLowerCase().includes(q) && o.lat && o.lng) {
@@ -5840,6 +5889,7 @@
 
       const maxMostrar = 120;
       const slice = lista.slice(0, maxMostrar);
+      const esPub = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
       let html = slice.map(c => {
         const pob = Number(c.pobtot) || 0;
         const sinImss = (c.sin_imss !== undefined) ? Number(c.sin_imss) : Math.max(0, pob - (Number(c.pder_imss) || 0));
@@ -5857,19 +5907,22 @@
         if ((c.vph_nodren || 0) > 0) carenciasTags.push(`<span class="px-1.5 py-0.5 rounded bg-orange-50 text-orange-800 border border-orange-200">🚰 Drenaje: ${c.vph_nodren} viv.</span>`);
         if ((c.vph_s_elec || 0) > 0) carenciasTags.push(`<span class="px-1.5 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">⚡ Luz: ${c.vph_s_elec} viv.</span>`);
 
-        return `
-          <tr class="hover:bg-slate-50 transition border-b border-slate-100 text-[11px]">
-            <td class="px-3 py-2.5">
-              <button onclick="abrirFichaColonia('${(c.nombre || '').replace(/'/g, "\\'")}')" class="font-bold text-brand-navy hover:underline text-left cursor-pointer block">${c.nombre}</button>
-              <span class="text-[10px] text-slate-400">${esMun ? c.delegacion + ' &bull; ' : ''}${c.tipo || 'Urbano'}</span>
-            </td>
+        const distColTd = esPub ? '' : `
             <td class="px-3 py-2.5">
               <div class="flex flex-wrap gap-1">
                 ${dls.map(dl => `<span class="px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-800 font-bold text-[10px] border border-indigo-200">D.L. ${dl}</span>`).join('')}
                 ${dfs.map(df => `<span class="px-1.5 py-0.5 rounded bg-cyan-50 text-cyan-800 font-bold text-[10px] border border-cyan-200">D.F. ${df}</span>`).join('')}
               </div>
               ${secsTxt ? `<span class="text-[9px] text-slate-400 block mt-0.5">${secsTxt}</span>` : ''}
+            </td>`;
+
+        return `
+          <tr class="hover:bg-slate-50 transition border-b border-slate-100 text-[11px]">
+            <td class="px-3 py-2.5">
+              <button onclick="abrirFichaColonia('${(c.nombre || '').replace(/'/g, "\\'")}')" class="font-bold text-brand-navy hover:underline text-left cursor-pointer block">${c.nombre}</button>
+              <span class="text-[10px] text-slate-400">${esMun ? c.delegacion + ' &bull; ' : ''}${c.tipo || 'Urbano'}</span>
             </td>
+            ${distColTd}
             <td class="px-3 py-2.5 text-right font-semibold text-slate-700">${formatNum(pob)}</td>
             <td class="px-3 py-2.5 text-right">
               <strong class="text-rose-700 font-extrabold block">${formatNum(sinImss)}</strong>
@@ -5890,8 +5943,8 @@
       if (lista.length > maxMostrar) {
         html += `
           <tr>
-            <td colspan="6" class="px-3 py-2 bg-slate-50 text-center text-[10px] text-slate-500 font-medium">
-              Mostrando las primeras ${maxMostrar} colonias de ${lista.length}. Usa el filtro por Distrito Local o el buscador para consultar colonias específicas.
+            <td colspan="${esPub ? 5 : 6}" class="px-3 py-2 bg-slate-50 text-center text-[10px] text-slate-500 font-medium">
+              Mostrando las primeras ${maxMostrar} colonias de ${lista.length}. ${esPub ? 'Usa el buscador para consultar colonias específicas.' : 'Usa el filtro por Distrito Local o el buscador para consultar colonias específicas.'}
             </td>
           </tr>
         `;
@@ -6125,18 +6178,23 @@
           </div>
 
           <!-- Bloque 3: Desglose Exacto por Distritos y Colonias -->
+          ${(() => {
+            const esPubFicha = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
+            return `
           <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
                 <i data-lucide="map-pinned" class="w-4 h-4 text-indigo-600"></i>
-                <span>Desglose Territorial Exacto: Distritos y Colonias con Carencias</span>
+                <span>${esPubFicha ? 'Desglose Territorial Exacto: Colonias con Carencias' : 'Desglose Territorial Exacto: Distritos y Colonias con Carencias'}</span>
               </h4>
+              ${esPubFicha ? '' : `
               <div class="flex flex-wrap items-center gap-1.5 text-[10px]">
                 ${allDlsDel.map(dl => `<span class="px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-900 font-bold border border-indigo-200">Distrito Local ${dl}</span>`).join('')}
                 ${allDfsDel.map(df => `<span class="px-2 py-0.5 rounded-full bg-cyan-100 text-cyan-900 font-bold border border-cyan-200">Dist. Federal ${df}</span>`).join('')}
-              </div>
+              </div>`}
             </div>
 
+            ${esPubFicha ? '' : `
             <!-- Tabla por Distrito dentro de la Delegación -->
             <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
               <div class="px-3 py-2 bg-slate-100/80 border-b border-slate-200 flex items-center justify-between text-[11px] font-bold text-slate-700">
@@ -6176,9 +6234,9 @@
                   </tbody>
                 </table>
               </div>
-            </div>
+            </div>`}
 
-            <!-- Tabla exacta por Colonia y Distrito -->
+            <!-- Tabla exacta por Colonia -->
             <div class="bg-white rounded-xl border border-slate-200 overflow-hidden space-y-0">
               <div class="p-3 bg-slate-100/70 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                 <div class="text-[11px] font-bold text-slate-800">
@@ -6189,10 +6247,11 @@
                     <option value="sin_servicios" ${colsConCarenciaCount > 0 ? 'selected' : ''}>Solo con carencia de serv. básicos (${colsConCarenciaCount})</option>
                     <option value="todas" ${colsConCarenciaCount === 0 ? 'selected' : ''}>Todas las colonias (Sin IMSS y Serv.) (${colsDeDel.length})</option>
                   </select>
+                  ${esPubFicha ? '' : `
                   <select id="fichaFiltroDist_${scope}" onchange="filtrarColoniasFicha('${scope}', '${escapedRawKey}')" class="px-2 py-1 bg-white border border-slate-300 rounded-lg text-[11px] font-bold text-indigo-800">
                     <option value="todos">Todos los distritos</option>
                     ${distList.map(dl => `<option value="${dl.dl}">Distrito Local ${dl.dl}</option>`).join('')}
-                  </select>
+                  </select>`}
                   <input id="fichaFiltroTxt_${scope}" type="text" oninput="filtrarColoniasFicha('${scope}', '${escapedRawKey}')" placeholder="Buscar colonia..." class="px-2.5 py-1 bg-white border border-slate-300 rounded-lg text-[11px] text-slate-700 w-36" />
                 </div>
               </div>
@@ -6201,7 +6260,7 @@
                   <thead class="bg-slate-50 text-[10px] uppercase font-bold text-slate-500 border-b border-slate-200 sticky top-0 z-10">
                     <tr>
                       <th class="px-3 py-2">Colonia / Localidad</th>
-                      <th class="px-3 py-2">Distrito(s) y Sección</th>
+                      ${esPubFicha ? '' : '<th class="px-3 py-2">Distrito(s) y Sección</th>'}
                       <th class="px-3 py-2 text-right">Población</th>
                       <th class="px-3 py-2 text-right">Sin IMSS</th>
                       <th class="px-3 py-2 text-right">Sin Servicios Básicos</th>
@@ -6214,7 +6273,8 @@
                 </table>
               </div>
             </div>
-          </div>
+          </div>`;
+          })()}
 
           <!-- Bloque 4: Demografía, Empleo y Conectividad -->
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -6335,10 +6395,11 @@
           const countCol = (typeof CENSO_LOCALIDADES !== 'undefined')
             ? CENSO_LOCALIDADES.filter(c => c.delegacion === dn).length
             : 0;
-          const dlBadges = (Array.isArray(d.distritos_l) && d.distritos_l.length > 0)
+          const esPubCards = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
+          const dlBadges = (!esPubCards && Array.isArray(d.distritos_l) && d.distritos_l.length > 0)
             ? `D.L. ${d.distritos_l.join(', ')}`
             : '';
-          const dfBadges = (Array.isArray(d.distritos_f) && d.distritos_f.length > 0)
+          const dfBadges = (!esPubCards && Array.isArray(d.distritos_f) && d.distritos_f.length > 0)
             ? `D.F. ${d.distritos_f.join(', ')}`
             : '';
 
@@ -6681,7 +6742,7 @@
             </td>
             <td class="px-4 py-3 text-slate-600 font-medium">
               <div>${item.delegacion}</div>
-              ${item.distrito_l ? `<div class="text-[10px] text-indigo-700 font-bold">D.L. ${(Array.isArray(item.distritos_l) && item.distritos_l.length ? item.distritos_l.join(', ') : item.distrito_l)}${item.distrito_f ? ' &bull; D.F. ' + item.distrito_f : ''}</div>` : ''}
+              ${(!(typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) && item.distrito_l) ? `<div class="text-[10px] text-indigo-700 font-bold">D.L. ${(Array.isArray(item.distritos_l) && item.distritos_l.length ? item.distritos_l.join(', ') : item.distrito_l)}${item.distrito_f ? ' &bull; D.F. ' + item.distrito_f : ''}</div>` : ''}
             </td>
             <td class="px-3 py-3 text-center">
               <span class="inline-block px-2 py-0.5 rounded-full text-[10px] font-bold ${esUrbano ? 'bg-cyan-50 text-cyan-700 border border-cyan-200' : 'bg-emerald-50 text-emerald-700 border border-emerald-200'}">
@@ -6778,7 +6839,10 @@
       const dfsCol = (Array.isArray(col.distritos_f) && col.distritos_f.length > 0) ? col.distritos_f.join(', ') : (col.distrito_f || '');
       const secsCol = (Array.isArray(col.secciones) && col.secciones.length > 0) ? col.secciones.join(', ') : '';
       if (elDel) {
-        elDel.textContent = `Delegación: ${col.delegacion}${dlsCol ? ' • D.L. ' + dlsCol : ''}${dfsCol ? ' • D.F. ' + dfsCol : ''}${secsCol ? ' (Sec. ' + secsCol + ')' : ''}`;
+        const esPubMod = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
+        elDel.textContent = esPubMod
+          ? `Delegación: ${col.delegacion}`
+          : `Delegación: ${col.delegacion}${dlsCol ? ' • D.L. ' + dlsCol : ''}${dfsCol ? ' • D.F. ' + dfsCol : ''}${secsCol ? ' (Sec. ' + secsCol + ')' : ''}`;
       }
       if (elTipo) {
         elTipo.textContent = col.tipo || 'Urbano';
@@ -7003,8 +7067,11 @@
         return;
       }
 
+      const esPubCsv = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
       const headers = [
-        "Colonia_Localidad", "Delegacion", "Distrito_Local", "Distritos_Locales", "Distrito_Federal", "Secciones_Electorales", "Tipo_Territorio",
+        "Colonia_Localidad", "Delegacion",
+        ...(esPubCsv ? [] : ["Distrito_Local", "Distritos_Locales", "Distrito_Federal", "Secciones_Electorales"]),
+        "Tipo_Territorio",
         "Población_Total", "Mujeres", "Hombres",
         "Pob_0a14", "Pob_15a64", "Pob_65mas",
         "PEA", "Población_Ocupada", "Población_Desocupada",
@@ -7016,10 +7083,12 @@
       const rows = items.map(c => [
         `"${(c.nombre || '').replace(/"/g, '""')}"`,
         `"${(c.delegacion || '').replace(/"/g, '""')}"`,
-        c.distrito_l || '',
-        `"${Array.isArray(c.distritos_l) ? c.distritos_l.join(';') : (c.distrito_l || '')}"`,
-        c.distrito_f || '',
-        `"${Array.isArray(c.secciones) ? c.secciones.join(';') : ''}"`,
+        ...(esPubCsv ? [] : [
+          c.distrito_l || '',
+          `"${Array.isArray(c.distritos_l) ? c.distritos_l.join(';') : (c.distrito_l || '')}"`,
+          c.distrito_f || '',
+          `"${Array.isArray(c.secciones) ? c.secciones.join(';') : ''}"`
+        ]),
         `"${(c.tipo || 'Urbano').replace(/"/g, '""')}"`,
         c.pobtot || 0,
         c.pobfem || 0,
@@ -7073,7 +7142,9 @@
       const q = query.toLowerCase();
       const resultados = [];
 
+      const esPub = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
       PIMAGS_DATA.accesosRapidos.forEach(a => {
+        if (esPub && ['obra', 'agua', 'politico'].includes(a.id)) return;
         if (a.titulo.toLowerCase().includes(q) || a.descripcion.toLowerCase().includes(q)) {
           resultados.push({ tipo: 'Módulo', titulo: a.titulo, id: a.id });
         }
@@ -7186,17 +7257,25 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
     }
 
     // =======================================================
-    // CONTROL DE ACCESO INSTITUCIONAL PIMAGS (LECTOR Y EDITOR)
+    // CONTROL DE ACCESO INSTITUCIONAL PIMAGS (PRESIDENCIA Y PÚBLICO)
     // =======================================================
     const AUTH_KEYS = {
-      READER: ['PIMAGS2026', 'LECTOR2026', 'IMPLAN2026', 'AGS2026', 'DIRECCION2026'],
-      EDITOR: ['ADMIN_RICARDO2026', 'RICARDO2026', 'IMPLAN_MASTER_2026', 'EDITOR2026']
+      PRESIDENTE: ['SANMARCOS2027'],
+      PUBLICO: ['IMPLAN2026']
     };
 
     let sesionUsuarioActual = {
       autenticado: false,
-      rol: null, // 'reader' | 'editor'
+      rol: null, // 'presidente' | 'publico'
       nombre: ''
+    };
+
+    window.esAccesoPublico = function() {
+      return sesionUsuarioActual.rol === 'publico';
+    };
+
+    window.esAccesoPresidente = function() {
+      return sesionUsuarioActual.rol === 'presidente';
     };
 
     function verificarSesionPimags() {
@@ -7227,29 +7306,24 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
         console.warn('localStorage no disponible en este entorno:', e);
       }
 
-      if (savedRole && (savedRole === 'reader' || savedRole === 'editor')) {
+      if (savedRole === 'presidente' || savedRole === 'publico') {
         sesionUsuarioActual = {
           autenticado: true,
           rol: savedRole,
-          nombre: savedUser || (savedRole === 'editor' ? 'Ricardo (Editor)' : 'Modo Lectura')
+          nombre: savedUser || (savedRole === 'presidente' ? 'Presidencia Municipal' : 'Acceso Público')
         };
         ocultarModalAuth();
         aplicarSesionEnUI();
         return;
       }
 
-      // 3. Por defecto conceder acceso inmediato en Modo Lectura Oficial (sin bloquear interfaz)
-      sesionUsuarioActual = {
-        autenticado: true,
-        rol: 'reader',
-        nombre: 'Modo Lectura'
-      };
+      // 3. Limpiar sesiones legadas y mostrar pantalla de ingreso con logo 25 Aniversario
       try {
-        localStorage.setItem('pimags_session_role', 'reader');
-        localStorage.setItem('pimags_session_user', 'Modo Lectura');
+        localStorage.removeItem('pimags_session_role');
+        localStorage.removeItem('pimags_session_user');
       } catch (e) {}
-      ocultarModalAuth();
-      aplicarSesionEnUI();
+      sesionUsuarioActual = { autenticado: false, rol: null, nombre: '' };
+      mostrarModalAuth();
     }
 
     function mostrarModalAuth() {
@@ -7292,7 +7366,7 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
       if (!success) {
         if (errBox) {
           errBox.classList.remove('hidden');
-          errTxt.textContent = 'Clave incorrecta. Verifica tu clave de Lector o Editor.';
+          errTxt.textContent = 'Clave incorrecta. Verifica tu clave de acceso.';
         }
         inp.classList.add('ring-2', 'ring-pink-500');
         setTimeout(() => inp.classList.remove('ring-2', 'ring-pink-500'), 1500);
@@ -7305,12 +7379,12 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
       let rolEncontrado = null;
       let nombreUsuario = '';
 
-      if (AUTH_KEYS.EDITOR.map(x => x.toUpperCase()).includes(k)) {
-        rolEncontrado = 'editor';
-        nombreUsuario = 'Ricardo (Editor)';
-      } else if (AUTH_KEYS.READER.map(x => x.toUpperCase()).includes(k)) {
-        rolEncontrado = 'reader';
-        nombreUsuario = 'Modo Lectura';
+      if (AUTH_KEYS.PRESIDENTE.map(x => x.toUpperCase()).includes(k)) {
+        rolEncontrado = 'presidente';
+        nombreUsuario = 'Presidencia Municipal';
+      } else if (AUTH_KEYS.PUBLICO.map(x => x.toUpperCase()).includes(k)) {
+        rolEncontrado = 'publico';
+        nombreUsuario = 'Acceso Público';
       }
 
       if (rolEncontrado) {
@@ -7320,8 +7394,10 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
           nombre: nombreUsuario
         };
         if (persist) {
-          localStorage.setItem('pimags_session_role', rolEncontrado);
-          localStorage.setItem('pimags_session_user', nombreUsuario);
+          try {
+            localStorage.setItem('pimags_session_role', rolEncontrado);
+            localStorage.setItem('pimags_session_user', nombreUsuario);
+          } catch (e) {}
         }
         ocultarModalAuth();
         aplicarSesionEnUI();
@@ -7331,31 +7407,79 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
     }
 
     function aplicarSesionEnUI() {
-      const pillDesk = document.getElementById('authBadgePill');
-      const contDesk = document.getElementById('authPerfilBadgeDesktop');
-      const pillMob = document.getElementById('authBadgePillMobile');
-      const contMob = document.getElementById('authPerfilBadgeMobile');
+      const esPub = sesionUsuarioActual.rol === 'publico';
+      window.PIMAGS_ROL = sesionUsuarioActual.rol || null;
 
-      const isEditor = sesionUsuarioActual.rol === 'editor';
-      const badgeHtml = isEditor
-        ? `<span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span><span class="text-amber-300 font-bold">⚡ Editor: ${sesionUsuarioActual.nombre}</span>`
-        : `<span class="w-2 h-2 rounded-full bg-cyan-400"></span><span class="text-cyan-200 font-semibold">👤 Modo Lectura</span>`;
+      // 1. Mostrar/ocultar pestañas restringidas en navegación escritorio, móvil y pie de página
+      ['obra', 'agua', 'politico'].forEach(sec => {
+        document.querySelectorAll(`.nav-item[data-target="${sec}"]`).forEach(btn => {
+          btn.classList.toggle('hidden', esPub);
+        });
+      });
+      ['mobBtnObra', 'mobBtnAgua', 'mobBtnPolitico', 'footerLinkObra', 'bannerAguaInicio', 'bannerPoliticoInicio'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.toggle('hidden', esPub);
+      });
 
-      const badgeClasses = isEditor
-        ? 'bg-amber-500/20 text-amber-200 border border-amber-500/30'
-        : 'bg-cyan-500/20 text-cyan-200 border border-cyan-500/30';
-
-      if (pillDesk) {
-        pillDesk.className = `px-2.5 py-1 rounded-full text-[11px] font-bold flex items-center gap-1.5 shadow-sm ${badgeClasses}`;
-        pillDesk.innerHTML = badgeHtml;
+      // 2. Capas del Visor IDEAgs: ocultar Secciones y Red Agua Potable en Acceso Público
+      ['labelCapaSecciones', 'visorSeparadorAgua', 'labelCapaAguaVisor'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.toggle('hidden', esPub);
+      });
+      const descObras = document.getElementById('labelCapaObrasDesc');
+      if (descObras) {
+        descObras.textContent = esPub ? 'Solo puntos georreferenciados' : '378 obras georreferenciadas';
       }
-      if (contDesk) contDesk.classList.remove('hidden');
 
-      if (pillMob) {
-        pillMob.className = `px-2 py-0.5 rounded-lg text-xs font-bold flex items-center gap-1.5 ${badgeClasses}`;
-        pillMob.innerHTML = badgeHtml;
+      const footerRol = document.getElementById('footerRolLabel');
+      if (footerRol) {
+        footerRol.textContent = esPub ? 'Perfil: Acceso Público' : 'Perfil: Presidencia Municipal';
       }
-      if (contMob) contMob.classList.remove('hidden');
+
+      // 3. Actualizar capas activas si el Visor IDEAgs ya estaba inicializado
+      if (window.mapPimags && typeof visorCapas !== 'undefined') {
+        if (esPub) {
+          if (visorCapas.secciones && window.mapPimags.hasLayer(visorCapas.secciones)) {
+            window.mapPimags.removeLayer(visorCapas.secciones);
+          }
+          const chkSec = document.getElementById('chkCapaSecciones');
+          if (chkSec) chkSec.checked = false;
+
+          if (visorCapas.agua_potable && window.mapPimags.hasLayer(visorCapas.agua_potable)) {
+            window.mapPimags.removeLayer(visorCapas.agua_potable);
+          }
+          const chkAgua = document.getElementById('chkCapaAguaVisor');
+          if (chkAgua) chkAgua.checked = false;
+        } else {
+          if (!visorCapas.secciones && typeof inicializarCapaSecciones === 'function') {
+            inicializarCapaSecciones();
+          }
+          const chkSec = document.getElementById('chkCapaSecciones');
+          if (visorCapas.secciones && !window.mapPimags.hasLayer(visorCapas.secciones)) {
+            window.mapPimags.addLayer(visorCapas.secciones);
+          }
+          if (chkSec) chkSec.checked = true;
+        }
+        if (typeof poblarCapaObrasVisor === 'function') {
+          poblarCapaObrasVisor();
+        }
+      }
+
+      // 4. Redirigir a Inicio si el usuario estaba viendo una sección restringida
+      if (esPub) {
+        const activa = document.querySelector('main > section.seccion-activa');
+        if (activa && ['sec-obra', 'sec-agua', 'sec-politico'].includes(activa.id)) {
+          cambiarSeccion('inicio');
+        }
+      }
+
+      // 5. Re-renderizar módulos dependientes del rol
+      try { renderizarMetricas(); } catch (e) {}
+      try { if (typeof censoFiltroDelegacion !== 'undefined') renderizarFichasDelegacion(censoFiltroDelegacion); } catch (e) {}
+      try { if (typeof renderizarTablaCensal === 'function') renderizarTablaCensal(); } catch (e) {}
+      if (window.MovilidadApp && typeof window.MovilidadApp.limpiarMiPuntoVisor === 'function') {
+        try { window.MovilidadApp.limpiarMiPuntoVisor(); } catch (e) {}
+      }
 
       if (window.lucide) lucide.createIcons();
     }

@@ -1866,7 +1866,8 @@ window.MovilidadApp = {
         if (delegacion) break;
       }
     }
-    if (window.SECCIONES_GEOJSON && Array.isArray(window.SECCIONES_GEOJSON.features)) {
+    const esPubVis = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
+    if (!esPubVis && window.SECCIONES_GEOJSON && Array.isArray(window.SECCIONES_GEOJSON.features)) {
       for (const ft of window.SECCIONES_GEOJSON.features) {
         const g = ft.geometry;
         if (!g) continue;
@@ -1899,9 +1900,10 @@ window.MovilidadApp = {
       }
     }
 
-    // 2. Obra Pública más cercana
+    // 2. Obra Pública más cercana (solo Presidencia Municipal)
+    const esPubMiPunto = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
     let obra = null, obraCoords = null, minObSq = Infinity;
-    const obras = window.OBRAS_DATA || [];
+    const obras = (!esPubMiPunto && window.OBRAS_DATA) ? window.OBRAS_DATA : [];
     for (let i = 0; i < obras.length; i++) {
       const o = obras[i];
       let olat = o.lat, olng = o.lng;
@@ -1940,9 +1942,9 @@ window.MovilidadApp = {
       if (dSq < minViSq) { minViSq = dSq; vialidad = v; }
     }
 
-    // 5. Tramo de Red de Agua Potable más cercano (top candidatos por vértice rápido, luego distancia exacta a segmento)
+    // 5. Tramo de Red de Agua Potable más cercano (solo Presidencia Municipal)
     let tuberia = null, tuberiaPt = null, minTubDist = Infinity;
-    const tubos = window.AGUA_POTABLE_TUBERIAS || [];
+    const tubos = (!esPubMiPunto && window.AGUA_POTABLE_TUBERIAS) ? window.AGUA_POTABLE_TUBERIAS : [];
     if (tubos.length > 0) {
       const cands = [];
       for (let i = 0; i < tubos.length; i++) {
@@ -2272,7 +2274,7 @@ window.MovilidadApp = {
           ${filaSimple('bg-lime-50', 'border-lime-200', 'text-lime-800', '🌳 Parque o Jardín (SSP)', parqueRes.parque ? parqueRes.parque.nombre : 'N/D', parqueRes.parque ? `${parqueRes.parque.colonia || ''}${parqueRes.parque.superficie_m2 ? ' · ' + Number(parqueRes.parque.superficie_m2).toLocaleString('es-MX') + ' m²' : ''}` : '', pFmt, visorUrlParque, 'text-lime-700')}
 
           <!-- Infraestructura, Obra y Equipamiento -->
-          <div class="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 pt-1">Obra, Equipamiento y Agua</div>
+          <div class="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 pt-1">${(typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) ? 'Equipamiento Cercano' : 'Obra, Equipamiento y Agua'}</div>
           ${entorno.obra.item ? filaSimple('bg-cyan-50/80', 'border-cyan-200', 'text-cyan-900', '🏗️ Obra Pública cercana', entorno.obra.item.nombre || entorno.obra.item.clave || 'Obra Municipal', `${entorno.obra.item.rubro || 'Obra'} (${entorno.obra.item.anio || ''})`, obFmt, visorUrlObra, 'text-cyan-700') : ''}
           ${entorno.salud.item ? filaSimple('bg-pink-50/80', 'border-pink-200', 'text-pink-800', '🏥 Salud más cercano', entorno.salud.item.nombre || entorno.salud.item.n || 'Unidad Médica', entorno.salud.item.categoria || entorno.salud.item.c || '', saFmt, visorUrlSalud, 'text-pink-700') : ''}
           ${entorno.educacion.item ? filaSimple('bg-blue-50/80', 'border-blue-200', 'text-blue-900', '🎓 Educación / Cultura', entorno.educacion.item.nombre || entorno.educacion.item.n || 'Plantel', entorno.educacion.item.categoria || entorno.educacion.item.c || '', edFmt, visorUrlEdu, 'text-blue-800') : ''}
