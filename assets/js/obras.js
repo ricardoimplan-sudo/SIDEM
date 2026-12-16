@@ -113,14 +113,62 @@ window.ObrasApp = {
   },
 
   poblarSelectores() {
+    const items = window.OBRAS_DATA || [];
+    const pasaOtrosFiltros = (item, ignorar) => {
+      if (ignorar !== 'anio' && this.filtros.anio !== 'todos' && item.anio.toString() !== this.filtros.anio.toString()) return false;
+      if (ignorar !== 'rubro' && this.filtros.rubro !== 'todos' && item.rubro !== this.filtros.rubro) return false;
+      if (ignorar !== 'tipoGeom' && this.filtros.tipoGeom !== 'todos' && item.tipoGeom !== this.filtros.tipoGeom) return false;
+      if (ignorar !== 'monto') {
+        if (this.filtros.monto === 'con_monto' && (!item.monto || item.monto <= 0)) return false;
+        if (this.filtros.monto === 'sin_monto' && item.monto > 0) return false;
+        if (this.filtros.monto === 'mayor_1m' && item.monto < 1000000) return false;
+        if (this.filtros.monto === 'mayor_5m' && item.monto < 5000000) return false;
+        if (this.filtros.monto === 'mayor_10m' && item.monto < 10000000) return false;
+      }
+      if (ignorar !== 'texto' && this.filtros.texto) {
+        const fullTxt = `${item.nombre} ${item.clave} ${item.colonia} ${item.calle} ${item.rubro} ${item.anio}`.toLowerCase();
+        if (!fullTxt.includes(this.filtros.texto)) return false;
+      }
+      return true;
+    };
+
     const selRubro = document.getElementById('obraFiltroRubro');
     if (selRubro) {
-      const rubros = window.OBRAS_METRICAS.porRubro || [];
-      let html = '<option value="todos">Todos los Rubros (6 sectores)</option>';
+      const rubros = (window.OBRAS_METRICAS && window.OBRAS_METRICAS.porRubro) || [];
+      const conteos = {};
+      let totalBase = 0;
+      items.forEach(item => {
+        if (pasaOtrosFiltros(item, 'rubro')) {
+          totalBase++;
+          conteos[item.rubro] = (conteos[item.rubro] || 0) + 1;
+        }
+      });
+      const valActual = this.filtros.rubro || 'todos';
+      let html = `<option value="todos">Todos los Rubros (${totalBase} obras)</option>`;
       rubros.forEach(r => {
-        html += `<option value="${r.nombre}">${r.nombre} (${r.total} obras)</option>`;
+        const n = conteos[r.nombre] || 0;
+        html += `<option value="${r.nombre}">${r.nombre} (${n} obras)</option>`;
       });
       selRubro.innerHTML = html;
+      selRubro.value = valActual;
+    }
+
+    const selTipo = document.getElementById('obraFiltroTipo');
+    if (selTipo) {
+      let pts = 0, tramos = 0;
+      items.forEach(item => {
+        if (pasaOtrosFiltros(item, 'tipoGeom')) {
+          if (item.tipoGeom === 'LineString') tramos++;
+          else pts++;
+        }
+      });
+      const valTipo = this.filtros.tipoGeom || 'todos';
+      selTipo.innerHTML = `
+        <option value="todos">Todos los Tipos de Trazo (${pts + tramos})</option>
+        <option value="Point">Puntos Georreferenciados (${pts})</option>
+        <option value="LineString">Tramos Viales / Líneas (${tramos})</option>
+      `;
+      selTipo.value = valTipo;
     }
 
     // Actualizar conteos dinámicos en las pestañas de años
@@ -639,6 +687,8 @@ window.ObrasApp = {
     const btnSig = document.getElementById('obraBtnPaginacionSig');
 
     if (!tbody) return;
+
+    this.poblarSelectores();
 
     const total = this.itemsFiltrados.length;
     this.paginacion.totalPaginas = Math.ceil(total / this.paginacion.porPagina) || 1;
