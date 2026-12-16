@@ -173,7 +173,7 @@
         </a>
 
         <!-- Buscador Global en Header con Fondo Translúcido -->
-        <div class="hidden xl:flex items-center w-36 2xl:w-56 mx-1 2xl:mx-3 shrink-0">
+        <div class="hidden xl:flex items-center w-32 2xl:w-48 mx-1 2xl:mx-2 shrink-0">
           <div class="relative w-full">
             <div class="absolute inset-y-0 left-0 pl-2.5 flex items-center pointer-events-none text-slate-300">
               <i data-lucide="search" class="w-3.5 h-3.5"></i>
@@ -190,7 +190,7 @@
         </div>
 
         <!-- Navegación Horizontal de Escritorio con Alto Contraste -->
-        <nav class="hidden lg:flex items-center gap-1.5 xl:gap-2.5 2xl:gap-3.5 text-[11px] xl:text-xs font-medium text-slate-200">
+        <nav class="hidden lg:flex items-center gap-1.5 xl:gap-2 2xl:gap-3 text-[11px] xl:text-xs font-medium text-slate-200">
           <button onclick="cambiarSeccion('inicio')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1 whitespace-nowrap active-nav-link" data-target="inicio">
             <i data-lucide="home" class="w-3.5 h-3.5 text-amber-300 shrink-0"></i>
             <span>Inicio</span>
@@ -234,6 +234,11 @@
             <i data-lucide="mail" class="w-3.5 h-3.5 text-pink-100 shrink-0"></i>
             <span>Solicitudes</span>
           </button>
+
+          <button onclick="cerrarSesionPimags()" id="btnHeaderSalir" title="Salir del sistema / Cambiar acceso" class="px-2.5 py-1.5 bg-white/10 hover:bg-white/20 border border-white/25 text-slate-100 hover:text-white rounded-xl text-[11px] xl:text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap cursor-pointer shrink-0">
+            <i data-lucide="log-out" class="w-3.5 h-3.5 text-cyan-300 shrink-0"></i>
+            <span>Salir del sistema</span>
+          </button>
         </nav>
 
         <!-- Botón Menú Móvil -->
@@ -267,6 +272,7 @@
         <button onclick="cambiarSeccion('visor')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="map" class="w-4 h-4 text-teal-300"></i><span>Visor IDEAgs</span></button>
         <button onclick="cambiarSeccion('infografias')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="bar-chart-3" class="w-4 h-4 text-rose-400"></i><span>Infografías</span></button>
         <button onclick="cambiarSeccion('solicitudes')" class="col-span-2 text-left px-3 py-2.5 rounded-lg bg-brand-magenta text-white font-bold flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-pink-100"></i><span>Solicitudes</span></button>
+        <button id="mobBtnSalir" onclick="cerrarSesionPimags()" class="col-span-2 text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 text-slate-100 font-semibold flex items-center gap-2"><i data-lucide="log-out" class="w-4 h-4 text-cyan-300"></i><span>Salir del sistema</span></button>
       </div>
     </div>
   </header>
@@ -7489,6 +7495,8 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
       if (contDesk) contDesk.classList.add('hidden');
       const contMob = document.getElementById('authPerfilBadgeMobile');
       if (contMob) contMob.classList.add('hidden');
+      const mobMenu = document.getElementById('mobileMenu');
+      if (mobMenu) mobMenu.classList.add('hidden');
 
       mostrarModalAuth();
     }
