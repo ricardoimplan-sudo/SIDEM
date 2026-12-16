@@ -418,7 +418,7 @@
                 </div>
 
                 <!-- HUD Flotante: Leyenda rápida -->
-                <div class="absolute bottom-3 right-3 z-[400] bg-slate-900/90 backdrop-blur-md text-slate-200 px-3 py-1.5 rounded-xl shadow-xl border border-white/20 text-[11px] hidden sm:flex items-center gap-3">
+                <div class="hidden sm:flex items-center gap-3 absolute top-3 right-3 z-[400] bg-slate-900/90 backdrop-blur-md text-slate-200 px-3 py-1.5 rounded-xl shadow-xl border border-white/20 text-[11px]">
                   <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#E11482]"></span> Delegaciones</span>
                   <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#009FB9]"></span> Hitos Urbanos</span>
                 </div>
@@ -1856,7 +1856,7 @@
           <div id="mapaPimags" class="w-full h-full z-10"></div>
 
           <!-- Panel Lateral Flotante de Capas (Collapsible) -->
-          <div id="panelCapasVisor" class="absolute top-4 left-4 z-[400] bg-white/95 backdrop-blur-md rounded-2xl shadow-2xl border border-slate-200 w-72 max-h-[85%] overflow-y-auto p-4 transition-all duration-300">
+          <div id="panelCapasVisor" class="absolute top-4 left-4 z-[400] bg-white/95 backdrop-blur-md rounded-2xl shadow-2xl border border-slate-200 w-64 sm:w-72 max-h-[calc(100%-5.5rem)] overflow-y-auto p-4 transition-all duration-300">
             <div class="flex items-center justify-between pb-3 border-b border-slate-100">
               <h4 class="text-xs font-bold text-slate-900 uppercase tracking-wider flex items-center gap-2">
                 <i data-lucide="layers" class="w-4 h-4 text-brand-navy"></i>
@@ -2830,7 +2830,7 @@
           <div id="mapaPolitico" class="w-full h-full"></div>
           
           <!-- Leyenda Flotante -->
-          <div class="absolute bottom-4 right-4 z-[400] bg-slate-900/90 backdrop-blur-md text-white p-3.5 rounded-xl border border-white/20 text-xs space-y-2 shadow-2xl max-w-xs">
+          <div class="absolute top-4 right-4 z-[400] bg-slate-900/90 backdrop-blur-md text-white p-3.5 rounded-xl border border-white/20 text-xs space-y-2 shadow-2xl max-w-xs">
             <span class="font-bold text-[11px] uppercase tracking-wider text-slate-300 block">Simbología Territorial</span>
             <div class="space-y-1.5 text-[11px]">
               <div class="flex items-center gap-2">
@@ -3630,9 +3630,11 @@
       const cont = document.getElementById('contenedorMetricas');
       if (!cont || !PIMAGS_DATA.metricas) return;
       const esPub = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
-      const lista = esPub ? PIMAGS_DATA.metricas.filter(m => m.id !== 'obras') : PIMAGS_DATA.metricas;
+      const lista = esPub
+        ? PIMAGS_DATA.metricas.filter(m => m.id !== 'obras' && m.id !== 'viviendas')
+        : PIMAGS_DATA.metricas;
       cont.className = esPub
-        ? 'grid grid-cols-1 sm:grid-cols-3 gap-4'
+        ? 'grid grid-cols-1 sm:grid-cols-2 gap-4'
         : 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4';
       cont.innerHTML = lista.map(m => {
         let valorDisplay = m.valor;
@@ -4446,9 +4448,11 @@
 
       try {
         window.mapPimags = L.map('mapaPimags', {
-          zoomControl: true,
+          zoomControl: false,
           scrollWheelZoom: true
         }).setView([21.8853, -102.2916], 12);
+
+        L.control.zoom({ position: 'topright' }).addTo(window.mapPimags);
 
         // Capas Base Oficiales (Google Maps actualizado)
         visorCapaCalles = L.tileLayer('https://mt1.google.com/vt/lyrs=m&x={x}&y={y}&z={z}', {
@@ -4561,6 +4565,34 @@
       visorCapas.obras.clearLayers();
       const esPub = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
       const iconObraVisor = window.crearIconoVisor('obra', '#009FB9', 16);
+      const iconPuntoObraPub = L.divIcon({
+        className: 'pimags-obra-dot',
+        html: '<span style="display:block;width:12px;height:12px;border-radius:9999px;background:#009FB9;border:1.5px solid #0A3B66;box-shadow:0 1px 3px rgba(0,0,0,0.35);"></span>',
+        iconSize: [12, 12],
+        iconAnchor: [6, 6]
+      });
+
+      const puntosGroup = (typeof L.markerClusterGroup === 'function')
+        ? L.markerClusterGroup({
+            maxClusterRadius: 42,
+            disableClusteringAtZoom: 16,
+            spiderfyOnMaxZoom: true,
+            showCoverageOnHover: false,
+            zoomToBoundsOnClick: true,
+            iconCreateFunction: (cluster) => {
+              const count = cluster.getChildCount();
+              const size = count > 40 ? 40 : (count > 12 ? 34 : 28);
+              const bg = count > 40 ? 'bg-cyan-600' : 'bg-[#0A3B66]';
+              return L.divIcon({
+                html: `<div class="${bg} text-white w-full h-full rounded-full flex items-center justify-center font-bold text-[11px] shadow-md border-2 border-white ring-1 ring-black/15">${count}</div>`,
+                className: 'custom-cluster-icon',
+                iconSize: L.point(size, size)
+              });
+            }
+          })
+        : L.layerGroup();
+
+      const lineasGroup = L.layerGroup();
 
       window.OBRAS_DATA.forEach(o => {
         let pLat = o.lat, pLng = o.lng;
@@ -4571,13 +4603,9 @@
 
         if (esPub) {
           if (pLat && pLng) {
-            L.circleMarker([pLat, pLng], {
-              radius: 5,
-              color: '#0A3B66',
-              weight: 1.5,
-              fillColor: '#009FB9',
-              fillOpacity: 0.9
-            }).addTo(visorCapas.obras).bindPopup(`
+            L.marker([pLat, pLng], {
+              icon: iconPuntoObraPub
+            }).addTo(puntosGroup).bindPopup(`
               <div class="p-2 text-xs font-sans">
                 <strong class="text-brand-navy font-bold block">Punto de Obra Pública</strong>
                 <span class="text-[11px] text-slate-600 block">${o.rubro || 'Infraestructura Municipal'}</span>
@@ -4612,13 +4640,16 @@
             color: '#009FB9',
             weight: 4,
             opacity: 0.85
-          }).addTo(visorCapas.obras).bindPopup(popupObraHtml);
+          }).addTo(lineasGroup).bindPopup(popupObraHtml);
         } else if (pLat && pLng) {
           L.marker([pLat, pLng], {
             icon: iconObraVisor
-          }).addTo(visorCapas.obras).bindPopup(popupObraHtml);
+          }).addTo(puntosGroup).bindPopup(popupObraHtml);
         }
       });
+
+      if (!esPub) lineasGroup.addTo(visorCapas.obras);
+      puntosGroup.addTo(visorCapas.obras);
     }
 
     function activarMiPuntoEnVisor() {
@@ -6327,6 +6358,7 @@
     function renderizarFichasDelegacion(delKey) {
       const cont = document.getElementById('contenedorFichasDelegacion');
       if (!cont || typeof CENSO_DELEGACIONES === 'undefined') return;
+      const esPub = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
 
       const delegacionesNombres = Object.keys(CENSO_DELEGACIONES);
       const pillsHtml = `
@@ -6467,7 +6499,7 @@
           ${pillsHtml}
           <div class="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200/80 text-[11px] text-slate-600">
             <span><strong class="text-brand-navy">Cuadre Poblacional (INEGI 2020):</strong> 16 Delegaciones (677 col.) = <strong class="text-slate-900">945,400 hab. (99.62%)</strong> + <strong class="text-slate-800">3,590 hab. (0.38%)</strong> en localidades rurales dispersas sin polígono = <strong class="text-brand-navy">948,990 hab.</strong> total municipal.</span>
-            <span><strong class="text-emerald-800">Viviendas Part. Habitadas:</strong> <strong class="text-slate-900">265,180 viv.</strong> (100% cuadradas en las 16 delegaciones)</span>
+            ${esPub ? '' : '<span><strong class="text-emerald-800">Viviendas Part. Habitadas:</strong> <strong class="text-slate-900">265,180 viv.</strong> (100% cuadradas en las 16 delegaciones)</span>'}
           </div>
           <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-3.5">
             ${cardsHtml}
