@@ -1,7 +1,7 @@
 /**
  * PIMAgs 2026 - Módulo de Diagnóstico y Renovación de Red de Agua Potable
  * Municipio de Aguascalientes - MIAA / IMPLAN / CCAPAMA
- * Tablero de Control y Priorización Territorial para Cabildo y Tomadores de Decisiones
+ * Tablero de Control y Priorización Territorial
  * Cobertura Completa: 37,382 Tramos con Calles Oficiales, Colonias y Mapa de Calor de Fugas
  */
 
@@ -386,7 +386,7 @@ window.AguaPotableApp = {
           </div>
         </div>
 
-        <!-- Incidencia de Fugas y Correlación de Desgaste (Para Cabildo) -->
+        <!-- Incidencia de Fugas y Correlación de Desgaste -->
         <div class="p-2.5 rounded-xl bg-slate-900 text-white space-y-1.5 border border-slate-800">
           <div class="flex items-center justify-between border-b border-white/10 pb-1.5">
             <span class="text-[10px] uppercase font-bold text-rose-300 flex items-center gap-1">

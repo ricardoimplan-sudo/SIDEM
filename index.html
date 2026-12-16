@@ -1811,7 +1811,7 @@
         <!-- Barra Superior de Herramientas del Geovisor -->
         <div class="p-4 bg-slate-900 text-white flex flex-wrap items-center justify-between gap-3 border-b border-white/10">
           <div class="flex items-center gap-2">
-            <button id="btnMiPuntoVisor" onclick="activarMiPuntoEnVisor()" title="Colocar mi punto en el mapa para saber qué transporte queda más cerca" class="text-xs font-bold flex items-center gap-1.5 text-cyan-400 hover:text-white bg-slate-800 hover:bg-slate-700/80 px-2.5 py-1.5 rounded-xl border border-slate-700 transition cursor-pointer shadow-sm">
+            <button id="btnMiPuntoVisor" onclick="activarMiPuntoEnVisor()" title="Colocar mi punto en el mapa para consultar qué queda más cerca (contenedores, parques, obras, equipamiento, transporte y red de agua)" class="text-xs font-bold flex items-center gap-1.5 text-cyan-400 hover:text-white bg-slate-800 hover:bg-slate-700/80 px-2.5 py-1.5 rounded-xl border border-slate-700 transition cursor-pointer shadow-sm">
               <i data-lucide="map-pin" class="w-4 h-4 text-cyan-400"></i>
               <span>MI PUNTO</span>
             </button>
@@ -2520,7 +2520,7 @@
         </div>
       </div>
 
-      <!-- Barra de Control del Mapa de Calor de Incidencia de Fugas (Para Cabildo y Tomadores de Decisiones) -->
+      <!-- Barra de Control del Mapa de Calor de Incidencia de Fugas -->
       <div class="p-4 rounded-2xl bg-gradient-to-r from-slate-900 via-rose-950/80 to-slate-900 border border-rose-500/40 shadow-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div class="flex items-center gap-3">
           <button id="btnToggleCalorFugas" onclick="AguaPotableApp.toggleMapaCalor()" class="px-4 py-2 rounded-xl text-xs font-black bg-rose-600 text-white border border-rose-500 shadow-md hover:bg-rose-500 transition cursor-pointer flex items-center gap-2">
@@ -2528,7 +2528,7 @@
             <span>🔥 Capa Mapa de Calor: Incidencias de Fugas</span>
           </button>
           <div class="text-xs text-slate-300 hidden md:block">
-            <span class="font-bold text-rose-300">Evidencia para Cabildo:</span> Contraste entre zonas de alta rotura recurrente y tuberías con vida útil agotada (>30 años).
+            Contraste entre zonas de alta rotura recurrente y tuberías con vida útil agotada (>30 años).
           </div>
         </div>
         <div class="flex items-center gap-4 shrink-0">
@@ -3303,6 +3303,10 @@
         cont_amarillo: '<path d="M4 7h16M9 7V4h6v3M18 7l-1 13H7L6 7"/>',
         parada_bus: '<path d="M7 6h10a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"/><path d="M5 12h14M8 17v2M16 17v2"/>',
         parada_combi: '<path d="M4 16V8a2 2 0 0 1 2-2h9l4 4v6h-2M6 16h9"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="15.5" cy="17.5" r="1.5"/>',
+        salud: '<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M12 7v6M9 10h6"/>',
+        educacion: '<path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>',
+        ciclovia: '<circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/>',
+        agua: '<path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>',
         pin: '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>'
       };
       const inner = paths[tipo] || paths.pin;
@@ -3337,9 +3341,9 @@
   <script src="assets/js/servicios_publicos.js?v=20261215_visor_icons_v1"></script>
   <script src="assets/js/movilidad_data.js?v=20261113_v4"></script>
   <script src="assets/js/movilidad_paradas.js?v=20261113_v4"></script>
-  <script src="assets/js/movilidad.js?v=20261215_visor_icons_v1"></script>
+  <script src="assets/js/movilidad.js?v=20261216_mipunto_visor_v2"></script>
   <script src="assets/js/agua_potable_data.js?v=20261119_v5_solid_lines"></script>
-  <script src="assets/js/agua_potable.js?v=20261119_v5_solid_lines"></script>
+  <script src="assets/js/agua_potable.js?v=20261216_clean"></script>
   <script src="assets/js/politico_data.js?v=20261113_v2_fixed"></script>
   <script src="assets/js/politico.js?v=20261113_v2_fixed"></script>
   <script>
@@ -4552,7 +4556,7 @@
               <span class="font-bold text-slate-900 block">${v.nombre}</span>
               <span class="text-emerald-700 font-semibold block text-[11px]">${v.sup}</span>
               <button onclick="MovilidadApp.ejecutarConsultaMiPuntoVisor(${v.lat}, ${v.lng}, '${v.nombre.replace(/'/g, "\\'")}')" class="mt-1 w-full py-1 px-2 text-center text-[10px] bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white font-bold rounded-lg transition shadow-xs cursor-pointer">
-                📍 Consultar transporte cercano (MI PUNTO)
+                📍 Consultar entorno cercano (MI PUNTO)
               </button>
             </div>
           `);

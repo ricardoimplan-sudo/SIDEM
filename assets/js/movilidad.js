@@ -1823,7 +1823,7 @@ window.MovilidadApp = {
     toast.className = 'fixed bottom-8 left-1/2 -translate-x-1/2 z-[9999] px-4 py-2.5 rounded-2xl bg-slate-900/95 text-white text-xs font-bold shadow-2xl border border-cyan-400/50 flex items-center gap-2 animate-bounce';
     toast.innerHTML = `
       <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping"></span>
-      <span>📍 <b>MODO MI PUNTO ACTIVADO:</b> Haz clic en cualquier lugar del mapa para colocar tu punto.</span>
+      <span>📍 <b>MODO MI PUNTO ACTIVADO:</b> Haz clic en el mapa para ver qué queda más cerca (contenedores, parques, obras, equipamiento, transporte y agua).</span>
       <button onclick="MovilidadApp.cancelarMiPuntoVisor()" class="ml-2 text-[10px] px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition cursor-pointer">✕ Cancelar</button>
     `;
     const oldToast = document.getElementById('toastMiPuntoVisor');
@@ -1836,6 +1836,162 @@ window.MovilidadApp = {
     };
 
     map.once('click', this._onMiPuntoVisorClick);
+  },
+
+  puntoEnAnilloVisor(lat, lng, ring) {
+    let inside = false;
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      const xi = ring[i][0], yi = ring[i][1];
+      const xj = ring[j][0], yj = ring[j][1];
+      const intersect = ((yi > lat) !== (yj > lat)) && (lng < (xj - xi) * (lat - yi) / ((yj - yi) || 1e-12) + xi);
+      if (intersect) inside = !inside;
+    }
+    return inside;
+  },
+
+  detectarTerritorioVisor(lat, lng) {
+    let delegacion = null;
+    let seccion = null;
+    if (window.DELEGACIONES_GEOJSON && Array.isArray(window.DELEGACIONES_GEOJSON.features)) {
+      for (const ft of window.DELEGACIONES_GEOJSON.features) {
+        const g = ft.geometry;
+        if (!g) continue;
+        const polys = g.type === 'Polygon' ? [g.coordinates] : (g.type === 'MultiPolygon' ? g.coordinates : []);
+        for (const poly of polys) {
+          if (poly[0] && this.puntoEnAnilloVisor(lat, lng, poly[0])) {
+            delegacion = (ft.properties && (ft.properties.nombre || ft.properties.id)) || null;
+            break;
+          }
+        }
+        if (delegacion) break;
+      }
+    }
+    if (window.SECCIONES_GEOJSON && Array.isArray(window.SECCIONES_GEOJSON.features)) {
+      for (const ft of window.SECCIONES_GEOJSON.features) {
+        const g = ft.geometry;
+        if (!g) continue;
+        const polys = g.type === 'Polygon' ? [g.coordinates] : (g.type === 'MultiPolygon' ? g.coordinates : []);
+        for (const poly of polys) {
+          if (poly[0] && this.puntoEnAnilloVisor(lat, lng, poly[0])) {
+            seccion = ft.properties ? ft.properties.seccion : null;
+            break;
+          }
+        }
+        if (seccion) break;
+      }
+    }
+    return { delegacion, seccion };
+  },
+
+  encontrarEntornoCompletoVisor(lat, lng) {
+    // 1. Contenedor Amarillo y Contenedor Verde más cercanos
+    let contAmarillo = null, minAmSq = Infinity;
+    let contVerde = null, minVeSq = Infinity;
+    const conts = window.CONTENEDORES_DATA || [];
+    for (let i = 0; i < conts.length; i++) {
+      const c = conts[i];
+      if (!c.lat || !c.lng) continue;
+      const dSq = (c.lat - lat) * (c.lat - lat) + (c.lng - lng) * (c.lng - lng);
+      if (c.tipo === 'verde') {
+        if (dSq < minVeSq) { minVeSq = dSq; contVerde = c; }
+      } else {
+        if (dSq < minAmSq) { minAmSq = dSq; contAmarillo = c; }
+      }
+    }
+
+    // 2. Obra Pública más cercana
+    let obra = null, obraCoords = null, minObSq = Infinity;
+    const obras = window.OBRAS_DATA || [];
+    for (let i = 0; i < obras.length; i++) {
+      const o = obras[i];
+      let olat = o.lat, olng = o.lng;
+      if ((!olat || !olng) && Array.isArray(o.linea) && o.linea.length > 0) {
+        const mid = o.linea[Math.floor(o.linea.length / 2)];
+        if (mid && mid.length >= 2) { olat = mid[0]; olng = mid[1]; }
+      }
+      if (!olat || !olng) continue;
+      const dSq = (olat - lat) * (olat - lat) + (olng - lng) * (olng - lng);
+      if (dSq < minObSq) { minObSq = dSq; obra = o; obraCoords = [olat, olng]; }
+    }
+
+    // 3. Equipamiento: Salud y Educación más cercanos
+    let salud = null, minSalSq = Infinity;
+    let educacion = null, minEduSq = Infinity;
+    const equips = window.EQUIPAMIENTO_ITEMS || [];
+    for (let i = 0; i < equips.length; i++) {
+      const it = equips[i];
+      if (!it.lat || !it.lng) continue;
+      const macro = it.macroCategoria || it.m || '';
+      const esSalud = macro === 'Salud y Asistencia Social';
+      const esEdu = macro === 'Educación' || macro === 'Cultura y Recreación';
+      if (!esSalud && !esEdu) continue;
+      const dSq = (it.lat - lat) * (it.lat - lat) + (it.lng - lng) * (it.lng - lng);
+      if (esSalud && dSq < minSalSq) { minSalSq = dSq; salud = it; }
+      if (esEdu && dSq < minEduSq) { minEduSq = dSq; educacion = it; }
+    }
+
+    // 4. Vialidad más cercana
+    let vialidad = null, minViSq = Infinity;
+    const vials = window.VIALIDADES_INE_DATA || [];
+    for (let i = 0; i < vials.length; i++) {
+      const v = vials[i];
+      if (!v.lat || !v.lng) continue;
+      const dSq = (v.lat - lat) * (v.lat - lat) + (v.lng - lng) * (v.lng - lng);
+      if (dSq < minViSq) { minViSq = dSq; vialidad = v; }
+    }
+
+    // 5. Tramo de Red de Agua Potable más cercano (top candidatos por vértice rápido, luego distancia exacta a segmento)
+    let tuberia = null, tuberiaPt = null, minTubDist = Infinity;
+    const tubos = window.AGUA_POTABLE_TUBERIAS || [];
+    if (tubos.length > 0) {
+      const cands = [];
+      for (let i = 0; i < tubos.length; i++) {
+        const t = tubos[i];
+        const coords = t.coords || t.coordenadas;
+        if (!coords || coords.length === 0) continue;
+        const p0 = coords[0];
+        const pMid = coords[Math.floor(coords.length / 2)];
+        const d0 = (p0[0] - lat) * (p0[0] - lat) + (p0[1] - lng) * (p0[1] - lng);
+        const dm = (pMid[0] - lat) * (pMid[0] - lat) + (pMid[1] - lng) * (pMid[1] - lng);
+        const dMin = Math.min(d0, dm);
+        if (dMin < 0.0004) cands.push({ t, dMin }); // ~2 km rápido
+      }
+      cands.sort((a, b) => a.dMin - b.dMin);
+      const limit = Math.min(cands.length, 40);
+      for (let k = 0; k < limit; k++) {
+        const t = cands[k].t;
+        const coords = t.coords || t.coordenadas;
+        for (let j = 0; j < coords.length - 1; j++) {
+          const res = this.distanciaPuntoASegmento(lat, lng, coords[j][0], coords[j][1], coords[j + 1][0], coords[j + 1][1]);
+          if (res.distancia < minTubDist) {
+            minTubDist = res.distancia;
+            tuberia = t;
+            tuberiaPt = res.puntoMasCercano;
+          }
+        }
+      }
+    }
+
+    const wrapPt = (item, coordsOv) => {
+      if (!item) return { item: null, distanciaMetros: Infinity, coords: null };
+      const coords = coordsOv || [item.lat, item.lng];
+      return {
+        item,
+        distanciaMetros: this.distanciaHaversine(lat, lng, coords[0], coords[1]),
+        coords
+      };
+    };
+
+    return {
+      territorio: this.detectarTerritorioVisor(lat, lng),
+      contAmarillo: wrapPt(contAmarillo),
+      contVerde: wrapPt(contVerde),
+      obra: wrapPt(obra, obraCoords),
+      salud: wrapPt(salud),
+      educacion: wrapPt(educacion),
+      vialidad: wrapPt(vialidad),
+      tuberia: { item: tuberia, distanciaMetros: minTubDist, coords: tuberiaPt }
+    };
   },
 
   ejecutarConsultaMiPuntoVisor(lat, lng) {
@@ -1856,11 +2012,12 @@ window.MovilidadApp = {
     const paradaCombiRes = this.encontrarParadaMasCercana(lat, lng, window.PARADAS_COMBIS || []);
     const cicloviaRes = this.encontrarCicloviaMasCercana(lat, lng, window.MOVILIDAD_CICLOVIAS || []);
     const parqueRes = this.encontrarParqueMasCercano(lat, lng);
+    const entorno = this.encontrarEntornoCompletoVisor(lat, lng);
 
     const fmt = (m) => {
-      if (m === Infinity || !m) return { distStr: 'N/D', tiempoMin: 0 };
+      if (m === Infinity || m === undefined || m === null || isNaN(m)) return { distStr: 'N/D', tiempoMin: 0 };
       const tiempoMin = Math.max(1, Math.round(m / 80));
-      let distStr = m < 1000 ? `${Math.round(m)} m` : `${(m / 1000).toFixed(2)} km`;
+      const distStr = m < 1000 ? `${Math.round(m)} m` : `${(m / 1000).toFixed(2)} km`;
       return { distStr, tiempoMin };
     };
 
@@ -1868,97 +2025,181 @@ window.MovilidadApp = {
     const cbFmt = fmt(paradaCombiRes.distanciaMetros);
     const cFmt = fmt(cicloviaRes.distanciaMetros);
     const pFmt = fmt(parqueRes.distanciaMetros);
+    const caFmt = fmt(entorno.contAmarillo.distanciaMetros);
+    const cvFmt = fmt(entorno.contVerde.distanciaMetros);
+    const obFmt = fmt(entorno.obra.distanciaMetros);
+    const saFmt = fmt(entorno.salud.distanciaMetros);
+    const edFmt = fmt(entorno.educacion.distanciaMetros);
+    const viFmt = fmt(entorno.vialidad.distanciaMetros);
+    const agFmt = fmt(entorno.tuberia.distanciaMetros);
 
-    // Conector azul a Parada YoVoy
-    if (paradaCamionRes.coords) {
-      L.polyline([[lat, lng], paradaCamionRes.coords], {
-        color: '#0284c7',
-        weight: 3.5,
-        dashArray: '6,6',
-        opacity: 0.95
-      }).addTo(this.capaVisorMiPunto);
-
-      const busIcon = L.divIcon({
-        html: `<div class="w-7 h-7 rounded-full bg-sky-600 border-2 border-white shadow-md flex items-center justify-center text-xs text-white font-bold">🚏</div>`,
+    const makeIcon = (tipo, color, size, fallbackEmoji, fallbackTw) => {
+      if (typeof window.crearIconoVisor === 'function') {
+        return window.crearIconoVisor(tipo, color, size || 24);
+      }
+      return L.divIcon({
+        html: `<div class="w-7 h-7 rounded-lg ${fallbackTw} border-2 border-white shadow-md flex items-center justify-center text-xs text-white font-bold">${fallbackEmoji}</div>`,
         className: '',
         iconSize: [28, 28],
         iconAnchor: [14, 14]
       });
-      L.marker(paradaCamionRes.coords, { icon: busIcon }).addTo(this.capaVisorMiPunto)
-        .bindPopup(this.crearPopupHtmlParadaYoVoy(paradaCamionRes.parada, [lat, lng], yFmt));
-    }
+    };
 
-    // Conector ámbar a Parada Combi
-    if (paradaCombiRes.coords) {
-      L.polyline([[lat, lng], paradaCombiRes.coords], {
-        color: '#f59e0b',
-        weight: 3.5,
+    const agregarConectorYMarcador = (coords, colorHex, iconObj, popupHtml) => {
+      if (!coords) return;
+      L.polyline([[lat, lng], coords], {
+        color: colorHex,
+        weight: 3,
         dashArray: '6,6',
-        opacity: 0.95
+        opacity: 0.9
       }).addTo(this.capaVisorMiPunto);
+      L.marker(coords, { icon: iconObj, zIndexOffset: 500 }).addTo(this.capaVisorMiPunto).bindPopup(popupHtml);
+    };
 
-      const combiIcon = L.divIcon({
-        html: `<div class="w-7 h-7 rounded-full bg-amber-500 border-2 border-white shadow-md flex items-center justify-center text-xs text-white font-bold">🚏</div>`,
-        className: '',
-        iconSize: [28, 28],
-        iconAnchor: [14, 14]
-      });
-      L.marker(paradaCombiRes.coords, { icon: combiIcon }).addTo(this.capaVisorMiPunto)
-        .bindPopup(this.crearPopupHtmlParadaCombi(paradaCombiRes.parada, [lat, lng], cbFmt));
+    // Conectores y marcadores de Servicios Públicos (Contenedores y Parques)
+    if (entorno.contAmarillo.coords) {
+      const ca = entorno.contAmarillo.item;
+      agregarConectorYMarcador(
+        entorno.contAmarillo.coords,
+        '#eab308',
+        makeIcon('cont_amarillo', '#eab308', 24, '🗑️', 'bg-yellow-500'),
+        `<div class="p-2 font-sans text-xs min-w-[220px] space-y-1.5">
+          <span class="font-bold text-amber-800 block">🗑️ Contenedor Amarillo (RSU) más cercano</span>
+          <div class="font-semibold text-slate-900">${ca.calle1 || 'Ubicación'}${ca.calle2 ? ' y ' + ca.calle2 : ''}</div>
+          <div class="text-[11px] text-slate-500">${ca.colonia || 'Aguascalientes'} &bull; Ruta #${ca.ruta || 'N/A'} (${ca.turno || 'N/D'})</div>
+          <div class="text-slate-600">A <b>${caFmt.distStr}</b> (~${caFmt.tiempoMin} min caminando)</div>
+          ${this.crearBotonGoogleMapsPopup(entorno.contAmarillo.coords[0], entorno.contAmarillo.coords[1], [lat, lng], 'amber')}
+        </div>`
+      );
     }
 
-    // Conector verde a Ciclovía
-    if (cicloviaRes.puntoMasCercano) {
-      L.polyline([[lat, lng], cicloviaRes.puntoMasCercano], {
-        color: '#10b981',
-        weight: 3.5,
-        dashArray: '6,6',
-        opacity: 0.95
-      }).addTo(this.capaVisorMiPunto);
-
-      const cicloIcon = L.divIcon({
-        html: `<div class="w-7 h-7 rounded-full bg-emerald-600 border-2 border-white shadow-md flex items-center justify-center text-xs text-white font-bold">🚲</div>`,
-        className: '',
-        iconSize: [28, 28],
-        iconAnchor: [14, 14]
-      });
-      L.marker(cicloviaRes.puntoMasCercano, { icon: cicloIcon }).addTo(this.capaVisorMiPunto)
-        .bindPopup(`
-          <div class="p-2.5 font-sans text-xs min-w-[240px] max-w-[300px] space-y-2">
-            ${this.crearBannerImagenPopup('ciclovia', '🚲 Ciclovía más cercana', `${cFmt.distStr} · ~${cFmt.tiempoMin} min`, 'bg-emerald-600')}
-            <div class="font-bold text-slate-800 text-sm leading-snug">${cicloviaRes.ciclovia ? cicloviaRes.ciclovia.nombre : 'Vía Ciclista'}</div>
-            <div class="text-emerald-800 bg-emerald-50 px-2 py-1 rounded-lg border border-emerald-200/80">🚶 A <b>${cFmt.distStr}</b> (~${cFmt.tiempoMin} min caminando)</div>
-            <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">${cicloviaRes.ciclovia ? (cicloviaRes.ciclovia.tipo || 'Vía Ciclista') : 'Vía Ciclista'}</div>
-            ${this.crearBotonGoogleMapsPopup(cicloviaRes.puntoMasCercano[0], cicloviaRes.puntoMasCercano[1], [lat, lng], 'emerald')}
-          </div>
-        `);
+    if (entorno.contVerde.coords) {
+      const cv = entorno.contVerde.item;
+      agregarConectorYMarcador(
+        entorno.contVerde.coords,
+        '#16a34a',
+        makeIcon('cont_verde', '#16a34a', 24, '♻️', 'bg-emerald-600'),
+        `<div class="p-2 font-sans text-xs min-w-[220px] space-y-1.5">
+          <span class="font-bold text-emerald-700 block">♻️ Contenedor Verde más cercano</span>
+          <div class="font-semibold text-slate-900">${cv.calle1 || 'Ubicación'}</div>
+          <div class="text-[11px] text-slate-500">${cv.colonia || 'Aguascalientes'}</div>
+          <div class="text-slate-600">A <b>${cvFmt.distStr}</b> (~${cvFmt.tiempoMin} min caminando)</div>
+          ${this.crearBotonGoogleMapsPopup(entorno.contVerde.coords[0], entorno.contVerde.coords[1], [lat, lng], 'emerald')}
+        </div>`
+      );
     }
 
-    // Conector verde lima a Parque o Jardín
     if (parqueRes.coords) {
-      L.polyline([[lat, lng], parqueRes.coords], {
-        color: '#65a30d',
-        weight: 3.5,
-        dashArray: '6,6',
-        opacity: 0.95
-      }).addTo(this.capaVisorMiPunto);
+      agregarConectorYMarcador(
+        parqueRes.coords,
+        '#65a30d',
+        makeIcon('verde', '#72B626', 26, '🌳', 'bg-lime-600'),
+        `<div class="p-2 font-sans text-xs min-w-[220px] space-y-1.5">
+          <span class="font-bold text-lime-700 block">🌳 Parque o Jardín más cercano</span>
+          <div class="font-semibold text-slate-800">${parqueRes.parque ? parqueRes.parque.nombre : 'Área Verde'}</div>
+          <div class="text-[11px] text-slate-500">${parqueRes.parque ? (parqueRes.parque.colonia || parqueRes.parque.tipo || '') : ''}</div>
+          <div class="text-slate-600">A <b>${pFmt.distStr}</b> (~${pFmt.tiempoMin} min caminando)</div>
+          ${this.crearBotonGoogleMapsPopup(parqueRes.coords[0], parqueRes.coords[1], [lat, lng], 'lime')}
+        </div>`
+      );
+    }
 
-      const parkIcon = L.divIcon({
-        html: `<div class="w-7 h-7 rounded-full bg-lime-600 border-2 border-white shadow-md flex items-center justify-center text-xs text-white font-bold">🌳</div>`,
-        className: '',
-        iconSize: [28, 28],
-        iconAnchor: [14, 14]
-      });
-      L.marker(parqueRes.coords, { icon: parkIcon }).addTo(this.capaVisorMiPunto)
-        .bindPopup(`
-          <div class="p-2 font-sans text-xs min-w-[220px] space-y-1.5">
-            <span class="font-bold text-lime-700 block">🌳 Parque o Jardín más cercano</span>
-            <div class="font-semibold text-slate-800">${parqueRes.parque ? parqueRes.parque.nombre : 'Área Verde'}</div>
-            <div class="text-[11px] text-slate-500">${parqueRes.parque ? (parqueRes.parque.colonia || parqueRes.parque.tipo || '') : ''}</div>
-            <div class="text-slate-600">A <b>${pFmt.distStr}</b> (~${pFmt.tiempoMin} min caminando)</div>
-            ${this.crearBotonGoogleMapsPopup(parqueRes.coords[0], parqueRes.coords[1], [lat, lng], 'lime')}
-          </div>
-        `);
+    // Conectores de Obra Pública, Salud, Educación y Agua Potable
+    if (entorno.obra.coords) {
+      const ob = entorno.obra.item;
+      agregarConectorYMarcador(
+        entorno.obra.coords,
+        '#009FB9',
+        makeIcon('obra', '#009FB9', 24, '🏗️', 'bg-cyan-600'),
+        `<div class="p-2 font-sans text-xs min-w-[220px] space-y-1.5">
+          <span class="font-bold text-cyan-800 block">🏗️ Obra Pública más cercana</span>
+          <div class="font-semibold text-slate-900">${ob.nombre || ob.clave || 'Proyecto Municipal'}</div>
+          <div class="text-[11px] text-slate-500">${ob.rubro || 'Obra'} (${ob.anio || ''})</div>
+          <div class="text-slate-600">A <b>${obFmt.distStr}</b> (~${obFmt.tiempoMin} min caminando)</div>
+          ${this.crearBotonGoogleMapsPopup(entorno.obra.coords[0], entorno.obra.coords[1], [lat, lng], 'sky')}
+        </div>`
+      );
+    }
+
+    if (entorno.salud.coords) {
+      const sa = entorno.salud.item;
+      agregarConectorYMarcador(
+        entorno.salud.coords,
+        '#E11482',
+        makeIcon('salud', '#E11482', 24, '🏥', 'bg-pink-600'),
+        `<div class="p-2 font-sans text-xs min-w-[220px] space-y-1.5">
+          <span class="font-bold text-pink-700 block">🏥 Equipamiento de Salud más cercano</span>
+          <div class="font-semibold text-slate-900">${sa.nombre || sa.n || 'Unidad de Salud'}</div>
+          <div class="text-[11px] text-slate-500">${sa.categoria || sa.c || ''} &bull; ${sa.regimen || ''}</div>
+          <div class="text-slate-600">A <b>${saFmt.distStr}</b> (~${saFmt.tiempoMin} min caminando)</div>
+          ${this.crearBotonGoogleMapsPopup(entorno.salud.coords[0], entorno.salud.coords[1], [lat, lng], 'sky')}
+        </div>`
+      );
+    }
+
+    if (entorno.educacion.coords) {
+      const ed = entorno.educacion.item;
+      agregarConectorYMarcador(
+        entorno.educacion.coords,
+        '#0A3B66',
+        makeIcon('educacion', '#0A3B66', 24, '🎓', 'bg-blue-900'),
+        `<div class="p-2 font-sans text-xs min-w-[220px] space-y-1.5">
+          <span class="font-bold text-blue-900 block">🎓 Educación / Cultura más cercano</span>
+          <div class="font-semibold text-slate-900">${ed.nombre || ed.n || 'Plantel'}</div>
+          <div class="text-[11px] text-slate-500">${ed.categoria || ed.c || ''} &bull; ${ed.regimen || ''}</div>
+          <div class="text-slate-600">A <b>${edFmt.distStr}</b> (~${edFmt.tiempoMin} min caminando)</div>
+          ${this.crearBotonGoogleMapsPopup(entorno.educacion.coords[0], entorno.educacion.coords[1], [lat, lng], 'sky')}
+        </div>`
+      );
+    }
+
+    if (entorno.tuberia.coords) {
+      const tb = entorno.tuberia.item;
+      agregarConectorYMarcador(
+        entorno.tuberia.coords,
+        '#06b6d4',
+        makeIcon('agua', '#06b6d4', 22, '💧', 'bg-cyan-500'),
+        `<div class="p-2 font-sans text-xs min-w-[220px] space-y-1.5">
+          <span class="font-bold text-cyan-700 block">💧 Red Agua Potable más cercana</span>
+          <div class="font-semibold text-slate-900">${tb.calle || 'Tramo'} (${tb.colonia || ''})</div>
+          <div class="text-[11px] text-slate-500">${tb.material || ''} ${tb.diametro ? tb.diametro + '"' : ''} &bull; Año ${tb.anio || 'N/D'} (${tb.prioridad || ''})</div>
+          <div class="text-slate-600">A <b>${agFmt.distStr}</b></div>
+        </div>`
+      );
+    }
+
+    // Conectores de Movilidad (YoVoy, Combi, Ciclovía)
+    if (paradaCamionRes.coords) {
+      agregarConectorYMarcador(
+        paradaCamionRes.coords,
+        '#0284c7',
+        makeIcon('parada_bus', '#0284c7', 24, '🚏', 'bg-sky-600'),
+        this.crearPopupHtmlParadaYoVoy(paradaCamionRes.parada, [lat, lng], yFmt)
+      );
+    }
+
+    if (paradaCombiRes.coords) {
+      agregarConectorYMarcador(
+        paradaCombiRes.coords,
+        '#f59e0b',
+        makeIcon('parada_combi', '#f59e0b', 24, '🚏', 'bg-amber-500'),
+        this.crearPopupHtmlParadaCombi(paradaCombiRes.parada, [lat, lng], cbFmt)
+      );
+    }
+
+    if (cicloviaRes.puntoMasCercano) {
+      agregarConectorYMarcador(
+        cicloviaRes.puntoMasCercano,
+        '#10b981',
+        makeIcon('ciclovia', '#10b981', 24, '🚲', 'bg-emerald-600'),
+        `<div class="p-2.5 font-sans text-xs min-w-[240px] max-w-[300px] space-y-2">
+          ${this.crearBannerImagenPopup('ciclovia', '🚲 Ciclovía más cercana', `${cFmt.distStr} · ~${cFmt.tiempoMin} min`, 'bg-emerald-600')}
+          <div class="font-bold text-slate-800 text-sm leading-snug">${cicloviaRes.ciclovia ? cicloviaRes.ciclovia.nombre : 'Vía Ciclista'}</div>
+          <div class="text-emerald-800 bg-emerald-50 px-2 py-1 rounded-lg border border-emerald-200/80">🚶 A <b>${cFmt.distStr}</b> (~${cFmt.tiempoMin} min caminando)</div>
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">${cicloviaRes.ciclovia ? (cicloviaRes.ciclovia.tipo || 'Vía Ciclista') : 'Vía Ciclista'}</div>
+          ${this.crearBotonGoogleMapsPopup(cicloviaRes.puntoMasCercano[0], cicloviaRes.puntoMasCercano[1], [lat, lng], 'emerald')}
+        </div>`
+      );
     }
 
     // Marcador de Mi Punto arrastrable
@@ -1976,23 +2217,71 @@ window.MovilidadApp = {
       iconAnchor: [18, 18]
     });
 
-    const marker = L.marker([lat, lng], { icon: userIcon, draggable: true }).addTo(this.capaVisorMiPunto);
+    const marker = L.marker([lat, lng], { icon: userIcon, draggable: true, zIndexOffset: 900 }).addTo(this.capaVisorMiPunto);
 
-    const visorUrlYovoy = paradaCamionRes.coords ? this.construirUrlGoogleMaps(paradaCamionRes.coords[0], paradaCamionRes.coords[1], [lat, lng]) : '#';
-    const visorUrlCombi = paradaCombiRes.coords ? this.construirUrlGoogleMaps(paradaCombiRes.coords[0], paradaCombiRes.coords[1], [lat, lng]) : '#';
-    const visorUrlCiclo = cicloviaRes.puntoMasCercano ? this.construirUrlGoogleMaps(cicloviaRes.puntoMasCercano[0], cicloviaRes.puntoMasCercano[1], [lat, lng]) : '#';
-    const visorUrlParque = parqueRes.coords ? this.construirUrlGoogleMaps(parqueRes.coords[0], parqueRes.coords[1], [lat, lng]) : '#';
+    const urlMap = (c) => c ? this.construirUrlGoogleMaps(c[0], c[1], [lat, lng]) : '#';
+    const visorUrlYovoy = urlMap(paradaCamionRes.coords);
+    const visorUrlCombi = urlMap(paradaCombiRes.coords);
+    const visorUrlCiclo = urlMap(cicloviaRes.puntoMasCercano);
+    const visorUrlParque = urlMap(parqueRes.coords);
+    const visorUrlContAm = urlMap(entorno.contAmarillo.coords);
+    const visorUrlContVe = urlMap(entorno.contVerde.coords);
+    const visorUrlObra = urlMap(entorno.obra.coords);
+    const visorUrlSalud = urlMap(entorno.salud.coords);
+    const visorUrlEdu = urlMap(entorno.educacion.coords);
+    const visorUrlAgua = urlMap(entorno.tuberia.coords);
+
+    const filaSimple = (bgCls, borderCls, tituloCls, titulo, nombreTxt, detalleTxt, fmtObj, url, linkCls) => `
+      <div class="p-2 rounded-xl ${bgCls} border ${borderCls} flex items-start justify-between gap-2">
+        <div class="min-w-0 flex-1">
+          <span class="font-bold ${tituloCls} text-[11px] block">${titulo}</span>
+          <span class="text-[11px] text-slate-800 font-semibold block truncate">${nombreTxt}</span>
+          ${detalleTxt ? `<span class="text-[10px] text-slate-500 block truncate">${detalleTxt}</span>` : ''}
+          ${url !== '#' ? `<a href="${url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] font-bold ${linkCls} hover:underline mt-0.5">🗺️ Ruta Google Maps &raquo;</a>` : ''}
+        </div>
+        <div class="text-right shrink-0">
+          <span class="font-black ${tituloCls} text-xs">${fmtObj.distStr}</span>
+          ${fmtObj.tiempoMin > 0 ? `<span class="text-[10px] text-slate-500 block">~${fmtObj.tiempoMin} min</span>` : ''}
+        </div>
+      </div>
+    `;
+
+    const delLabel = entorno.territorio.delegacion || 'Municipio de Aguascalientes';
+    const secLabel = entorno.territorio.seccion ? `Sec. ${entorno.territorio.seccion}` : '';
+    const vialLabel = entorno.vialidad.item ? `${entorno.vialidad.item.n} (${viFmt.distStr})` : '';
 
     marker.bindPopup(`
-      <div class="p-3 font-sans text-xs min-w-[300px] max-w-[350px] space-y-2.5">
-        <div class="flex items-center justify-between border-b border-cyan-200 pb-1.5">
-          <span class="font-black text-cyan-800 text-sm flex items-center gap-1">📍 MI PUNTO</span>
-          <span class="text-[10px] px-2 py-0.5 rounded-full bg-cyan-600 text-white font-bold">Arrastrable</span>
+      <div class="p-2.5 font-sans text-xs min-w-[310px] max-w-[365px] space-y-2">
+        <div class="border-b border-cyan-200 pb-1.5 space-y-1">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-black text-cyan-800 text-sm flex items-center gap-1">📍 MI PUNTO EN VISOR</span>
+            <span class="text-[10px] px-2 py-0.5 rounded-full bg-cyan-600 text-white font-bold">Arrastrable</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-1 text-[10px]">
+            <span class="px-1.5 py-0.5 rounded bg-pink-50 text-pink-800 border border-pink-200 font-bold">🏛️ ${delLabel}</span>
+            ${secLabel ? `<span class="px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-800 border border-indigo-200 font-bold">${secLabel}</span>` : ''}
+            ${vialLabel ? `<span class="px-1.5 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 font-semibold truncate max-w-[200px]">🛣️ ${vialLabel}</span>` : ''}
+          </div>
         </div>
-        <div class="space-y-1.5">
-          <!-- Autobús -->
+
+        <div class="space-y-1.5 max-h-[340px] overflow-y-auto pr-1">
+          <!-- Servicios Públicos: Contenedores y Parques -->
+          <div class="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 pt-0.5">Servicios Públicos</div>
+          ${entorno.contAmarillo.item ? filaSimple('bg-yellow-50/90', 'border-yellow-300', 'text-amber-800', '🗑️ Contenedor Amarillo (RSU)', `${entorno.contAmarillo.item.calle1 || 'Ubicación'}${entorno.contAmarillo.item.calle2 ? ' y ' + entorno.contAmarillo.item.calle2 : ''}`, `${entorno.contAmarillo.item.colonia || ''} · Ruta #${entorno.contAmarillo.item.ruta || 'N/A'}`, caFmt, visorUrlContAm, 'text-amber-700') : ''}
+          ${entorno.contVerde.item ? filaSimple('bg-emerald-50/90', 'border-emerald-300', 'text-emerald-800', '♻️ Contenedor Verde', entorno.contVerde.item.calle1 || 'Ubicación', entorno.contVerde.item.colonia || 'Reciclaje / Parques', cvFmt, visorUrlContVe, 'text-emerald-700') : ''}
+          ${filaSimple('bg-lime-50', 'border-lime-200', 'text-lime-800', '🌳 Parque o Jardín (SSP)', parqueRes.parque ? parqueRes.parque.nombre : 'N/D', parqueRes.parque ? `${parqueRes.parque.colonia || ''}${parqueRes.parque.superficie_m2 ? ' · ' + Number(parqueRes.parque.superficie_m2).toLocaleString('es-MX') + ' m²' : ''}` : '', pFmt, visorUrlParque, 'text-lime-700')}
+
+          <!-- Infraestructura, Obra y Equipamiento -->
+          <div class="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 pt-1">Obra, Equipamiento y Agua</div>
+          ${entorno.obra.item ? filaSimple('bg-cyan-50/80', 'border-cyan-200', 'text-cyan-900', '🏗️ Obra Pública cercana', entorno.obra.item.nombre || entorno.obra.item.clave || 'Obra Municipal', `${entorno.obra.item.rubro || 'Obra'} (${entorno.obra.item.anio || ''})`, obFmt, visorUrlObra, 'text-cyan-700') : ''}
+          ${entorno.salud.item ? filaSimple('bg-pink-50/80', 'border-pink-200', 'text-pink-800', '🏥 Salud más cercano', entorno.salud.item.nombre || entorno.salud.item.n || 'Unidad Médica', entorno.salud.item.categoria || entorno.salud.item.c || '', saFmt, visorUrlSalud, 'text-pink-700') : ''}
+          ${entorno.educacion.item ? filaSimple('bg-blue-50/80', 'border-blue-200', 'text-blue-900', '🎓 Educación / Cultura', entorno.educacion.item.nombre || entorno.educacion.item.n || 'Plantel', entorno.educacion.item.categoria || entorno.educacion.item.c || '', edFmt, visorUrlEdu, 'text-blue-800') : ''}
+          ${entorno.tuberia.item ? filaSimple('bg-sky-50/80', 'border-cyan-300', 'text-cyan-800', '💧 Red de Agua Potable', `${entorno.tuberia.item.calle || 'Tramo'} (${entorno.tuberia.item.colonia || ''})`, `${entorno.tuberia.item.material || ''} ${entorno.tuberia.item.diametro ? entorno.tuberia.item.diametro + '"' : ''} · Año ${entorno.tuberia.item.anio || 'N/D'}`, agFmt, visorUrlAgua, 'text-cyan-700') : ''}
+
+          <!-- Movilidad -->
+          <div class="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 pt-1">Transporte y Movilidad</div>
           <div class="p-2 rounded-xl bg-sky-50 border border-sky-200 flex items-center gap-2">
-            <img src="assets/img/movilidad/parada_yovoy.jpg?v=20261214_v2" alt="Parada YoVoy" class="w-12 h-9 rounded-md object-cover shrink-0 border border-sky-200" />
+            <img src="assets/img/movilidad/parada_yovoy.jpg?v=20261214_v2" alt="Parada YoVoy" class="w-11 h-8 rounded-md object-cover shrink-0 border border-sky-200" />
             <div class="flex-1 min-w-0">
               <div class="flex items-center justify-between gap-1">
                 <span class="font-bold text-sky-800 text-[11px] truncate">🚌 Parada YoVoy</span>
@@ -2002,9 +2291,8 @@ window.MovilidadApp = {
               ${paradaCamionRes.coords ? `<a href="${visorUrlYovoy}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] font-bold text-sky-700 hover:underline mt-0.5">🗺️ Ruta Google Maps &raquo;</a>` : ''}
             </div>
           </div>
-          <!-- Combi -->
           <div class="p-2 rounded-xl bg-amber-50 border border-amber-200 flex items-center gap-2">
-            <img src="assets/img/movilidad/ruta_combi.jpg?v=20261214_v2" alt="Parada Combi" class="w-12 h-9 rounded-md object-cover shrink-0 border border-amber-200" />
+            <img src="assets/img/movilidad/ruta_combi.jpg?v=20261214_v2" alt="Parada Combi" class="w-11 h-8 rounded-md object-cover shrink-0 border border-amber-200" />
             <div class="flex-1 min-w-0">
               <div class="flex items-center justify-between gap-1">
                 <span class="font-bold text-amber-800 text-[11px] truncate">🚐 Parada Combi</span>
@@ -2014,9 +2302,8 @@ window.MovilidadApp = {
               ${paradaCombiRes.coords ? `<a href="${visorUrlCombi}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] font-bold text-amber-700 hover:underline mt-0.5">🗺️ Ruta Google Maps &raquo;</a>` : ''}
             </div>
           </div>
-          <!-- Ciclovía -->
           <div class="p-2 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center gap-2">
-            <img src="assets/img/movilidad/ciclovia.jpg?v=20261214_v3" alt="Ciclovía" class="w-12 h-9 rounded-md object-cover shrink-0 border border-emerald-200" />
+            <img src="assets/img/movilidad/ciclovia.jpg?v=20261214_v3" alt="Ciclovía" class="w-11 h-8 rounded-md object-cover shrink-0 border border-emerald-200" />
             <div class="flex-1 min-w-0">
               <div class="flex items-center justify-between gap-1">
                 <span class="font-bold text-emerald-800 text-[11px] truncate">🚲 Ciclovía más cercana</span>
@@ -2026,19 +2313,8 @@ window.MovilidadApp = {
               ${cicloviaRes.puntoMasCercano ? `<a href="${visorUrlCiclo}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] font-bold text-emerald-700 hover:underline mt-0.5">🗺️ Ruta Google Maps &raquo;</a>` : ''}
             </div>
           </div>
-          <!-- Parque o Jardín -->
-          <div class="p-2 rounded-xl bg-lime-50 border border-lime-200 flex items-start justify-between gap-2">
-            <div class="min-w-0">
-              <span class="font-bold text-lime-800 text-[11px] block">🌳 Parque o Jardín más cercano:</span>
-              <span class="text-[11px] text-slate-800 font-semibold block truncate">${parqueRes.parque ? parqueRes.parque.nombre : 'N/D'}</span>
-              ${parqueRes.coords ? `<a href="${visorUrlParque}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] font-bold text-lime-700 hover:underline mt-0.5">🗺️ Ruta Google Maps &raquo;</a>` : ''}
-            </div>
-            <div class="text-right shrink-0">
-              <span class="font-black text-lime-700 text-xs">${pFmt.distStr}</span>
-              <span class="text-[10px] text-slate-500 block">~${pFmt.tiempoMin} min</span>
-            </div>
-          </div>
         </div>
+
         <div class="pt-2 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2">
           <button onclick="MovilidadApp.limpiarMiPuntoVisor()" class="text-xs px-2.5 py-1 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 font-bold border border-rose-200 transition cursor-pointer flex items-center gap-1">
             <span>🗑️ Borrar punto</span>
@@ -2047,13 +2323,10 @@ window.MovilidadApp = {
             <button onclick="MovilidadApp.activarMiPuntoEnVisor()" class="text-xs px-2.5 py-1 rounded-lg bg-cyan-600 hover:bg-cyan-700 text-white font-bold transition cursor-pointer flex items-center gap-1 shadow-sm">
               <span>📍 Colocar otro punto</span>
             </button>
-            <button onclick="cambiarSeccion('movilidad')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-bold transition cursor-pointer">
-              <span>Movilidad &raquo;</span>
-            </button>
           </div>
         </div>
       </div>
-    `).openPopup();
+    `, { maxWidth: 390 }).openPopup();
 
     marker.on('dragend', (e) => {
       const p = e.target.getLatLng();
@@ -2061,10 +2334,20 @@ window.MovilidadApp = {
     });
 
     const pts = [[lat, lng]];
-    if (paradaCamionRes.coords) pts.push(paradaCamionRes.coords);
-    if (paradaCombiRes.coords) pts.push(paradaCombiRes.coords);
-    if (cicloviaRes.puntoMasCercano) pts.push(cicloviaRes.puntoMasCercano);
-    if (parqueRes.coords) pts.push(parqueRes.coords);
+    [
+      paradaCamionRes.coords && { c: paradaCamionRes.coords, d: paradaCamionRes.distanciaMetros },
+      paradaCombiRes.coords && { c: paradaCombiRes.coords, d: paradaCombiRes.distanciaMetros },
+      cicloviaRes.puntoMasCercano && { c: cicloviaRes.puntoMasCercano, d: cicloviaRes.distanciaMetros },
+      parqueRes.coords && { c: parqueRes.coords, d: parqueRes.distanciaMetros },
+      entorno.contAmarillo.coords && { c: entorno.contAmarillo.coords, d: entorno.contAmarillo.distanciaMetros },
+      entorno.contVerde.coords && { c: entorno.contVerde.coords, d: entorno.contVerde.distanciaMetros },
+      entorno.obra.coords && { c: entorno.obra.coords, d: entorno.obra.distanciaMetros },
+      entorno.salud.coords && { c: entorno.salud.coords, d: entorno.salud.distanciaMetros },
+      entorno.educacion.coords && { c: entorno.educacion.coords, d: entorno.educacion.distanciaMetros }
+    ].forEach(x => {
+      if (x && x.d <= 3500) pts.push(x.c);
+    });
+    if (pts.length === 1 && parqueRes.coords) pts.push(parqueRes.coords);
     try {
       map.fitBounds(L.latLngBounds(pts), { padding: [60, 60], maxZoom: 16 });
     } catch (e) {}
