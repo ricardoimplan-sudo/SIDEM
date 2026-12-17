@@ -3323,13 +3323,13 @@
   </script>
 
   <!-- SCRIPTS Y CONTROL -->
-  <script src="assets/js/censo_data.js?v=20261215_audit_reconciled_v3"></script>
+  <script src="assets/js/censo_data.js?v=20261217_disc1"></script>
   <script src="assets/js/data.js?v=20261215_metricas_exactas"></script>
   <script src="assets/js/delegaciones_geo.js?v=20261215_del2025_v1"></script>
   <script src="assets/js/equipamiento_data.js?v=20261119_v5_solid_lines"></script>
   <script src="assets/js/equipamiento.js?v=20261119_v5_solid_lines"></script>
-  <script src="assets/js/obras_data.js?v=20261216_378_v14"></script>
-  <script src="assets/js/obras.js?v=20261216_378_v14"></script>
+  <script src="assets/js/obras_data.js?v=20261217_fotos1"></script>
+  <script src="assets/js/obras.js?v=20261217_fotos1"></script>
   <script src="assets/js/vialidades_data.js?v=20261002_vialidades_fixed"></script>
   <script src="assets/js/secciones_data.js?v=20261002_clean"></script>
   <script src="assets/js/servicios_publicos_data.js?v=20261214_verdes"></script>
@@ -6036,6 +6036,16 @@
       const cisterCovPct = (d.cister_cov_pct !== undefined) ? Number(d.cister_cov_pct).toFixed(1) : '100.0';
       const cisterNotaCov = Number(cisterCovPct) < 99.5 ? ` &bull; Cob. SCINCE ${cisterCovPct}%` : '';
 
+      const pconDisc = Number(d.pcon_disc) || 0;
+      const pcdiscMot = Number(d.pcdisc_mot) || 0;
+      const pcdiscVis = Number(d.pcdisc_vis) || 0;
+      const pcdiscAud = Number(d.pcdisc_aud) || 0;
+      const pcdiscMen = Number(d.pcdisc_men) || 0;
+      const pcdiscLen = Number(d.pcdisc_len) || 0;
+      const discCovPct = (d.disc_cov_pct !== undefined) ? Number(d.disc_cov_pct).toFixed(1) : '100.0';
+      const pconDiscPct = (d.pcon_disc_pct !== undefined) ? Number(d.pcon_disc_pct).toFixed(1) : (pob > 0 ? (pconDisc / pob * 100).toFixed(1) : '0.0');
+      const discNotaCov = Number(discCovPct) < 99.5 ? ` &bull; Cob. seccional ${discCovPct}%` : '';
+
       const pctFem = pob > 0 ? (Number(d.pobfem) / pob * 100).toFixed(1) : '0.0';
       const pctMas = pob > 0 ? (Number(d.pobmas) / pob * 100).toFixed(1) : '0.0';
       const pctOcup = Number(d.pea) > 0 ? (Number(d.pocupada) / Number(d.pea) * 100).toFixed(1) : '0.0';
@@ -6197,6 +6207,52 @@
             </div>
             <p class="text-[10px] text-slate-500 leading-snug">
               * Nota INEGI 2020: Los indicadores de servicios básicos (agua, drenaje y luz) se censan por vivienda particular habitada (<code>TVIVPARHAB</code>, <code>VPH_C_SERV</code>); el número de personas afectadas se estima multiplicando por el promedio de ocupantes reales por vivienda de cada colonia, y el cruce <strong>Sin IMSS y Sin Servicios Básicos</strong> aplica la tasa local de población sin IMSS sobre dichos habitantes. Los indicadores <strong>Sin Cisterna</strong> (<code>VPH_CISTER</code>) y <strong>Sin Tinaco</strong> (<code>VPH_TINACO</code>) cruzan los datos de las secciones electorales (<code>SECCIONES_INFO GRAL</code>) sobre las viviendas particulares habitadas (<code>TVIVPARHAB</code>) de cada colonia (cobertura municipal 97.4%${cisterNotaCov}).
+            </p>
+          </div>
+
+          <!-- Bloque 2B: Personas con Discapacidad por Tipo (INEGI 2020) -->
+          <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+                <i data-lucide="accessibility" class="w-4 h-4 text-indigo-600"></i>
+                <span>Personas por Tipo de Discapacidad (INEGI 2020)</span>
+              </h4>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-800">${formatNum(pconDisc)} personas (${pconDiscPct}%${discNotaCov})</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 text-xs">
+              <div class="bg-indigo-50/80 p-2.5 rounded-xl border border-indigo-200">
+                <span class="text-indigo-900 block text-[10px] font-bold">Total Con Discapacidad</span>
+                <strong class="text-indigo-950 text-sm font-black">${formatNum(pconDisc)} hab.</strong>
+                <span class="block text-[10px] text-indigo-700 font-mono">PCON_DISC (${pconDiscPct}%)</span>
+              </div>
+              <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                <span class="text-slate-500 block text-[10px] font-semibold">Motriz (Caminar / Subir)</span>
+                <strong class="text-brand-navy text-sm font-black">${formatNum(pcdiscMot)} hab.</strong>
+                <span class="block text-[10px] text-slate-400 font-mono">PCDISC_MOT</span>
+              </div>
+              <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                <span class="text-slate-500 block text-[10px] font-semibold">Visual (Ver)</span>
+                <strong class="text-cyan-800 text-sm font-black">${formatNum(pcdiscVis)} hab.</strong>
+                <span class="block text-[10px] text-slate-400 font-mono">PCDISC_VIS</span>
+              </div>
+              <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                <span class="text-slate-500 block text-[10px] font-semibold">Auditiva (Oír)</span>
+                <strong class="text-amber-700 text-sm font-black">${formatNum(pcdiscAud)} hab.</strong>
+                <span class="block text-[10px] text-slate-400 font-mono">PCDISC_AUD</span>
+              </div>
+              <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                <span class="text-slate-500 block text-[10px] font-semibold">Mental / Intelectual</span>
+                <strong class="text-purple-800 text-sm font-black">${formatNum(pcdiscMen)} hab.</strong>
+                <span class="block text-[10px] text-slate-400 font-mono">PCDISC_MEN</span>
+              </div>
+              <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                <span class="text-slate-500 block text-[10px] font-semibold">Lenguaje / Habla</span>
+                <strong class="text-emerald-800 text-sm font-black">${formatNum(pcdiscLen)} hab.</strong>
+                <span class="block text-[10px] text-slate-400 font-mono">PCDISC_LEN</span>
+              </div>
+            </div>
+            <p class="text-[10px] text-slate-500 leading-snug">
+              * Desglose censal oficial calculado desde las secciones geoestadísticas (<code>SECCIONES_INFO GRAL</code>, cobertura municipal ${discCovPct}%). Una persona puede reportar más de un tipo de discapacidad; la condición motriz de autocuidado (<code>PCDISC_MOT2</code>) queda integrada dentro del total <code>PCON_DISC</code>.
             </p>
           </div>
 
@@ -6415,6 +6471,11 @@
           const sinTinacoPct = (d.sin_tinaco_pct !== undefined) ? Number(d.sin_tinaco_pct).toFixed(1) : '0.0';
           const cisterCovPct = (d.cister_cov_pct !== undefined) ? Number(d.cister_cov_pct).toFixed(1) : '100.0';
           const cisterCobSuffix = Number(cisterCovPct) < 99.5 ? ` &bull; cob. ${cisterCovPct}%` : '';
+          const pconDiscDel = Number(d.pcon_disc) || 0;
+          const pcdiscMotDel = Number(d.pcdisc_mot) || 0;
+          const pcdiscVisDel = Number(d.pcdisc_vis) || 0;
+          const pcdiscAudDel = Number(d.pcdisc_aud) || 0;
+          const pcdiscMenDel = Number(d.pcdisc_men) || 0;
           const pctSinImss = pob > 0 ? (sinImss / pob * 100).toFixed(1) : '0.0';
           const countCol = (typeof CENSO_LOCALIDADES !== 'undefined')
             ? CENSO_LOCALIDADES.filter(c => c.delegacion === dn).length
@@ -6463,6 +6524,15 @@
                   <div class="flex items-center justify-between bg-teal-50/80 px-2.5 py-1.5 rounded-lg border border-teal-200">
                     <span class="text-teal-900 font-semibold">Sin Tinaco:</span>
                     <strong class="text-teal-950 font-extrabold">${formatNum(sinTinacoPob)} hab. <span class="text-[10px] font-normal">(${formatNum(sinTinacoViv)} viv.${cisterCobSuffix})</span></strong>
+                  </div>
+                  <div class="bg-indigo-50/80 px-2.5 py-1.5 rounded-lg border border-indigo-200 space-y-0.5">
+                    <div class="flex items-center justify-between">
+                      <span class="text-indigo-900 font-semibold">Con Discapacidad:</span>
+                      <strong class="text-indigo-950 font-extrabold">${formatNum(pconDiscDel)} hab.</strong>
+                    </div>
+                    <div class="text-[9.5px] text-indigo-800/90 font-medium leading-tight">
+                      Mot: ${formatNum(pcdiscMotDel)} &bull; Vis: ${formatNum(pcdiscVisDel)} &bull; Aud: ${formatNum(pcdiscAudDel)} &bull; Men: ${formatNum(pcdiscMenDel)}
+                    </div>
                   </div>
                 </div>
               </div>
@@ -7065,6 +7135,40 @@
                 <div class="bg-white p-2.5 rounded-xl border border-slate-200">
                   <span class="text-slate-400 block text-[10px] font-semibold">Sin Electricidad</span>
                   <strong class="text-slate-800">${formatNum(col.vph_s_elec || 0)} viv.</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- 5. Personas por Tipo de Discapacidad (INEGI 2020) -->
+            <div class="bg-indigo-50/50 p-4 rounded-2xl border border-indigo-200/80 space-y-3">
+              <h4 class="text-xs font-bold uppercase text-indigo-900 flex items-center gap-1.5">
+                <i data-lucide="accessibility" class="w-4 h-4 text-indigo-600"></i>
+                Personas por Tipo de Discapacidad (INEGI 2020)
+              </h4>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs">
+                <div class="bg-white p-2.5 rounded-xl border border-indigo-200">
+                  <span class="text-indigo-800 block text-[10px] font-bold">Total (PCON_DISC)</span>
+                  <strong class="text-indigo-950 font-extrabold">${col.pcon_disc !== null && col.pcon_disc !== undefined ? formatNum(col.pcon_disc) + ' hab.' : 'N/D'}</strong>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                  <span class="text-slate-500 block text-[10px] font-semibold">Motriz (PCDISC_MOT)</span>
+                  <strong class="text-slate-800">${col.pcdisc_mot !== null && col.pcdisc_mot !== undefined ? formatNum(col.pcdisc_mot) + ' hab.' : 'N/D'}</strong>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                  <span class="text-slate-500 block text-[10px] font-semibold">Visual (PCDISC_VIS)</span>
+                  <strong class="text-slate-800">${col.pcdisc_vis !== null && col.pcdisc_vis !== undefined ? formatNum(col.pcdisc_vis) + ' hab.' : 'N/D'}</strong>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                  <span class="text-slate-500 block text-[10px] font-semibold">Auditiva (PCDISC_AUD)</span>
+                  <strong class="text-slate-800">${col.pcdisc_aud !== null && col.pcdisc_aud !== undefined ? formatNum(col.pcdisc_aud) + ' hab.' : 'N/D'}</strong>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                  <span class="text-slate-500 block text-[10px] font-semibold">Mental (PCDISC_MEN)</span>
+                  <strong class="text-slate-800">${col.pcdisc_men !== null && col.pcdisc_men !== undefined ? formatNum(col.pcdisc_men) + ' hab.' : 'N/D'}</strong>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-slate-200">
+                  <span class="text-slate-500 block text-[10px] font-semibold">Lenguaje (PCDISC_LEN)</span>
+                  <strong class="text-slate-800">${col.pcdisc_len !== null && col.pcdisc_len !== undefined ? formatNum(col.pcdisc_len) + ' hab.' : 'N/D'}</strong>
                 </div>
               </div>
             </div>
