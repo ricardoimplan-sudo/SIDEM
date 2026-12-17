@@ -475,11 +475,7 @@ window.ObrasApp = {
       const infoRubro = this.iconosRubro[item.rubro] || { color: '#009FB9', icon: 'hammer' };
       const color = infoRubro.color;
 
-      const fotoHtml = item.foto ? `
-        <div class="mb-2 rounded-lg overflow-hidden border border-slate-200 bg-slate-100 relative group">
-          <img src="${item.foto}" alt="Foto de obra" class="w-full h-32 object-cover" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null; if(this.dataset.retry !== '1' && '${item.fotoRemota || ''}') { this.dataset.retry='1'; this.src='${item.fotoRemota || ''}'; } else { this.parentElement.style.display='none'; }">
-        </div>
-      ` : '';
+      const fotoHtml = this.renderFotoObraHtml(item, false);
 
       const popupHtml = `
         <div class="p-3 max-w-[280px] font-sans">
@@ -980,6 +976,86 @@ window.ObrasApp = {
     `;
   },
 
+  renderFotoObraHtml(item, esModal = false) {
+    const infoRubro = this.iconosRubro[item.rubro] || { color: '#009FB9' };
+    let lat = Number(item.lat), lng = Number(item.lng);
+    if ((!lat || !lng) && Array.isArray(item.linea) && item.linea.length > 0) {
+      const mid = item.linea[Math.floor(item.linea.length / 2)];
+      if (mid && mid.length >= 2) { lat = Number(mid[0]); lng = Number(mid[1]); }
+    }
+
+    if (item.foto) {
+      const hCls = esModal ? 'h-56' : 'h-32 w-full min-w-[236px]';
+      const wrapCls = esModal
+        ? 'rounded-2xl overflow-hidden border border-slate-200 shadow-md relative group bg-slate-100'
+        : 'mb-2 rounded-lg overflow-hidden border border-slate-200 bg-slate-100 relative group';
+      const fullBtn = esModal ? `
+        <a href="${item.fotoRemota || item.foto}" target="_blank" rel="noopener" class="absolute bottom-3 right-3 px-3 py-1.5 bg-black/70 hover:bg-black text-white text-xs font-bold rounded-xl backdrop-blur-sm transition flex items-center gap-1.5">
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          <span>Ver Foto Completa</span>
+        </a>` : '';
+      return `
+        <div class="${wrapCls}">
+          <img src="${item.foto}" alt="${item.nombre || 'Foto de obra'}" class="w-full ${hCls} object-cover ${esModal ? 'group-hover:scale-105 transition duration-500' : ''}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null; this.parentElement.style.display='none';">
+          ${fullBtn}
+        </div>
+      `;
+    }
+
+    if (!lat || !lng || (lat === 0 && lng === 0)) return '';
+
+    const z = 19;
+    const n = Math.pow(2, z);
+    const sinLat = Math.sin(lat * Math.PI / 180);
+    const xPx = ((lng + 180) / 360) * n * 256;
+    const yPx = (0.5 - Math.log((1 + sinLat) / (1 - sinLat)) / (4 * Math.PI)) * n * 256;
+    const cx = Math.floor(xPx / 256);
+    const cy = Math.floor(yPx / 256);
+    const offX = Math.round(xPx - cx * 256);
+    const offY = Math.round(yPx - cy * 256);
+
+    const cols = esModal ? (offX < 128 ? [-2, -1, 0, 1] : [-1, 0, 1, 2]) : (offX < 128 ? [-1, 0] : [0, 1]);
+    const rows = offY < 128 ? [-1, 0] : [0, 1];
+    const stageW = cols.length * 256;
+    const stageH = rows.length * 256;
+    const pinX = (-cols[0]) * 256 + offX;
+    const pinY = (-rows[0]) * 256 + offY;
+
+    let tilesHtml = '';
+    rows.forEach(dr => {
+      cols.forEach(dc => {
+        tilesHtml += `<img src="https://mt1.google.com/vt/lyrs=y&x=${cx + dc}&y=${cy + dr}&z=${z}" alt="" style="width:256px;height:256px;display:block;pointer-events:none;" loading="lazy" referrerpolicy="no-referrer" />`;
+      });
+    });
+
+    const boxCls = esModal
+      ? 'rounded-2xl overflow-hidden border border-slate-200 shadow-md relative bg-slate-900 w-full h-56 select-none'
+      : 'mb-2 rounded-lg overflow-hidden border border-slate-200 bg-slate-900 relative w-full min-w-[236px] h-32 select-none';
+    const gMapUrl = `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${lat},${lng}`;
+    const actionBtn = esModal ? `
+      <a href="${gMapUrl}" target="_blank" rel="noopener" class="absolute bottom-3 right-3 z-20 px-3 py-1.5 bg-black/75 hover:bg-black text-white text-xs font-bold rounded-xl backdrop-blur-sm transition flex items-center gap-1.5 shadow">
+        <i data-lucide="external-link" class="w-3.5 h-3.5 text-cyan-300"></i>
+        <span>Street View 360°</span>
+      </a>` : '';
+
+    return `
+      <div class="${boxCls}">
+        <div style="position:absolute;width:${stageW}px;height:${stageH}px;left:calc(50% - ${pinX}px);top:calc(50% - ${pinY}px);display:grid;grid-template-columns:repeat(${cols.length},256px);grid-template-rows:repeat(${rows.length},256px);">
+          ${tilesHtml}
+        </div>
+        <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:10;pointer-events:none;">
+          <span style="display:block;width:${esModal ? 16 : 12}px;height:${esModal ? 16 : 12}px;border-radius:9999px;background:${infoRubro.color};border:2.5px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,0.65);"></span>
+        </div>
+        <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(2,6,23,0.65) 0%,transparent 48%);pointer-events:none;z-index:10;"></div>
+        <div class="absolute ${esModal ? 'bottom-3 left-3 text-[11px]' : 'bottom-1.5 left-2 text-[9px]'} z-20 text-white font-semibold flex items-center gap-1.5 drop-shadow">
+          <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
+          <span>Vista Satelital HD • ${(item.colonia || 'Aguascalientes').toString().slice(0, 28)}</span>
+        </div>
+        ${actionBtn}
+      </div>
+    `;
+  },
+
   abrirFicha(id) {
     const item = (window.OBRAS_ITEMS || []).find(i => i.id === id);
     if (!item) return;
@@ -992,7 +1068,7 @@ window.ObrasApp = {
     const googleMapsUrl = (item.lat && item.lng) ? `https://www.google.com/maps/search/?api=1&query=${item.lat},${item.lng}` : null;
     const streetViewUrl = (item.lat && item.lng) ? `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${item.lat},${item.lng}` : null;
     const dirUrl = (item.lat && item.lng) ? `https://www.google.com/maps/dir/?api=1&destination=${item.lat},${item.lng}` : null;
-    const photoUrl = item.foto || item.fotoRemota;
+    const fichaFotoHtml = this.renderFotoObraHtml(item, true);
 
     contenedor.innerHTML = `
       <div class="space-y-5 font-sans">
@@ -1016,15 +1092,7 @@ window.ObrasApp = {
           <span class="text-xs font-mono font-bold text-slate-400">ID #${item.id}</span>
         </div>
 
-        ${photoUrl ? `
-          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md relative group bg-slate-100">
-            <img src="${item.foto}" alt="${item.nombre}" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null; if(this.dataset.retry !== '1' && '${item.fotoRemota || ''}') { this.dataset.retry='1'; this.src='${item.fotoRemota || ''}'; } else { this.parentElement.style.display='none'; }">
-            <a href="${item.fotoRemota || item.foto}" target="_blank" rel="noopener" class="absolute bottom-3 right-3 px-3 py-1.5 bg-black/70 hover:bg-black text-white text-xs font-bold rounded-xl backdrop-blur-sm transition flex items-center gap-1.5">
-              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-              <span>Ver Foto Completa</span>
-            </a>
-          </div>
-        ` : ''}
+        ${fichaFotoHtml}
 
         <div>
           <h3 class="text-lg font-black text-slate-900 leading-snug font-display">${item.nombre}</h3>
