@@ -977,6 +977,8 @@ window.ObrasApp = {
   },
 
   renderFotoObraHtml(item, esModal = false) {
+    if (typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) return '';
+
     const infoRubro = this.iconosRubro[item.rubro] || { color: '#009FB9' };
     let lat = Number(item.lat), lng = Number(item.lng);
     if ((!lat || !lng) && Array.isArray(item.linea) && item.linea.length > 0) {
@@ -984,19 +986,54 @@ window.ObrasApp = {
       if (mid && mid.length >= 2) { lat = Number(mid[0]); lng = Number(mid[1]); }
     }
 
-    if (item.foto) {
+    const fotoIni = item.foto_inicio || '';
+    const fotoFin = item.foto_final || '';
+
+    if (fotoIni && fotoFin && fotoIni !== fotoFin) {
+      const iniLbl = item.foto_inicio_label || 'Inicio de Obra';
+      const finLbl = item.foto_final_label || 'Obra Terminada (Final)';
+      const gridCls = esModal
+        ? 'grid grid-cols-1 sm:grid-cols-2 gap-3'
+        : 'mb-2 grid grid-cols-2 gap-1.5 min-w-[244px]';
+      const cardCls = esModal
+        ? 'rounded-2xl overflow-hidden border border-slate-200 shadow-md relative group bg-slate-100'
+        : 'rounded-lg overflow-hidden border border-slate-200 bg-slate-100 relative group';
+      const hCls = esModal ? 'h-52' : 'h-28';
+      const badgeSz = esModal ? 'top-2.5 left-2.5 px-2.5 py-1 text-[11px]' : 'top-1.5 left-1.5 px-1.5 py-0.5 text-[9px]';
+      const renderCard = (src, lbl, badgeBg) => `
+        <div class="${cardCls}">
+          <img src="${src}" alt="${(item.nombre || 'Foto de obra')} - ${lbl}" class="w-full ${hCls} object-cover ${esModal ? 'group-hover:scale-105 transition duration-500' : ''}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null; this.parentElement.style.display='none';">
+          <span class="absolute ${badgeSz} ${badgeBg} text-white font-bold rounded-lg shadow backdrop-blur-sm">${lbl}</span>
+          ${esModal ? `<a href="${src}" target="_blank" rel="noopener" class="absolute bottom-2.5 right-2.5 px-2.5 py-1 bg-black/70 hover:bg-black text-white text-[11px] font-bold rounded-lg backdrop-blur-sm transition flex items-center gap-1"><i data-lucide="external-link" class="w-3 h-3"></i><span>Ampliar</span></a>` : ''}
+        </div>`;
+      return `
+        <div class="${gridCls}">
+          ${renderCard(fotoIni, iniLbl, 'bg-amber-600/90')}
+          ${renderCard(fotoFin, finLbl, 'bg-emerald-600/90')}
+        </div>
+      `;
+    }
+
+    const singleFoto = fotoFin || fotoIni || item.foto;
+    if (singleFoto) {
+      const singleLabel = fotoFin
+        ? (item.foto_final_label || 'Obra Terminada (Final)')
+        : (fotoIni ? (item.foto_inicio_label || 'Inicio de Obra') : 'Evidencia Oficial');
       const hCls = esModal ? 'h-56' : 'h-32 w-full min-w-[236px]';
       const wrapCls = esModal
         ? 'rounded-2xl overflow-hidden border border-slate-200 shadow-md relative group bg-slate-100'
         : 'mb-2 rounded-lg overflow-hidden border border-slate-200 bg-slate-100 relative group';
+      const badgeCls = fotoFin ? 'bg-emerald-600/90' : (fotoIni ? 'bg-amber-600/90' : 'bg-[#013954]/85');
+      const badgeSz = esModal ? 'top-3 left-3 px-2.5 py-1 text-[11px]' : 'top-1.5 left-1.5 px-1.5 py-0.5 text-[9px]';
       const fullBtn = esModal ? `
-        <a href="${item.fotoRemota || item.foto}" target="_blank" rel="noopener" class="absolute bottom-3 right-3 px-3 py-1.5 bg-black/70 hover:bg-black text-white text-xs font-bold rounded-xl backdrop-blur-sm transition flex items-center gap-1.5">
+        <a href="${item.fotoRemota || singleFoto}" target="_blank" rel="noopener" class="absolute bottom-3 right-3 px-3 py-1.5 bg-black/70 hover:bg-black text-white text-xs font-bold rounded-xl backdrop-blur-sm transition flex items-center gap-1.5">
           <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
           <span>Ver Foto Completa</span>
         </a>` : '';
       return `
         <div class="${wrapCls}">
-          <img src="${item.foto}" alt="${item.nombre || 'Foto de obra'}" class="w-full ${hCls} object-cover ${esModal ? 'group-hover:scale-105 transition duration-500' : ''}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null; this.parentElement.style.display='none';">
+          <img src="${singleFoto}" alt="${item.nombre || 'Foto de obra'}" class="w-full ${hCls} object-cover ${esModal ? 'group-hover:scale-105 transition duration-500' : ''}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null; this.parentElement.style.display='none';">
+          <span class="absolute ${badgeSz} ${badgeCls} text-white font-bold rounded-lg shadow backdrop-blur-sm">${singleLabel}</span>
           ${fullBtn}
         </div>
       `;
