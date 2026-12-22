@@ -140,7 +140,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  2,
@@ -201,7 +207,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  3,
@@ -219,7 +231,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "VARIAS CALLES DEL MUNICIPIO DE AGUASCALIENTES",
-        "foto":  "assets/img/obras/ev_3_fin.jpg",
+        "foto":  "assets/img/obras/ev_3_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.911456,
@@ -259,10 +271,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-05-15 al 2022-12-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Parras, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_3_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_3_ini_1.jpg",
         "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_3_fin.jpg",
-        "foto_final_label":  "Evidencia Final"
+        "foto_final":  "assets/img/obras/ev_3_fin_1.jpg",
+        "foto_final_label":  "Evidencia Final",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_3_ini_1.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_3_ini_2.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_3_ini_3.jpg",
+                                 "label":  "Evidencia Inicial"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_3_fin_1.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_3_fin_2.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_3_fin_3.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_3_fin_4.jpg",
+                                "label":  "Evidencia Final"
+                            }
+                        ]
     },
     {
         "id":  4,
@@ -280,7 +324,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "VARIAS CALLES DEL MUNICIPIO DE AGUASCALIENTES",
-        "foto":  "assets/img/obras/ev_4_fin.jpg",
+        "foto":  "assets/img/obras/ev_4_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.857107,
@@ -320,10 +364,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-05-15 al 2022-12-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Educacion Álamos, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_4_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_4_ini_1.jpg",
         "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_4_fin.jpg",
-        "foto_final_label":  "Evidencia Final"
+        "foto_final":  "assets/img/obras/ev_4_fin_1.jpg",
+        "foto_final_label":  "Evidencia Final",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_4_ini_1.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_4_ini_2.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_4_ini_3.jpg",
+                                 "label":  "Evidencia Inicial"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_4_fin_1.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_4_fin_2.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_4_fin_3.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_4_fin_4.jpg",
+                                "label":  "Evidencia Final"
+                            }
+                        ]
     },
     {
         "id":  5,
@@ -341,7 +417,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "VARIAS CALLES DEL MUNICIPIO DE AGUASCALIENTES",
-        "foto":  "assets/img/obras/ev_5_fin.jpg",
+        "foto":  "assets/img/obras/ev_5_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.900876,
@@ -381,10 +457,86 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-05-15 al 2022-12-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en San Cayetano, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_5_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_5_ini_1.jpg",
         "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_5_fin.jpg",
-        "foto_final_label":  "Evidencia Final"
+        "foto_final":  "assets/img/obras/ev_5_fin_1.jpg",
+        "foto_final_label":  "Evidencia Final",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_5_ini_1.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_5_ini_2.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_5_ini_3.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_5_ini_4.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_5_ini_5.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_5_ini_6.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_5_ini_7.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_5_ini_8.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_5_ini_9.jpg",
+                                 "label":  "Evidencia Inicial"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_5_fin_1.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_5_fin_2.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_5_fin_3.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_5_fin_4.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_5_fin_5.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_5_fin_6.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_5_fin_7.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_5_fin_8.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_5_fin_9.jpg",
+                                "label":  "Evidencia Final"
+                            }
+                        ]
     },
     {
         "id":  6,
@@ -402,7 +554,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "VARIAS CALLES DEL MUNICIPIO DE AGUASCALIENTES",
-        "foto":  "assets/img/obras/ev_6_fin.jpg",
+        "foto":  "assets/img/obras/ev_6_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.860657,
@@ -442,10 +594,306 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-05-15 al 2022-12-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en EL DORADO 1a SECCION, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_6_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_6_ini_1.jpg",
         "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_6_fin.jpg",
-        "foto_final_label":  "Evidencia Final"
+        "foto_final":  "assets/img/obras/ev_6_fin_1.jpg",
+        "foto_final_label":  "Evidencia Final",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_1.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_2.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_3.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_4.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_5.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_6.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_7.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_8.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_9.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_10.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_11.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_12.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_13.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_14.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_15.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_16.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_17.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_18.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_19.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_20.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_21.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_22.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_23.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_24.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_25.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_26.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_27.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_28.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_29.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_30.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_31.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_32.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_33.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_34.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_35.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_6_ini_36.jpg",
+                                 "label":  "Evidencia Inicial"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_1.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_2.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_3.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_4.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_5.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_6.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_7.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_8.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_9.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_10.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_11.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_12.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_13.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_14.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_15.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_16.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_17.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_18.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_19.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_20.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_21.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_22.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_23.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_24.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_25.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_26.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_27.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_28.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_29.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_30.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_31.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_32.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_33.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_34.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_35.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_36.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_6_fin_37.jpg",
+                                "label":  "Evidencia Final"
+                            }
+                        ]
     },
     {
         "id":  7,
@@ -506,7 +954,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  8,
@@ -567,7 +1021,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  9,
@@ -585,7 +1045,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "ZONA CENTRO",
-        "foto":  "assets/img/obras/ev_9_fin.jpg",
+        "foto":  "assets/img/obras/ev_9_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.890242,
@@ -658,8 +1118,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_9_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_9_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_9_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  10,
@@ -677,7 +1146,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "ZONA CENTRO",
-        "foto":  "assets/img/obras/ev_10_fin.jpg",
+        "foto":  "assets/img/obras/ev_10_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.886368,
@@ -728,10 +1197,31 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-05-16 al 2022-06-17",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_10_ini.jpg",
-        "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_10_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_inicio":  "",
+        "foto_inicio_label":  "",
+        "foto_final":  "assets/img/obras/ev_10_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_10_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_10_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_10_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_10_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  11,
@@ -749,7 +1239,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "ZONA CENTRO",
-        "foto":  "assets/img/obras/ev_11_fin.jpg",
+        "foto":  "assets/img/obras/ev_11_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.880659,
@@ -804,10 +1294,82 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-05-18 al 2022-05-18",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_11_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_11_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_11_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_11_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_11_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_11_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_11_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_11_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_11_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_11_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_11_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_11_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_11_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_11_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_11_ini_11.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_11_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_11_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_11_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_11_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_11_fin_5.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_11_fin_6.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  12,
@@ -825,7 +1387,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "ZONA CENTRO",
-        "foto":  "assets/img/obras/ev_12_fin.jpg",
+        "foto":  "assets/img/obras/ev_12_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.884957,
@@ -884,10 +1446,34 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-06-01 al 2022-07-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_12_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_12_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_12_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_12_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_12_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_12_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_12_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_12_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_12_fin_3.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  13,
@@ -905,7 +1491,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "ZONA CENTRO",
-        "foto":  "assets/img/obras/ev_13_fin.jpg",
+        "foto":  "assets/img/obras/ev_13_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.882186,
@@ -951,10 +1537,50 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-06-01 al 2022-06-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_13_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_13_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_13_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_13_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_13_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_13_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_13_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_13_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_13_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_13_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_13_fin_3.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_13_fin_4.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_13_fin_5.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  14,
@@ -972,7 +1598,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "ZONA CENTRO",
-        "foto":  "assets/img/obras/ev_14_fin.jpg",
+        "foto":  "assets/img/obras/ev_14_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.887063,
@@ -1023,10 +1649,30 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-06-01 al 2022-07-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_14_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_14_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_14_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_14_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_14_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_14_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_14_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_14_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  15,
@@ -1044,7 +1690,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "La Purisima, La Estacion",
-        "foto":  "assets/img/obras/ev_15_fin.jpg",
+        "foto":  "assets/img/obras/ev_15_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.882451,
@@ -1084,10 +1730,146 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-06-01 al 2022-07-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en La Purisima, La Estacion, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_15_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_15_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_15_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_15_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_15_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_15_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_15_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_15_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_5.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_6.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_7.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_8.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_9.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_10.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_11.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_12.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_13.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_14.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_15.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_16.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_17.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_18.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_19.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_20.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_21.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_22.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_23.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_24.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_25.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_26.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_27.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_28.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_15_fin_29.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  16,
@@ -1148,7 +1930,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  17,
@@ -1209,7 +1997,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  18,
@@ -1227,7 +2021,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "PARQUE NORIAS DE OJOCALIENTE, CALLE PLATA",
-        "foto":  "assets/img/obras/ev_18_fin.jpg",
+        "foto":  "assets/img/obras/ev_18_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.9031,
@@ -1267,10 +2061,146 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-01 al 2022-07-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Norias de Ojocaliente, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_18_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_18_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_18_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_18_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_11.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_12.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_13.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_14.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_15.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_16.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_17.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_18.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_19.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_20.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_21.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_22.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_23.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_24.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_25.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_26.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_27.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_28.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_18_ini_29.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_18_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_18_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_18_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_18_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  19,
@@ -1288,7 +2218,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "OJOCALIENTE III",
-        "foto":  "assets/img/obras/ev_19_fin.jpg",
+        "foto":  "assets/img/obras/ev_19_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.873362,
@@ -1335,10 +2265,34 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-01 al 2022-08-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Ojocaliente III, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_19_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_19_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_19_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_19_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_19_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_19_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_19_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_19_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_19_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  20,
@@ -1356,7 +2310,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "LOS POCITOS",
-        "foto":  "assets/img/obras/ev_20_fin.jpg",
+        "foto":  "assets/img/obras/ev_20_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.926605,
@@ -1407,10 +2361,114 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-01 al 2022-08-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Los Pocitos, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_20_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_20_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_20_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_20_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_11.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_12.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_13.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_14.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_15.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_16.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_20_ini_17.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_20_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_20_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_20_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_20_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_20_fin_5.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_20_fin_6.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_20_fin_7.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_20_fin_8.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  21,
@@ -1478,7 +2536,16 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "assets/img/obras/fismdf_0068.jpg",
-        "foto_final_label":  "Evidencia Oficial"
+        "foto_final_label":  "Evidencia Oficial",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/fismdf_0068.jpg",
+                                "label":  "Evidencia Oficial"
+                            }
+                        ]
     },
     {
         "id":  22,
@@ -1496,7 +2563,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "VALLE DE LOS CACTUS",
-        "foto":  "assets/img/obras/ev_22_fin.jpg",
+        "foto":  "assets/img/obras/ev_22_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.903,
@@ -1536,10 +2603,90 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-01 al 2022-07-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Valle de los Cactus, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_22_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_22_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_22_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_22_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_11.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_12.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_13.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_14.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_22_ini_15.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_22_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_22_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_22_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_22_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  23,
@@ -1557,7 +2704,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "OJOCALIENTE III",
-        "foto":  "assets/img/obras/ev_23_fin.jpg",
+        "foto":  "assets/img/obras/ev_23_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.9102,
@@ -1597,10 +2744,186 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-06-16 al 2022-06-16",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Ojocaliente III, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_23_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_23_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_23_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_23_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_11.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_12.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_13.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_14.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_15.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_16.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_17.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_18.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_19.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_20.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_21.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_22.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_23.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_24.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_25.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_26.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_27.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_28.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_29.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_30.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_31.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_32.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_33.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_34.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_35.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_36.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_37.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_38.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_23_ini_39.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_23_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_23_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_23_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_23_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  24,
@@ -1618,7 +2941,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "SOLIDARIDAD IV",
-        "foto":  "assets/img/obras/ev_24_fin.jpg",
+        "foto":  "assets/img/obras/ev_24_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.897,
@@ -1658,10 +2981,170 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-01 al 2022-08-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Solidaridad IV, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_24_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_24_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_24_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_24_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_11.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_12.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_13.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_14.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_15.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_16.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_17.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_18.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_19.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_20.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_21.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_22.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_23.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_24.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_25.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_26.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_27.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_28.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_29.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_30.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_31.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_32.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_33.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_34.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_24_ini_35.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_24_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_24_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_24_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_24_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  25,
@@ -1679,7 +3162,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Varias Colonias",
-        "foto":  "assets/img/obras/ev_25_fin.jpg",
+        "foto":  "assets/img/obras/ev_25_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.929191,
@@ -1762,10 +3245,22 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-01 al 2022-09-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Villas de Nuestra Señora de la Asuncion Sector Guadalupe, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_25_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_25_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_25_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_25_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_25_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_25_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  26,
@@ -1783,7 +3278,7 @@ window.OBRAS_DATA = [
         "peticion":  null,
         "distancia":  null,
         "calle":  "VARIAS Col.S",
-        "foto":  "assets/img/obras/ev_26_fin.jpg",
+        "foto":  "assets/img/obras/ev_26_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  null,
         "lat":  21.8778,
@@ -1821,10 +3316,74 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-12 al 2022-07-12",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Ciudad Industrial, Las Americas, Jardines de las Fuentes, Jardines de las Bugambilias, Fuentes de la Asuncion, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_26_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_26_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_26_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_26_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_26_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_26_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_26_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_26_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_26_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_26_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_26_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_26_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_26_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_26_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_26_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_26_fin_5.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_26_fin_6.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_26_fin_7.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_26_fin_8.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  27,
@@ -1842,7 +3401,7 @@ window.OBRAS_DATA = [
         "peticion":  null,
         "distancia":  null,
         "calle":  "VARIAS Col.S",
-        "foto":  "assets/img/obras/ev_27_fin.jpg",
+        "foto":  "assets/img/obras/ev_27_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  null,
         "lat":  21.8976,
@@ -1880,10 +3439,50 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-15 al 2022-08-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Lomas del Campestre I, Lomas del Campestre II, Granjas del Campestre, Valle del Campestre, Jardines de la Concepcion I, Residencial San Pedro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_27_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_27_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_27_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_27_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_27_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_27_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_27_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_27_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_27_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_27_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_27_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_27_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_27_fin_5.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  28,
@@ -1901,7 +3500,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "VARIAS Col.S",
-        "foto":  "assets/img/obras/ev_28_fin.jpg",
+        "foto":  "assets/img/obras/ev_28_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.846761,
@@ -1968,10 +3567,258 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-15 al 2022-08-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Rdcial Del Parque, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_28_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_28_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_28_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_28_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_11.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_12.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_13.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_14.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_15.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_16.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_17.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_18.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_19.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_20.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_21.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_22.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_23.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_24.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_25.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_26.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_27.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_28.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_29.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_30.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_31.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_32.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_33.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_34.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_35.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_36.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_37.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_38.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_39.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_40.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_41.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_28_ini_42.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_5.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_6.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_7.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_8.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_9.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_10.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_11.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_12.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_13.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_14.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_15.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_16.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_17.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_18.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_28_fin_19.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  29,
@@ -1989,7 +3836,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "VARIAS Col.S",
-        "foto":  "assets/img/obras/ev_29_fin.jpg",
+        "foto":  "assets/img/obras/ev_29_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.846657,
@@ -2060,10 +3907,278 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-15 al 2022-08-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Jardines del Parque, Rinconada del Parque, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_29_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_29_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_29_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_29_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_11.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_12.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_13.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_14.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_15.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_16.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_17.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_18.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_19.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_20.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_21.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_22.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_23.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_24.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_25.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_26.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_27.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_28.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_29.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_30.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_31.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_32.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_33.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_34.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_35.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_36.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_37.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_38.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_39.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_29_ini_40.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_5.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_6.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_7.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_8.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_9.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_10.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_11.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_12.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_13.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_14.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_15.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_16.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_17.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_18.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_19.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_20.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_21.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_22.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_23.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_24.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_25.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_29_fin_26.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  30,
@@ -2081,7 +4196,7 @@ window.OBRAS_DATA = [
         "peticion":  null,
         "distancia":  null,
         "calle":  "VARIAS Col.S",
-        "foto":  "assets/img/obras/ev_30_fin.jpg",
+        "foto":  "assets/img/obras/ev_30_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  null,
         "lat":  21.8973,
@@ -2119,10 +4234,118 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-15 al 2022-08-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Lomas del Campestre II, Campestre 2a Seccion, Villas del Campestre, Campestre 3ra Seccion, Mision del Campanario, Jardins del Campestre, Terzetto, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_30_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_30_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_30_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_30_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_11.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_12.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_13.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_14.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_15.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_16.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_17.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_18.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_19.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_30_ini_20.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_30_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_30_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_30_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_30_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_30_fin_5.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_30_fin_6.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  31,
@@ -2140,7 +4363,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "VARIAS Col.S",
-        "foto":  "assets/img/obras/ev_31_fin.jpg",
+        "foto":  "assets/img/obras/ev_31_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.929191,
@@ -2199,10 +4422,82 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-12 al 2022-07-12",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Villas de Nuestra Señora de la Asunción (Sector Guadalupe), Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_31_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_31_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_31_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_31_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_31_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_31_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_31_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_31_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_31_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_31_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_31_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_31_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_31_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_31_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_31_fin_3.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_31_fin_4.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_31_fin_5.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_31_fin_6.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_31_fin_7.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_31_fin_8.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_31_fin_9.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  32,
@@ -2263,7 +4558,16 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "assets/img/obras/fismdf_0084.jpg",
-        "foto_final_label":  "Evidencia Oficial"
+        "foto_final_label":  "Evidencia Oficial",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/fismdf_0084.jpg",
+                                "label":  "Evidencia Oficial"
+                            }
+                        ]
     },
     {
         "id":  33,
@@ -2281,7 +4585,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "VARIAS Col.S",
-        "foto":  "assets/img/obras/ev_33_fin.jpg",
+        "foto":  "assets/img/obras/ev_33_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.84745,
@@ -2348,10 +4652,22 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-12 al 2022-07-12",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Vicente Guerrero, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_33_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_33_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_33_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_33_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_33_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_33_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  34,
@@ -2369,7 +4685,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "VARIAS Col.S",
-        "foto":  "assets/img/obras/ev_34_fin.jpg",
+        "foto":  "assets/img/obras/ev_34_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.84751,
@@ -2440,10 +4756,26 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-15 al 2022-10-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Rinconada Santa Monica, Barandales San Jose, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_34_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_34_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_34_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_34_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_34_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_34_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_34_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  35,
@@ -2461,7 +4793,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "PROL. ALAMEDA 601",
-        "foto":  "assets/img/obras/ev_35_fin.jpg",
+        "foto":  "assets/img/obras/ev_35_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.8786,
@@ -2501,10 +4833,186 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-08-01 al 2022-09-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Fidel Velazquez, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_35_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_35_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_35_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_35_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_11.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_12.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_13.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_14.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_15.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_16.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_17.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_18.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_19.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_20.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_21.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_22.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_23.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_24.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_25.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_26.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_27.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_28.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_29.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_30.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_31.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_32.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_33.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_34.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_35.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_36.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_37.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_38.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_35_ini_39.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_35_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_35_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_35_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_35_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  36,
@@ -2522,7 +5030,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "PROL. ALAMEDA 601",
-        "foto":  "assets/img/obras/ev_36_fin.jpg",
+        "foto":  "assets/img/obras/ev_36_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.8786,
@@ -2562,10 +5070,226 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-08-01 al 2022-09-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Fidel Velazquez, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_36_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_36_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_36_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_36_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_11.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_12.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_13.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_14.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_15.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_16.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_17.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_18.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_19.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_20.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_21.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_22.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_23.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_24.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_25.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_26.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_27.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_28.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_29.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_30.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_31.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_32.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_33.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_34.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_35.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_36.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_37.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_38.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_39.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_40.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_41.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_42.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_43.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_44.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_45.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_46.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_47.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_48.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_36_ini_49.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_36_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_36_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_36_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_36_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  37,
@@ -2632,7 +5356,16 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "assets/img/obras/fismdf_0089.jpg",
-        "foto_final_label":  "Evidencia Oficial"
+        "foto_final_label":  "Evidencia Oficial",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/fismdf_0089.jpg",
+                                "label":  "Evidencia Oficial"
+                            }
+                        ]
     },
     {
         "id":  38,
@@ -2650,7 +5383,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Barrio de la Estación",
-        "foto":  "assets/img/obras/ev_38_fin.jpg",
+        "foto":  "assets/img/obras/ev_38_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.882451,
@@ -2690,10 +5423,30 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-08-01 al 2022-09-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Barrio de la Estación, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_38_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_38_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_38_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_38_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_38_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_38_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_38_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_38_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  39,
@@ -2711,7 +5464,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Barrio de la Estación",
-        "foto":  "assets/img/obras/ev_39_fin.jpg",
+        "foto":  "assets/img/obras/ev_39_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.882451,
@@ -2751,10 +5504,46 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-08-01 al 2022-09-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Barrio de la Estación, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_39_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_39_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_39_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_39_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_39_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_39_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_39_ini_3.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_39_ini_4.jpg",
+                                 "label":  "Inicio de Obra"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_39_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_39_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_39_fin_3.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_39_fin_4.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  40,
@@ -2772,7 +5561,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Barrio de la Estación",
-        "foto":  "assets/img/obras/ev_40_fin.jpg",
+        "foto":  "assets/img/obras/ev_40_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.882451,
@@ -2812,10 +5601,46 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-08-01 al 2022-09-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Barrio de la Estación, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_40_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_40_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_40_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_40_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_40_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_40_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_40_ini_3.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_40_ini_4.jpg",
+                                 "label":  "Inicio de Obra"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_40_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_40_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_40_fin_3.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_40_fin_4.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  41,
@@ -2833,7 +5658,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Barrio de la Estación",
-        "foto":  "assets/img/obras/ev_41_fin.jpg",
+        "foto":  "assets/img/obras/ev_41_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.882451,
@@ -2873,10 +5698,94 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-07-12 al 2022-07-12",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Barrio de la Estación, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_41_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_41_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_41_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_41_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_11.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_12.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_13.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_14.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_15.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_16.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_41_ini_17.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_41_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_41_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_41_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  42,
@@ -2894,7 +5803,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Barrio de la Estación",
-        "foto":  "assets/img/obras/ev_42_fin.jpg",
+        "foto":  "assets/img/obras/ev_42_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.882451,
@@ -2934,10 +5843,46 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-08-01 al 2022-09-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Barrio de la Estación, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_42_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_42_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_42_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_42_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_42_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_42_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_42_ini_3.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_42_ini_4.jpg",
+                                 "label":  "Inicio de Obra"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_42_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_42_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_42_fin_3.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_42_fin_4.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  43,
@@ -2955,7 +5900,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Barrio de la Estación",
-        "foto":  "assets/img/obras/ev_43_fin.jpg",
+        "foto":  "assets/img/obras/ev_43_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.882451,
@@ -2995,10 +5940,46 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-08-01 al 2022-09-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Barrio de la Estación, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_43_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_43_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_43_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_43_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_43_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_43_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_43_ini_3.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_43_ini_4.jpg",
+                                 "label":  "Inicio de Obra"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_43_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_43_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_43_fin_3.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_43_fin_4.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  44,
@@ -3016,7 +5997,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "VARIAS Col.S",
-        "foto":  "assets/img/obras/ev_44_fin.jpg",
+        "foto":  "assets/img/obras/ev_44_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.844472,
@@ -3075,10 +6056,66 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-08-01 al 2022-08-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en San Francisco del Arenal, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_44_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_44_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_44_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_44_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_44_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_44_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_44_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_44_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_44_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_44_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_44_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_44_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_44_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_44_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_44_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_44_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_44_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  45,
@@ -3096,7 +6133,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "VARIAS Col.S",
-        "foto":  "assets/img/obras/ev_45_fin.jpg",
+        "foto":  "assets/img/obras/ev_45_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.8445,
@@ -3147,10 +6184,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-08-01 al 2022-08-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en San Pedro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_45_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_45_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_45_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_45_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_45_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_45_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_45_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_45_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_45_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_45_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_45_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  46,
@@ -3168,7 +6237,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "LA SOLEDAD",
-        "foto":  "assets/img/obras/ev_46_fin.jpg",
+        "foto":  "assets/img/obras/ev_46_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.873671,
@@ -3223,10 +6292,46 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-08-01 al 2022-08-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en La Soledad, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_46_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_46_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_46_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_46_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_46_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_46_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_46_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_46_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_46_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_46_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_46_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_46_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  47,
@@ -3287,7 +6392,16 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "assets/img/obras/fismdf_0104.jpg",
-        "foto_final_label":  "Evidencia Oficial"
+        "foto_final_label":  "Evidencia Oficial",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/fismdf_0104.jpg",
+                                "label":  "Evidencia Oficial"
+                            }
+                        ]
     },
     {
         "id":  48,
@@ -3348,7 +6462,16 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "assets/img/obras/fismdf_0105.jpg",
-        "foto_final_label":  "Evidencia Oficial"
+        "foto_final_label":  "Evidencia Oficial",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/fismdf_0105.jpg",
+                                "label":  "Evidencia Oficial"
+                            }
+                        ]
     },
     {
         "id":  49,
@@ -3366,7 +6489,7 @@ window.OBRAS_DATA = [
         "peticion":  null,
         "distancia":  null,
         "calle":  "CALLE EFRAÍN GONZÁLEZ LUNA",
-        "foto":  "assets/img/obras/ev_49_fin.jpg",
+        "foto":  "assets/img/obras/ev_49_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  null,
         "lat":  21.8881,
@@ -3404,10 +6527,38 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-10-01 al 2022-09-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Alumbrado y Electrificación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Cumbres III, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_49_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_49_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_49_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_49_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_49_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_49_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_49_ini_3.jpg",
+                                 "label":  "Inicio de Obra"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_49_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_49_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_49_fin_3.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  50,
@@ -3468,7 +6619,16 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "assets/img/obras/fismdf_0111.jpg",
-        "foto_final_label":  "Evidencia Oficial"
+        "foto_final_label":  "Evidencia Oficial",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/fismdf_0111.jpg",
+                                "label":  "Evidencia Oficial"
+                            }
+                        ]
     },
     {
         "id":  51,
@@ -3529,7 +6689,16 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "assets/img/obras/fismdf_0112.jpg",
-        "foto_final_label":  "Evidencia Oficial"
+        "foto_final_label":  "Evidencia Oficial",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/fismdf_0112.jpg",
+                                "label":  "Evidencia Oficial"
+                            }
+                        ]
     },
     {
         "id":  52,
@@ -3590,7 +6759,16 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "assets/img/obras/fismdf_0113.jpg",
-        "foto_final_label":  "Evidencia Oficial"
+        "foto_final_label":  "Evidencia Oficial",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/fismdf_0113.jpg",
+                                "label":  "Evidencia Oficial"
+                            }
+                        ]
     },
     {
         "id":  53,
@@ -3608,7 +6786,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "LA SOLEDAD",
-        "foto":  "assets/img/obras/ev_53_fin.jpg",
+        "foto":  "assets/img/obras/ev_53_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.875924,
@@ -3655,10 +6833,50 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-11-01 al 2022-12-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en La Soledad, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_53_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_53_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_53_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_53_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_53_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_53_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_53_ini_3.jpg",
+                                 "label":  "Inicio de Obra"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_53_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_53_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_53_fin_3.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_53_fin_4.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_53_fin_5.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_53_fin_6.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  54,
@@ -3676,7 +6894,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "JARDINES DE LA CRUZ",
-        "foto":  "assets/img/obras/ev_54_fin.jpg",
+        "foto":  "assets/img/obras/ev_54_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.878013,
@@ -3723,10 +6941,26 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-11-15 al 2022-12-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Jardines de la Cruz, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_54_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_54_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_54_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_54_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_54_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_54_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_54_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  55,
@@ -3744,7 +6978,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "HEROES",
-        "foto":  "assets/img/obras/ev_55_fin.jpg",
+        "foto":  "assets/img/obras/ev_55_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.879757,
@@ -3791,10 +7025,30 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-11-15 al 2022-12-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Heroes, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_55_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_55_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_55_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_55_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_55_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_55_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_55_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_55_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  56,
@@ -3812,7 +7066,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "HEROES",
-        "foto":  "assets/img/obras/ev_56_fin.jpg",
+        "foto":  "assets/img/obras/ev_56_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.8781,
@@ -3859,10 +7113,30 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-11-15 al 2022-12-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Heroes, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_56_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_56_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_56_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_56_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_56_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_56_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_56_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_56_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  57,
@@ -3880,7 +7154,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "VARIAS Col.S",
-        "foto":  "assets/img/obras/ev_57_fin.jpg",
+        "foto":  "assets/img/obras/ev_57_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.847511,
@@ -3947,10 +7221,23 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-11-15 al 2022-12-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Rinconada Santa Monica, Barandales San Jose, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_57_ini.jpg",
-        "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_57_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_inicio":  "",
+        "foto_inicio_label":  "",
+        "foto_final":  "assets/img/obras/ev_57_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_57_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_57_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  58,
@@ -3968,7 +7255,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "DEL CARMEN",
-        "foto":  "assets/img/obras/ev_58_fin.jpg",
+        "foto":  "assets/img/obras/ev_58_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.890209,
@@ -4023,10 +7310,34 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-11-30 al 2022-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Del Carmen, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_58_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_58_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_58_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_58_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_58_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_58_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_58_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_58_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_58_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  59,
@@ -4085,7 +7396,16 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "assets/img/obras/fismdf_0136.jpg",
-        "foto_final_label":  "Evidencia Oficial"
+        "foto_final_label":  "Evidencia Oficial",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/fismdf_0136.jpg",
+                                "label":  "Evidencia Oficial"
+                            }
+                        ]
     },
     {
         "id":  60,
@@ -4103,7 +7423,7 @@ window.OBRAS_DATA = [
         "peticion":  null,
         "distancia":  null,
         "calle":  "VARIAS Col.S",
-        "foto":  "assets/img/obras/ev_60_fin.jpg",
+        "foto":  "assets/img/obras/ev_60_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  null,
         "lat":  21.8807,
@@ -4141,10 +7461,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-12-01 al 2022-12-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Valle de Santa Teresa, Jardines de la Concepcion I y II, Trojes de Oriente1a Seccion, Talamantes Ponce, Centro Comercial Galerias, Valle de las Trojes, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_60_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_60_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_60_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_60_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_60_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_60_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_60_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_60_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_60_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_60_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_60_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  61,
@@ -4162,7 +7514,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "VARIAS Col.S",
-        "foto":  "assets/img/obras/ev_61_fin.jpg",
+        "foto":  "assets/img/obras/ev_61_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.857952,
@@ -4209,10 +7561,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-12-15 al 2022-12-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Martinez Dominguez, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_61_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_61_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_61_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_61_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_61_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_61_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_61_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_61_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_61_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_61_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_61_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  62,
@@ -4230,7 +7614,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "ZONA CENTRO",
-        "foto":  "assets/img/obras/ev_62_fin.jpg",
+        "foto":  "assets/img/obras/ev_62_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.886346,
@@ -4277,10 +7661,38 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2022-12-15 al 2022-12-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_62_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_62_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_62_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_62_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_62_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_62_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_62_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_62_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_62_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_62_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  63,
@@ -4341,7 +7753,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  64,
@@ -4402,7 +7820,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  65,
@@ -4463,7 +7887,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  66,
@@ -4524,7 +7954,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  67,
@@ -4585,7 +8021,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  68,
@@ -4646,7 +8088,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  69,
@@ -4707,7 +8155,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  70,
@@ -4768,7 +8222,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  71,
@@ -4829,7 +8289,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  72,
@@ -4890,7 +8356,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  73,
@@ -4951,7 +8423,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  74,
@@ -5012,7 +8490,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  75,
@@ -5073,7 +8557,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  76,
@@ -5134,7 +8624,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  77,
@@ -5195,7 +8691,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  78,
@@ -5256,7 +8758,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  79,
@@ -5317,7 +8825,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  80,
@@ -5378,7 +8892,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  81,
@@ -5439,7 +8959,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  82,
@@ -5500,7 +9026,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  83,
@@ -5561,7 +9093,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  84,
@@ -5622,7 +9160,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  85,
@@ -5683,7 +9227,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  86,
@@ -5744,7 +9294,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  87,
@@ -5805,7 +9361,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  88,
@@ -5864,7 +9426,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  89,
@@ -5932,7 +9500,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  90,
@@ -6016,7 +9590,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  91,
@@ -6075,7 +9655,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  92,
@@ -6143,7 +9729,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  93,
@@ -6235,7 +9827,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  94,
@@ -6296,7 +9894,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  95,
@@ -6357,7 +9961,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  96,
@@ -6418,7 +10028,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  97,
@@ -6486,7 +10102,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  98,
@@ -6554,7 +10176,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  99,
@@ -6622,7 +10250,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  100,
@@ -6683,7 +10317,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  101,
@@ -6763,7 +10403,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  102,
@@ -6822,7 +10468,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  103,
@@ -6890,7 +10542,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  104,
@@ -6951,7 +10609,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  105,
@@ -7019,7 +10683,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  106,
@@ -7080,7 +10750,16 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "assets/img/obras/fismdf_0025.jpg",
-        "foto_final_label":  "Evidencia Oficial"
+        "foto_final_label":  "Evidencia Oficial",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/fismdf_0025.jpg",
+                                "label":  "Evidencia Oficial"
+                            }
+                        ]
     },
     {
         "id":  107,
@@ -7141,7 +10820,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  108,
@@ -7221,7 +10906,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  109,
@@ -7282,7 +10973,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  110,
@@ -7343,7 +11040,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  111,
@@ -7361,7 +11064,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "San Ignacio",
-        "foto":  "assets/img/obras/ev_111_fin.jpg",
+        "foto":  "assets/img/obras/ev_111_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.890553,
@@ -7488,10 +11191,70 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en San Ignacio, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_111_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_111_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_111_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_111_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_111_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_111_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_111_ini_3.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_111_ini_4.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_111_ini_5.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_111_ini_6.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_111_ini_7.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_111_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_111_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_111_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_111_ini_11.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_111_ini_12.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_111_ini_13.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_111_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  112,
@@ -7509,7 +11272,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "San Ignacio",
-        "foto":  "assets/img/obras/ev_112_fin.jpg",
+        "foto":  "assets/img/obras/ev_112_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.8906,
@@ -7628,10 +11391,46 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en San Ignacio, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_112_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_112_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_112_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_112_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_112_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_112_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_112_ini_3.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_112_ini_4.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_112_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_112_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_112_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_112_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  113,
@@ -7649,7 +11448,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "La Barranca de Guadalupe",
-        "foto":  "assets/img/obras/ev_113_fin.jpg",
+        "foto":  "assets/img/obras/ev_113_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.868817,
@@ -7728,10 +11527,58 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en La Barranca de Guadalupe, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_113_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_113_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_113_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_113_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_113_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_113_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_113_ini_3.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_113_ini_4.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_113_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_113_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_113_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_113_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_113_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_113_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_113_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  114,
@@ -7749,7 +11596,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Barranca de Guadalupe",
-        "foto":  "assets/img/obras/ev_114_fin.jpg",
+        "foto":  "assets/img/obras/ev_114_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.868813,
@@ -7800,10 +11647,66 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Barranca de Guadalupe, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_114_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_114_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_114_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_114_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_114_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_114_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_114_ini_3.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_114_ini_4.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_114_ini_5.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_114_ini_6.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_114_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_114_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_114_ini_9.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_114_ini_10.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_114_ini_11.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_114_ini_12.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_114_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  115,
@@ -7821,7 +11724,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "La Soledad",
-        "foto":  "assets/img/obras/ev_115_fin.jpg",
+        "foto":  "assets/img/obras/ev_115_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.884476,
@@ -7868,10 +11771,22 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en La Soledad, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_115_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_115_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_115_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_115_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_115_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_115_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  116,
@@ -7889,7 +11804,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "La Soledad",
-        "foto":  "assets/img/obras/ev_116_fin.jpg",
+        "foto":  "assets/img/obras/ev_116_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.884481,
@@ -7936,10 +11851,26 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en La Soledad, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_116_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_116_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_116_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_116_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_116_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_116_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_116_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  117,
@@ -7957,7 +11888,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Mirador de las Culturas, Rodolfo Landeros",
-        "foto":  "assets/img/obras/ev_117_fin.jpg",
+        "foto":  "assets/img/obras/ev_117_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.91385,
@@ -7997,10 +11928,38 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Mirador de las Culturas, Rodolfo Landeros, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_117_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_117_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_117_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_117_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_117_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_117_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_117_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_117_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_117_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_117_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  118,
@@ -8018,7 +11977,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "El Riego",
-        "foto":  "assets/img/obras/ev_118_fin.jpg",
+        "foto":  "assets/img/obras/ev_118_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.893184,
@@ -8097,10 +12056,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en El Riego, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_118_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_118_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_118_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_118_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_118_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_118_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_118_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_118_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_118_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_118_fin_3.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_118_fin_4.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  119,
@@ -8118,7 +12109,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Ojocaliente I",
-        "foto":  "assets/img/obras/ev_119_fin.jpg",
+        "foto":  "assets/img/obras/ev_119_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.891257,
@@ -8269,10 +12260,38 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Ojocaliente I, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_119_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_119_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_119_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_119_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_119_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_119_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_119_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_119_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_119_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_119_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  120,
@@ -8290,7 +12309,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Miradores de Santa Elena",
-        "foto":  "assets/img/obras/ev_120_fin.jpg",
+        "foto":  "assets/img/obras/ev_120_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.91236,
@@ -8330,10 +12349,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Miradores de Santa Elena, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_120_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_120_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_120_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_120_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_120_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_120_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_120_ini_3.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_120_ini_4.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_120_ini_5.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_120_ini_6.jpg",
+                                 "label":  "Inicio de Obra"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_120_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  121,
@@ -8351,7 +12402,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Lunaria, Reencuentro",
-        "foto":  "assets/img/obras/ev_121_fin.jpg",
+        "foto":  "assets/img/obras/ev_121_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.841746,
@@ -8391,10 +12442,26 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Lunaria, Reencuentro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_121_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_121_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_121_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_121_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_121_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_121_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_121_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  122,
@@ -8455,7 +12522,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  123,
@@ -8516,7 +12589,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  124,
@@ -8534,7 +12613,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Mujeres Ilustres",
-        "foto":  "assets/img/obras/ev_124_fin.jpg",
+        "foto":  "assets/img/obras/ev_124_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.824381,
@@ -8574,10 +12653,22 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Mujeres Ilustres, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_124_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_124_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_124_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_124_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_124_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_124_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  125,
@@ -8595,7 +12686,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Cartagena",
-        "foto":  "assets/img/obras/ev_125_fin.jpg",
+        "foto":  "assets/img/obras/ev_125_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.937646,
@@ -8635,10 +12726,22 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Cartagena, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_125_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_125_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_125_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_125_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_125_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_125_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  126,
@@ -8656,7 +12759,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "El Riego",
-        "foto":  "assets/img/obras/ev_126_fin.jpg",
+        "foto":  "assets/img/obras/ev_126_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.893908,
@@ -8719,10 +12822,50 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en El Riego, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_126_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_126_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_126_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_126_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_126_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_126_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_126_ini_3.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_126_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_126_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_126_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_126_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_126_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_126_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  127,
@@ -8783,7 +12926,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  128,
@@ -8844,7 +12993,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  129,
@@ -8862,7 +13017,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Jesus Gomez Portugal",
-        "foto":  "assets/img/obras/ev_129_fin.jpg",
+        "foto":  "assets/img/obras/ev_129_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.8723,
@@ -8902,10 +13057,54 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Jesus Gomez Portugal, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_129_ini.jpg",
-        "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_129_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_inicio":  "assets/img/obras/ev_129_ini_1.jpg",
+        "foto_inicio_label":  "Evidencia Inicial",
+        "foto_final":  "assets/img/obras/ev_129_fin_1.jpg",
+        "foto_final_label":  "Evidencia Final",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_129_ini_1.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_129_ini_2.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_129_ini_3.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_129_ini_4.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_129_ini_5.jpg",
+                                 "label":  "Evidencia Inicial"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_129_fin_1.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_129_fin_2.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_129_fin_3.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_129_fin_4.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_129_fin_5.jpg",
+                                "label":  "Evidencia Final"
+                            }
+                        ]
     },
     {
         "id":  130,
@@ -8966,7 +13165,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  131,
@@ -8984,7 +13189,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Norias de Ojocaliente",
-        "foto":  "assets/img/obras/ev_131_fin.jpg",
+        "foto":  "assets/img/obras/ev_131_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.889709,
@@ -9024,10 +13229,38 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Norias de Ojocaliente, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_131_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_131_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_131_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_131_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_131_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_131_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_131_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_131_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_131_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_131_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  132,
@@ -9045,7 +13278,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Norias de Ojocaliente",
-        "foto":  "assets/img/obras/ev_132_fin.jpg",
+        "foto":  "assets/img/obras/ev_132_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.889946,
@@ -9092,10 +13325,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Norias de Ojocaliente, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_132_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_132_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_132_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_132_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_132_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_132_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_132_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_132_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_132_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_132_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_132_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  133,
@@ -9113,7 +13378,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Norias de Ojocaliente",
-        "foto":  "assets/img/obras/ev_133_fin.jpg",
+        "foto":  "assets/img/obras/ev_133_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.889388,
@@ -9153,10 +13418,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Norias de Ojocaliente, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_133_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_133_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_133_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_133_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_133_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_133_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_133_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_133_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_133_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_133_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_133_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  134,
@@ -9174,7 +13471,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Norias de Ojocaliente",
-        "foto":  "assets/img/obras/ev_134_fin.jpg",
+        "foto":  "assets/img/obras/ev_134_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.88938,
@@ -9221,10 +13518,46 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Norias de Ojocaliente, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_134_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_134_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_134_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_134_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_134_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_134_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_134_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_134_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_134_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_134_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_134_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_134_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  135,
@@ -9242,7 +13575,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Altavista",
-        "foto":  "assets/img/obras/ev_135_fin.jpg",
+        "foto":  "assets/img/obras/ev_135_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.892172,
@@ -9282,10 +13615,54 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Altavista, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_135_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_135_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_135_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_135_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_135_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_135_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_135_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_135_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_135_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_135_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_135_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_135_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_135_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_135_fin_5.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  136,
@@ -9303,7 +13680,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Insurgentes",
-        "foto":  "assets/img/obras/ev_136_fin.jpg",
+        "foto":  "assets/img/obras/ev_136_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.849344,
@@ -9343,10 +13720,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Insurgentes, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_136_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_136_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_136_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_136_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_136_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_136_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_136_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_136_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_136_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_136_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_136_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  137,
@@ -9364,7 +13773,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Insurgentes",
-        "foto":  "assets/img/obras/ev_137_fin.jpg",
+        "foto":  "assets/img/obras/ev_137_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.849177,
@@ -9404,10 +13813,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Insurgentes, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_137_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_137_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_137_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_137_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_137_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_137_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_137_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_137_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_137_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_137_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_137_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  138,
@@ -9425,7 +13866,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "San Antonio de Peñuelas",
-        "foto":  "assets/img/obras/ev_138_fin.jpg",
+        "foto":  "assets/img/obras/ev_138_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.879,
@@ -9465,10 +13906,38 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en San Antonio de Peñuelas, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_138_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_138_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_138_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_138_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_138_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_138_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_138_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_138_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_138_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_138_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  139,
@@ -9486,7 +13955,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Los Pericos, Tiara",
-        "foto":  "assets/img/obras/ev_139_fin.jpg",
+        "foto":  "assets/img/obras/ev_139_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.905015,
@@ -9526,10 +13995,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Los Pericos, Tiara, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_139_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_139_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_139_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_139_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_139_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_139_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_139_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_139_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_139_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_139_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_139_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  140,
@@ -9547,7 +14048,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Mirador de las Culturas",
-        "foto":  "assets/img/obras/ev_140_fin.jpg",
+        "foto":  "assets/img/obras/ev_140_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.910298,
@@ -9587,10 +14088,38 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Mirador de las Culturas, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_140_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_140_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_140_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_140_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_140_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_140_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_140_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_140_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_140_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_140_fin_3.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  141,
@@ -9608,7 +14137,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Municipio Libre",
-        "foto":  "assets/img/obras/ev_141_fin.jpg",
+        "foto":  "assets/img/obras/ev_141_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.8979,
@@ -9648,10 +14177,27 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Municipio Libre, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_141_ini.jpg",
-        "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_141_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_inicio":  "",
+        "foto_inicio_label":  "",
+        "foto_final":  "assets/img/obras/ev_141_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_141_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_141_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_141_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  142,
@@ -9669,7 +14215,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Belago Residence",
-        "foto":  "assets/img/obras/ev_142_fin.jpg",
+        "foto":  "assets/img/obras/ev_142_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.9077,
@@ -9709,10 +14255,27 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Belago Residence, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_142_ini.jpg",
-        "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_142_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_inicio":  "",
+        "foto_inicio_label":  "",
+        "foto_final":  "assets/img/obras/ev_142_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_142_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_142_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_142_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  143,
@@ -9730,7 +14293,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Bona Gens",
-        "foto":  "assets/img/obras/ev_143_fin.jpg",
+        "foto":  "assets/img/obras/ev_143_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.8754,
@@ -9770,10 +14333,23 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Bona Gens, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_143_ini.jpg",
-        "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_143_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_inicio":  "",
+        "foto_inicio_label":  "",
+        "foto_final":  "assets/img/obras/ev_143_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_143_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_143_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  144,
@@ -9791,7 +14367,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Rodolfo Landeros Gallegos",
-        "foto":  "assets/img/obras/ev_144_fin.jpg",
+        "foto":  "assets/img/obras/ev_144_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.90353,
@@ -9838,10 +14414,38 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Rodolfo Landeros Gallegos, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_144_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_144_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_144_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_144_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_144_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_144_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_144_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_144_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_144_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_144_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  145,
@@ -9859,7 +14463,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Valle de los Cactus",
-        "foto":  "assets/img/obras/ev_145_fin.jpg",
+        "foto":  "assets/img/obras/ev_145_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.869414,
@@ -9898,10 +14502,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2023-04-15 al 2023-11-30",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Valle de los Cactus, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_145_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_145_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_145_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_145_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_145_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_145_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_145_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_145_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_145_fin_3.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_145_fin_4.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_145_fin_5.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  146,
@@ -9962,7 +14598,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  147,
@@ -10023,7 +14665,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  148,
@@ -10084,7 +14732,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  149,
@@ -10145,7 +14799,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  150,
@@ -10206,7 +14866,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  151,
@@ -10266,7 +14932,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  152,
@@ -10327,7 +14999,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  153,
@@ -10388,7 +15066,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  154,
@@ -10449,7 +15133,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  155,
@@ -10510,7 +15200,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  156,
@@ -10571,7 +15267,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  157,
@@ -10632,7 +15334,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  158,
@@ -10693,7 +15401,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  159,
@@ -10754,7 +15468,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  160,
@@ -10815,7 +15535,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  161,
@@ -10876,7 +15602,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  162,
@@ -10937,7 +15669,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  163,
@@ -10998,7 +15736,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  164,
@@ -11059,7 +15803,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  165,
@@ -11120,7 +15870,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  166,
@@ -11181,7 +15937,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  167,
@@ -11242,7 +16004,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  168,
@@ -11303,7 +16071,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  169,
@@ -11364,7 +16138,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  170,
@@ -11425,7 +16205,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  171,
@@ -11486,7 +16272,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  172,
@@ -11547,7 +16339,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  173,
@@ -11608,7 +16406,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  174,
@@ -11669,7 +16473,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  175,
@@ -11737,7 +16547,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  176,
@@ -11798,7 +16614,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  177,
@@ -11866,7 +16688,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  178,
@@ -11934,7 +16762,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  179,
@@ -11995,7 +16829,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  180,
@@ -12056,7 +16896,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  181,
@@ -12117,7 +16963,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  182,
@@ -12178,7 +17030,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  183,
@@ -12239,7 +17097,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  184,
@@ -12300,7 +17164,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  185,
@@ -12359,7 +17229,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  186,
@@ -12420,7 +17296,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  187,
@@ -12488,7 +17370,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  188,
@@ -12549,7 +17437,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  189,
@@ -12610,7 +17504,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  190,
@@ -12671,7 +17571,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  191,
@@ -12738,7 +17644,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  192,
@@ -12806,7 +17718,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  193,
@@ -12874,7 +17792,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  194,
@@ -12966,7 +17890,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  195,
@@ -13027,7 +17957,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  196,
@@ -13088,7 +18024,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  197,
@@ -13149,7 +18091,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  198,
@@ -13210,7 +18158,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  199,
@@ -13278,7 +18232,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  200,
@@ -13346,7 +18306,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  201,
@@ -13418,7 +18384,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  202,
@@ -13486,7 +18458,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  203,
@@ -13504,7 +18482,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Mujeres Ilustres",
-        "foto":  "assets/img/obras/ev_203_fin.jpg",
+        "foto":  "assets/img/obras/ev_203_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.848218,
@@ -13569,10 +18547,38 @@ window.OBRAS_DATA = [
                                 "poblacion_directa":  2142,
                                 "poblacion_indirecta":  9440
                             },
-        "foto_inicio":  "assets/img/obras/ev_203_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_203_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_203_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_203_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_203_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_203_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_203_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_203_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_203_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_203_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  204,
@@ -13651,7 +18657,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  205,
@@ -13730,7 +18742,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  206,
@@ -13748,7 +18766,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Varias Colonias (ZAP)",
-        "foto":  "assets/img/obras/ev_206_fin.jpg",
+        "foto":  "assets/img/obras/ev_206_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.882,
@@ -13806,10 +18824,26 @@ window.OBRAS_DATA = [
                                 "poblacion_directa":  3662,
                                 "poblacion_indirecta":  959
                             },
-        "foto_inicio":  "assets/img/obras/ev_206_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_206_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_206_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_206_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_206_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_206_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_206_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  207,
@@ -13827,7 +18861,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Mujeres Ilustres",
-        "foto":  "assets/img/obras/ev_207_fin.jpg",
+        "foto":  "assets/img/obras/ev_207_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.8485,
@@ -13892,10 +18926,38 @@ window.OBRAS_DATA = [
                                 "poblacion_directa":  2142,
                                 "poblacion_indirecta":  9440
                             },
-        "foto_inicio":  "assets/img/obras/ev_207_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_207_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_207_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_207_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_207_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_207_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_207_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_207_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_207_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_207_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  208,
@@ -13913,7 +18975,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Mirador de las Culturas II",
-        "foto":  "assets/img/obras/ev_208_fin.jpg",
+        "foto":  "assets/img/obras/ev_208_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.9056,
@@ -13971,10 +19033,38 @@ window.OBRAS_DATA = [
                                 "poblacion_directa":  1222,
                                 "poblacion_indirecta":  5149
                             },
-        "foto_inicio":  "assets/img/obras/ev_208_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_208_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_208_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_208_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_208_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_208_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_208_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_208_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_208_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_208_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  209,
@@ -13992,7 +19082,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Los Pericos",
-        "foto":  "assets/img/obras/ev_209_fin.jpg",
+        "foto":  "assets/img/obras/ev_209_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.9125,
@@ -14057,10 +19147,42 @@ window.OBRAS_DATA = [
                                 "poblacion_directa":  6354,
                                 "poblacion_indirecta":  6894
                             },
-        "foto_inicio":  "assets/img/obras/ev_209_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_209_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_209_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_209_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_209_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_209_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_209_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_209_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_209_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_209_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_209_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  210,
@@ -14078,7 +19200,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Lomas de Oriente",
-        "foto":  "assets/img/obras/ev_210_fin.jpg",
+        "foto":  "assets/img/obras/ev_210_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.892,
@@ -14143,10 +19265,46 @@ window.OBRAS_DATA = [
                                 "poblacion_directa":  957,
                                 "poblacion_indirecta":  14279
                             },
-        "foto_inicio":  "assets/img/obras/ev_210_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_210_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_210_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_210_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_210_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_210_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_210_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_210_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_210_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_210_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_210_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_210_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  211,
@@ -14164,7 +19322,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "El Riego / Santa Anita",
-        "foto":  "assets/img/obras/ev_211_fin.jpg",
+        "foto":  "assets/img/obras/ev_211_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.8965,
@@ -14229,10 +19387,34 @@ window.OBRAS_DATA = [
                                 "poblacion_directa":  1278,
                                 "poblacion_indirecta":  8866
                             },
-        "foto_inicio":  "assets/img/obras/ev_211_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_211_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_211_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_211_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_211_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_211_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_211_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_211_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_211_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  212,
@@ -14250,7 +19432,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Los Laureles II",
-        "foto":  "assets/img/obras/ev_212_fin.jpg",
+        "foto":  "assets/img/obras/ev_212_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.893,
@@ -14308,10 +19490,38 @@ window.OBRAS_DATA = [
                                 "poblacion_directa":  4576,
                                 "poblacion_indirecta":  15102
                             },
-        "foto_inicio":  "assets/img/obras/ev_212_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_212_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_212_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_212_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_212_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_212_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_212_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_212_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_212_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_212_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  213,
@@ -14329,7 +19539,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Fracc. Gómez Portugal",
-        "foto":  "assets/img/obras/ev_213_fin.jpg",
+        "foto":  "assets/img/obras/ev_213_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.859852,
@@ -14387,10 +19597,46 @@ window.OBRAS_DATA = [
                                 "poblacion_directa":  1085,
                                 "poblacion_indirecta":  4165
                             },
-        "foto_inicio":  "assets/img/obras/ev_213_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_213_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_213_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_213_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_213_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_213_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_213_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_213_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_213_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_213_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_213_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_213_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  214,
@@ -14408,7 +19654,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Altavista",
-        "foto":  "assets/img/obras/ev_214_fin.jpg",
+        "foto":  "assets/img/obras/ev_214_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.8962,
@@ -14466,10 +19712,34 @@ window.OBRAS_DATA = [
                                 "poblacion_directa":  1212,
                                 "poblacion_indirecta":  2894
                             },
-        "foto_inicio":  "assets/img/obras/ev_214_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_214_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_214_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_214_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_214_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_214_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_214_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_214_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_214_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  215,
@@ -14487,7 +19757,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Ojocaliente I",
-        "foto":  "assets/img/obras/ev_215_fin.jpg",
+        "foto":  "assets/img/obras/ev_215_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.8845,
@@ -14541,10 +19811,38 @@ window.OBRAS_DATA = [
                                 "poblacion_directa":  2508,
                                 "poblacion_indirecta":  3640
                             },
-        "foto_inicio":  "assets/img/obras/ev_215_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_215_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_215_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_215_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_215_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_215_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_215_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_215_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_215_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_215_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  216,
@@ -14562,7 +19860,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "José López Portillo",
-        "foto":  "assets/img/obras/ev_216_fin.jpg",
+        "foto":  "assets/img/obras/ev_216_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.868,
@@ -14627,10 +19925,22 @@ window.OBRAS_DATA = [
                                 "poblacion_directa":  1255,
                                 "poblacion_indirecta":  3369
                             },
-        "foto_inicio":  "assets/img/obras/ev_216_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_216_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_216_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_216_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_216_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_216_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  217,
@@ -14648,7 +19958,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Los Pericos",
-        "foto":  "assets/img/obras/ev_217_fin.jpg",
+        "foto":  "assets/img/obras/ev_217_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.913,
@@ -14713,10 +20023,50 @@ window.OBRAS_DATA = [
                                 "poblacion_directa":  6354,
                                 "poblacion_indirecta":  6894
                             },
-        "foto_inicio":  "assets/img/obras/ev_217_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_217_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_217_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_217_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_217_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_217_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_217_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_217_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_217_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_217_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_217_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_217_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_217_fin_5.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  218,
@@ -14734,7 +20084,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Los Pericos",
-        "foto":  "assets/img/obras/ev_218_fin.jpg",
+        "foto":  "assets/img/obras/ev_218_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  21.914,
@@ -14799,10 +20149,42 @@ window.OBRAS_DATA = [
                                 "poblacion_directa":  2575,
                                 "poblacion_indirecta":  10673
                             },
-        "foto_inicio":  "assets/img/obras/ev_218_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_218_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_218_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_218_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_218_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_218_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_218_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_218_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_218_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_218_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_218_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  219,
@@ -14881,7 +20263,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  220,
@@ -14960,7 +20348,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  221,
@@ -15039,7 +20433,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  222,
@@ -15118,7 +20518,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  223,
@@ -15202,7 +20608,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  224,
@@ -15292,7 +20704,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  225,
@@ -15374,7 +20792,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  226,
@@ -15458,7 +20882,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  227,
@@ -15544,7 +20974,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  228,
@@ -15630,7 +21066,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  229,
@@ -15716,7 +21158,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  230,
@@ -15802,7 +21250,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  231,
@@ -15888,7 +21342,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  232,
@@ -15967,7 +21427,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  233,
@@ -16046,7 +21512,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  234,
@@ -16125,7 +21597,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  235,
@@ -16204,7 +21682,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  236,
@@ -16283,7 +21767,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  237,
@@ -16339,7 +21829,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  238,
@@ -16395,7 +21891,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  239,
@@ -16451,7 +21953,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  240,
@@ -16507,7 +22015,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  241,
@@ -16525,7 +22039,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de la Línea de Distribución de Agua Potable del Pozo R-023A, Tramo: De Av. Guadalupe Nájera Jiménez a Calle Paraguay, Com. Calvillito",
-        "foto":  "assets/img/obras/ev_241_fin.jpg",
+        "foto":  "assets/img/obras/ev_241_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.837829,
@@ -16562,10 +22076,22 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Calvillito, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_241_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_241_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_241_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_241_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_241_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_241_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  242,
@@ -16583,7 +22109,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Rehabilitación de la Red de Agua Potable, en los Fracc. Lomas del Ajedrez, Mujeres Ilustres, Fundadores, Reencuentro. Paquete 1",
-        "foto":  "assets/img/obras/ev_242_fin.jpg",
+        "foto":  "assets/img/obras/ev_242_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.846764,
@@ -16620,10 +22146,22 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Lomas del Ajedrez, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_242_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_242_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_242_fin.jpg",
-        "foto_final_label":  "Evidencia Final"
+        "foto_final":  "assets/img/obras/ev_242_fin_1.jpg",
+        "foto_final_label":  "Evidencia Final",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_242_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_242_fin_1.jpg",
+                                "label":  "Evidencia Final"
+                            }
+                        ]
     },
     {
         "id":  243,
@@ -16641,7 +22179,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de la Red de Agua Potable en Carretera No. 13 (Cerca de los Ruelas), Av. Guadalupe Nájera Jiménez y Calle el Mezquital, Com. Calvillito",
-        "foto":  "assets/img/obras/ev_243_fin.jpg",
+        "foto":  "assets/img/obras/ev_243_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.837873,
@@ -16678,10 +22216,22 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Calvillito, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_243_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_243_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_243_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_243_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_243_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_243_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  244,
@@ -16699,7 +22249,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Rehabilitación de la Línea de Distribución en Av. Convención de 1914 Nte., Tramo de Calle 20 de Noviembre a Calle Aquiles Serdán, Zona Centro",
-        "foto":  "assets/img/obras/ev_244_fin.jpg",
+        "foto":  "assets/img/obras/ev_244_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.899124,
@@ -16734,10 +22284,22 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_244_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_244_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_244_fin.jpg",
-        "foto_final_label":  "Evidencia Final"
+        "foto_final":  "assets/img/obras/ev_244_fin_1.jpg",
+        "foto_final_label":  "Evidencia Final",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_244_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_244_fin_1.jpg",
+                                "label":  "Evidencia Final"
+                            }
+                        ]
     },
     {
         "id":  245,
@@ -16755,7 +22317,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Rehabilitación de la Red de Agua Potable, Paquete 1, Col. España",
-        "foto":  "assets/img/obras/ev_245_fin.jpg",
+        "foto":  "assets/img/obras/ev_245_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.865655,
@@ -16792,10 +22354,22 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Col. España, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_245_ini.jpg",
-        "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_245_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_inicio":  "assets/img/obras/ev_245_ini_1.jpg",
+        "foto_inicio_label":  "Inicio / En Proceso",
+        "foto_final":  "assets/img/obras/ev_245_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_245_ini_1.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_245_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  246,
@@ -16851,7 +22425,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  247,
@@ -16907,7 +22487,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  248,
@@ -16925,7 +22511,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Rehabilitación de la Red de Agua Potable en Varias Calles de las Colonias: Buenos Aires, Miravalle y Altavista, Paquete 1",
-        "foto":  "assets/img/obras/ev_248_fin.jpg",
+        "foto":  "assets/img/obras/ev_248_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.893447,
@@ -16962,10 +22548,22 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Altavista, Buenos Aires, Miravalle, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_248_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_248_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_248_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_248_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_248_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_248_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  249,
@@ -16983,7 +22581,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Rehabilitación de la Red de Agua Potable en Varias Calles de los Fracc. Gámez y Barrio la Salud, Paquete 1",
-        "foto":  "assets/img/obras/ev_249_fin.jpg",
+        "foto":  "assets/img/obras/ev_249_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.877461,
@@ -17020,10 +22618,22 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Gámez y Barrio la Salud, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_249_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_249_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_249_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_249_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_249_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_249_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  250,
@@ -17041,7 +22651,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Rehabilitación de la Red de Agua Potable, Paquete 1, Col. J. Guadalupe Peralta Gámez",
-        "foto":  "assets/img/obras/ev_250_fin.jpg",
+        "foto":  "assets/img/obras/ev_250_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.873833,
@@ -17078,10 +22688,30 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en J. Guadalupe Peralta Gámez, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_250_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_250_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_250_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_250_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_250_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_250_ini_2.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_250_ini_3.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_250_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  251,
@@ -17099,7 +22729,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Rehabilitación de la Red de Agua Potable, Paquete 1, Col. Insurgentes",
-        "foto":  "assets/img/obras/ev_251_fin.jpg",
+        "foto":  "assets/img/obras/ev_251_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.851855,
@@ -17136,10 +22766,22 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Insurgentes, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_251_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_251_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_251_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_251_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_251_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_251_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  252,
@@ -17195,7 +22837,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  253,
@@ -17251,7 +22899,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  254,
@@ -17269,7 +22923,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Varias Colonias (ZAP)",
-        "foto":  "assets/img/obras/ev_254_fin.jpg",
+        "foto":  "assets/img/obras/ev_254_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.882079,
@@ -17306,8 +22960,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_254_fin.jpg",
-        "foto_final_label":  "Evidencia Final"
+        "foto_final":  "assets/img/obras/ev_254_fin_1.jpg",
+        "foto_final_label":  "Evidencia Final",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_254_fin_1.jpg",
+                                "label":  "Evidencia Final"
+                            }
+                        ]
     },
     {
         "id":  255,
@@ -17363,7 +23026,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  256,
@@ -17419,7 +23088,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  257,
@@ -17437,7 +23112,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Zona Centro",
-        "foto":  "assets/img/obras/ev_257_fin.jpg",
+        "foto":  "assets/img/obras/ev_257_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.8826,
@@ -17472,10 +23147,23 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_257_ini.jpg",
-        "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_257_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_inicio":  "",
+        "foto_inicio_label":  "",
+        "foto_final":  "assets/img/obras/ev_257_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_257_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_257_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  258,
@@ -17531,7 +23219,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  259,
@@ -17587,7 +23281,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  260,
@@ -17643,7 +23343,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  261,
@@ -17719,7 +23425,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  262,
@@ -17737,7 +23449,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Pavimento Hidráulico en Av. Mariano Hidalgo, Ambas Calzadas, Tramo: Entre Av. Carmen Serdán y Av. Luisa Fernández Villa, Col. Fundadores",
-        "foto":  "assets/img/obras/ev_262_fin.jpg",
+        "foto":  "assets/img/obras/ev_262_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.849507,
@@ -17774,10 +23486,34 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Fundadores, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_262_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_262_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_262_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_262_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_262_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_262_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_262_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_262_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_262_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  263,
@@ -17795,7 +23531,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Carpeta Asfáltica en Calle Carlos Fuentes Mares, Tramo: De Calle Vicente Rojo a Av. Siglo XXI, Col. Pintores Mexicanos",
-        "foto":  "assets/img/obras/ev_263_fin.jpg",
+        "foto":  "assets/img/obras/ev_263_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.921092,
@@ -17832,10 +23568,30 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Pintores Mexicanos, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_263_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_263_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_263_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_263_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_263_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_263_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_263_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_263_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  264,
@@ -17853,7 +23609,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Carpeta Asfáltica en Calle Pedro Coronel, Tramo: De Calle Frida Kahlo a Calle Rafael Coronel, Col. Pintores Mexicanos",
-        "foto":  "assets/img/obras/ev_264_fin.jpg",
+        "foto":  "assets/img/obras/ev_264_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.918988,
@@ -17890,10 +23646,62 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Pintores Mexicanos, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_264_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_264_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_264_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_264_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_264_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_264_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_264_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_264_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_264_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_264_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_264_ini_7.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_264_ini_8.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_264_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_264_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_264_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_264_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  265,
@@ -17911,7 +23719,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Carpeta Asfáltica en Calle Ocote, Tramo: Entre Av. San Gabriel y Calle la Barranca, Col. Ojocaliente III",
-        "foto":  "assets/img/obras/ev_265_fin.jpg",
+        "foto":  "assets/img/obras/ev_265_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.874918,
@@ -17948,10 +23756,30 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Ojocaliente III, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_265_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_265_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_265_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_265_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_265_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_265_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_265_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_265_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  266,
@@ -17969,7 +23797,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Pavimento Hidráulico en Calle San Cosme, Tramo: Entre Calle San Marcos y Calle San Jorge, Col. los Pericos",
-        "foto":  "assets/img/obras/ev_266_fin.jpg",
+        "foto":  "assets/img/obras/ev_266_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.900379,
@@ -18006,10 +23834,38 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Los Pericos, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_266_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_266_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_266_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_266_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_266_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_266_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_266_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_266_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_266_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_266_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  267,
@@ -18027,7 +23883,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Pavimento Hidráulico en Calle San Marcos, Tramo: Entre Calle San Cosme y Calle San Lucas, Col. los Pericos",
-        "foto":  "assets/img/obras/ev_267_fin.jpg",
+        "foto":  "assets/img/obras/ev_267_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.900628,
@@ -18063,10 +23919,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Los Pericos, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_267_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_267_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_267_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_267_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_267_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_267_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_267_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_267_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_267_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_267_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_267_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  268,
@@ -18084,7 +23972,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Calle Cerro el Tenayo, entre Av. Salvador Rangel López y Calle Montes de Toledo",
-        "foto":  "assets/img/obras/ev_268_fin.jpg",
+        "foto":  "assets/img/obras/ev_268_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.945165,
@@ -18121,10 +24009,38 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Villa Montaña, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_268_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_268_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_268_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_268_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_268_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_268_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_268_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_268_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_268_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_268_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  269,
@@ -18142,7 +24058,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Carpeta Asfáltica en Calle el Salitre, entre: Av. Siglo XXI y Calle San Pedro, Col. Ojocaliente III",
-        "foto":  "assets/img/obras/ev_269_fin.jpg",
+        "foto":  "assets/img/obras/ev_269_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.875135,
@@ -18178,10 +24094,34 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Ojocaliente III, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_269_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_269_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_269_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_269_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_269_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_269_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_269_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_269_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_269_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  270,
@@ -18239,7 +24179,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  271,
@@ -18257,7 +24203,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Carpeta Asfáltica en Calle 5 de Febrero, Tramo: Entre Calle Cosio Sur a Calle Poder Legislativo,col. el Llanito",
-        "foto":  "assets/img/obras/ev_271_fin.jpg",
+        "foto":  "assets/img/obras/ev_271_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.877032,
@@ -18294,10 +24240,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en El Llanito, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_271_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_271_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_271_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_271_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_271_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_271_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_271_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_271_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_271_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_271_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_271_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  272,
@@ -18315,7 +24293,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Sobrecarpeta Asfáltica en Calle España, Tramo: Entre Av. de la Convención de 1914 y Calle Cataluña, Col. Barranca de Guadalupe",
-        "foto":  "assets/img/obras/ev_272_fin.jpg",
+        "foto":  "assets/img/obras/ev_272_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.868951,
@@ -18352,10 +24330,50 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Barranca de Guadalupe, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_272_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_272_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_272_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_272_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_272_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_272_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_272_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_272_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_272_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_272_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_272_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_272_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_272_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  273,
@@ -18373,7 +24391,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Carpeta Asfáltica en Calle Zamora, Tramo: Entre Calle Aragón y Calle Salamanca, Col. la España",
-        "foto":  "assets/img/obras/ev_273_fin.jpg",
+        "foto":  "assets/img/obras/ev_273_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.866598,
@@ -18410,10 +24428,46 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en La España, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_273_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_273_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_273_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_273_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_273_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_273_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_273_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_273_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_273_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_273_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_273_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_273_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  274,
@@ -18431,7 +24485,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Pavimento Hidráulico en Calle la Mora, Tramo: Entre Av. la Espiga y Cadenamiento 0+0140.00, Col. el Riego",
-        "foto":  "assets/img/obras/ev_274_fin.jpg",
+        "foto":  "assets/img/obras/ev_274_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.894577,
@@ -18468,10 +24522,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en El Riego, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_274_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_274_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_274_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_274_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_274_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_274_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_274_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_274_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_274_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_274_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_274_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  275,
@@ -18489,7 +24575,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Pavimento Hidráulico y Carpeta Asfáltica Av. Valle de los Romeros, Ambas Calzadas, Tramo: Entre Av. Jesús García Corona y Calle Salvador Durán Castañedo, V.n.s.a. Sector Estación",
-        "foto":  "assets/img/obras/ev_275_fin.jpg",
+        "foto":  "assets/img/obras/ev_275_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.93914,
@@ -18526,10 +24612,30 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Villas de Nuestra Señora de la Asunción (Sector Estación), Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_275_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_275_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_275_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_275_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_275_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_275_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_275_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_275_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  276,
@@ -18547,7 +24653,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Pavimento Hidráulico Calle Atotonilco, Tramo: Entre Calle José Santos Degollado y Calle Mascota, Col. la Soledad",
-        "foto":  "assets/img/obras/ev_276_fin.jpg",
+        "foto":  "assets/img/obras/ev_276_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.878065,
@@ -18586,8 +24692,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en La Soledad, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_276_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_276_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_276_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  277,
@@ -18605,7 +24720,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Pavimento Hidráulico Calle Gladiola, Tramo: Entre Calle Emiliano Zapata y Calle Alcatraz, Com. Norias de Paso Hondo",
-        "foto":  "assets/img/obras/ev_277_fin.jpg",
+        "foto":  "assets/img/obras/ev_277_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.859367,
@@ -18644,8 +24759,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Norias de Paso Hondo, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_277_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_277_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_277_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  278,
@@ -18663,7 +24787,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Av. Paseo de la Biznaga, Esq. Calle Salvador Ramírez Martín del Campo",
-        "foto":  "assets/img/obras/ev_278_fin.jpg",
+        "foto":  "assets/img/obras/ev_278_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.869013,
@@ -18702,8 +24826,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Valle de los Cactus, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_278_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_278_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_278_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  279,
@@ -18721,7 +24854,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Pavimento Hidráulico, Guarniciones y Banquetas en Calle Marcos Coronado, Tramo: Entre Calle Leonardo Muro López y Calle Julian Piñón Valenzuela, Col. Lomas de San José de los Pocitos",
-        "foto":  "assets/img/obras/ev_279_fin.jpg",
+        "foto":  "assets/img/obras/ev_279_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.928012,
@@ -18758,10 +24891,54 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Lomas de San José de los Pocitos, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_279_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_279_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_279_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_279_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_279_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_279_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_279_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_279_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_279_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_279_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_279_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_279_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_279_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_279_fin_4.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  280,
@@ -18779,7 +24956,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Calle Mtro. Juan Arellano, Esq. Calle Clarín",
-        "foto":  "assets/img/obras/ev_280_fin.jpg",
+        "foto":  "assets/img/obras/ev_280_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.896214,
@@ -18815,10 +24992,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Vista de las Cumbres, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_280_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_280_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_280_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_280_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_280_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_280_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_280_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_280_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_280_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_280_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_280_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  281,
@@ -18836,7 +25045,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Paseo de la Biznaga y Salvador Ramírez Martín del Campo",
-        "foto":  "assets/img/obras/ev_281_fin.jpg",
+        "foto":  "assets/img/obras/ev_281_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.869192,
@@ -18873,10 +25082,38 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Valle de los Cactus, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_281_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_281_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_281_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_281_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_281_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_281_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_281_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_281_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_281_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_281_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  282,
@@ -18894,7 +25131,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Banquetas en Av. Mercado de Abastos, Calzada Sur, Tramo: Entre Av. Mahatma Gandhi y Carretera 45 Sur, San Francisco del Arenal",
-        "foto":  "assets/img/obras/ev_282_fin.jpg",
+        "foto":  "assets/img/obras/ev_282_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.832238,
@@ -18931,10 +25168,46 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Centro de Abastos, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_282_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_282_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_282_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_282_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_282_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_282_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_282_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_282_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_282_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_282_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_282_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_282_fin_3.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  283,
@@ -18952,7 +25225,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Banquetas y Guarniciones en Calle Arandas, Tramo: Calzada Poniente entre Calle Tlaquepaque y Calle Zapotlanejo, la Soledad",
-        "foto":  "assets/img/obras/ev_283_fin.jpg",
+        "foto":  "assets/img/obras/ev_283_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.881906,
@@ -18989,10 +25262,42 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en La Soledad, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_283_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_283_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_283_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_283_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_283_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_283_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_283_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_283_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_283_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_283_ini_6.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_283_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  284,
@@ -19010,7 +25315,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Varias Colonias (ZAP)",
-        "foto":  "assets/img/obras/ev_284_fin.jpg",
+        "foto":  "assets/img/obras/ev_284_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.882356,
@@ -19045,10 +25350,34 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_284_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_284_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_284_fin.jpg",
-        "foto_final_label":  "Avance de Obra"
+        "foto_final":  "assets/img/obras/ev_284_fin_1.jpg",
+        "foto_final_label":  "Avance de Obra",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_284_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_284_ini_2.jpg",
+                                 "label":  "Inicio de Obra"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_284_ini_3.jpg",
+                                 "label":  "Inicio de Obra"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_284_fin_1.jpg",
+                                "label":  "Avance de Obra"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_284_fin_2.jpg",
+                                "label":  "Avance de Obra"
+                            }
+                        ]
     },
     {
         "id":  285,
@@ -19066,7 +25395,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Entre Carretera Estatal No. 25 y Calle Manuel Gómez Morín",
-        "foto":  "assets/img/obras/ev_285_fin.jpg",
+        "foto":  "assets/img/obras/ev_285_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "LineString",
         "lat":  22.011746,
@@ -19113,10 +25442,30 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Jaltomate, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_285_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_285_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_285_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_285_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_285_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_285_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_285_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_285_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  286,
@@ -19134,7 +25483,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Av. Poliducto, Esquina Av. Mariano Hidalgo",
-        "foto":  "assets/img/obras/ev_286_fin.jpg",
+        "foto":  "assets/img/obras/ev_286_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.850869,
@@ -19171,10 +25520,34 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Solidaridad IV, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_286_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_286_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_286_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_286_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_286_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_286_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_286_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_286_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_286_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  287,
@@ -19192,7 +25565,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Av. Belisario Domínguez, Esquina Av. Abraham González",
-        "foto":  "assets/img/obras/ev_287_fin.jpg",
+        "foto":  "assets/img/obras/ev_287_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.849245,
@@ -19229,10 +25602,38 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Insurgentes, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_287_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_287_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_287_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_287_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_287_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_287_ini_2.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_287_ini_3.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_287_ini_4.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_287_ini_5.jpg",
+                                 "label":  "En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_287_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  288,
@@ -19250,7 +25651,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Av. Siglo XXI, Esquina Av. Pensadores Mexicanos Oriente",
-        "foto":  "assets/img/obras/ev_288_fin.jpg",
+        "foto":  "assets/img/obras/ev_288_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.915168,
@@ -19287,10 +25688,23 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Cerro Alto, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_288_ini.jpg",
-        "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_288_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_inicio":  "",
+        "foto_inicio_label":  "",
+        "foto_final":  "assets/img/obras/ev_288_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_288_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_288_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  289,
@@ -19346,7 +25760,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  290,
@@ -19402,7 +25822,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  291,
@@ -19420,7 +25846,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Calle Rosalía Monroy, S/N",
-        "foto":  "assets/img/obras/ev_291_fin.jpg",
+        "foto":  "assets/img/obras/ev_291_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.849619,
@@ -19459,8 +25885,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Jose Lopez Portillo, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_291_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_291_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_291_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  292,
@@ -19478,7 +25913,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Calle Dr. Pedro de Alba, Esquina Calle Manolo Martínez",
-        "foto":  "assets/img/obras/ev_292_fin.jpg",
+        "foto":  "assets/img/obras/ev_292_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.873689,
@@ -19517,8 +25952,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Vivienda Popular, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_292_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_292_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_292_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  293,
@@ -19536,7 +25980,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Banquetas y Guarniciones Calle Valladolid y Calle Gral. Guadalupe Victoria, Tramo: Entre Calle Petróleos Mexicanos y Calle Benjamín de la Mora, Col. Zona Centro",
-        "foto":  "assets/img/obras/ev_293_fin.jpg",
+        "foto":  "assets/img/obras/ev_293_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.889408,
@@ -19573,8 +26017,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_293_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_293_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_293_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  294,
@@ -19592,7 +26045,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Pavimento Hidráulico Calzada Oriente de Av. Poliducto, Tramo: Entre Calle Urbanismo y Calle la Salud, Col. José Guadalupe Peralta Gámez",
-        "foto":  "assets/img/obras/ev_294_fin.jpg",
+        "foto":  "assets/img/obras/ev_294_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.870846,
@@ -19631,8 +26084,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en José Guadalupe Peralta Gámez, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_294_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_294_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_294_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  295,
@@ -19650,7 +26112,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Banquetas y Guarniciones Calle Carlos Sagredo, Tramo: Calzada Poniente, entre Calle Guillermo Prieto y Calle Santa Irene, Col. Altavista",
-        "foto":  "assets/img/obras/ev_295_fin.jpg",
+        "foto":  "assets/img/obras/ev_295_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.892265,
@@ -19687,10 +26149,26 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Altavista, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_295_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_295_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_295_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_295_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_295_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_295_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_295_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  296,
@@ -19708,7 +26186,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Calle Hacienda Mesillas, Esquina Calle Hacienda Guayana",
-        "foto":  "assets/img/obras/ev_296_fin.jpg",
+        "foto":  "assets/img/obras/ev_296_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.892499,
@@ -19747,8 +26225,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Haciendas de Aguascalientes, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_296_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_296_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_296_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  297,
@@ -19766,7 +26253,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Av. Parque Vía, de Av. Nazario Ortíz Garza a Calle Teresa de Ávila",
-        "foto":  "assets/img/obras/ev_297_fin.jpg",
+        "foto":  "assets/img/obras/ev_297_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.897703,
@@ -19805,8 +26292,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Santa Anita, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_297_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_297_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_297_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  298,
@@ -19824,7 +26320,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Calle Ofelia Almazán Arias, Esq. Manuel de Jesús Bañuelos Hernández",
-        "foto":  "assets/img/obras/ev_298_fin.jpg",
+        "foto":  "assets/img/obras/ev_298_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  22.001797,
@@ -19861,10 +26357,23 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Las Cañadas, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_298_ini.jpg",
-        "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_298_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_inicio":  "",
+        "foto_inicio_label":  "",
+        "foto_final":  "assets/img/obras/ev_298_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_298_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_298_fin_2.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  299,
@@ -19882,7 +26391,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Varias Colonias (ZAP)",
-        "foto":  "assets/img/obras/ev_299_fin.jpg",
+        "foto":  "assets/img/obras/ev_299_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.884852,
@@ -19919,8 +26428,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_299_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_299_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_299_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  300,
@@ -19938,7 +26456,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Tramo: De Av. Universidad a Av. Fundición",
-        "foto":  "assets/img/obras/ev_300_fin.jpg",
+        "foto":  "assets/img/obras/ev_300_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.902711,
@@ -19975,10 +26493,66 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Fundición, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_300_ini.jpg",
-        "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_300_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_inicio":  "assets/img/obras/ev_300_ini_1.jpg",
+        "foto_inicio_label":  "Inicio / En Proceso",
+        "foto_final":  "assets/img/obras/ev_300_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_300_ini_1.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_300_ini_2.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_300_ini_3.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_300_ini_4.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_300_ini_5.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_300_ini_6.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_300_ini_7.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_300_ini_8.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_300_ini_9.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_300_ini_10.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_300_ini_11.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_300_ini_12.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_300_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  301,
@@ -19996,7 +26570,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Av. Siglo XXI, Esquina con Calle Prosperidad",
-        "foto":  "assets/img/obras/ev_301_fin.jpg",
+        "foto":  "assets/img/obras/ev_301_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.896338,
@@ -20033,10 +26607,26 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Municipio Libre, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_301_ini.jpg",
-        "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_301_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_inicio":  "assets/img/obras/ev_301_ini_1.jpg",
+        "foto_inicio_label":  "Inicio / En Proceso",
+        "foto_final":  "assets/img/obras/ev_301_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_301_ini_1.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_301_ini_2.jpg",
+                                 "label":  "Inicio / En Proceso"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_301_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  302,
@@ -20054,7 +26644,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Banquetas y Guarniciones Calle Prof. Edmundo Gámez Orozco, Tramo: Entre Calle Carlos Barrón y Calle Aquiles Serdán, y Calles Adyacentes, Col. Altavista",
-        "foto":  "assets/img/obras/ev_302_fin.jpg",
+        "foto":  "assets/img/obras/ev_302_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.894898,
@@ -20093,8 +26683,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Altavista, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_302_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_302_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_302_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  303,
@@ -20112,7 +26711,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Banquetas y Guarniciones Calle Prolongación Libertad y Calle Marina Nacional, Tramo: Ambas Calzadas, entre Calle Edmundo Gámez Orozco y Calle Río Morcinique, Col. San Pablo",
-        "foto":  "assets/img/obras/ev_303_fin.jpg",
+        "foto":  "assets/img/obras/ev_303_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.894128,
@@ -20151,8 +26750,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en San Pablo, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_303_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_303_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_303_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  304,
@@ -20170,7 +26778,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Banquetas, Rampas y Guarniciones Calle Larreategui, Tramo: Ambas Calzadas entre Calle Guadalupe Posada y Calle Alamán, Xona Centro",
-        "foto":  "assets/img/obras/ev_304_fin.jpg",
+        "foto":  "assets/img/obras/ev_304_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.88628,
@@ -20209,8 +26817,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Guadalupe, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_304_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_304_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_304_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  305,
@@ -20228,7 +26845,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Varias Colonias (ZAP)",
-        "foto":  "assets/img/obras/ev_305_fin.jpg",
+        "foto":  "assets/img/obras/ev_305_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.881852,
@@ -20265,8 +26882,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_305_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_305_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_305_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  306,
@@ -20322,7 +26948,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  307,
@@ -20380,7 +27012,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  308,
@@ -20398,7 +27036,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Varias Colonias (ZAP)",
-        "foto":  "assets/img/obras/ev_308_fin.jpg",
+        "foto":  "assets/img/obras/ev_308_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.879732,
@@ -20435,8 +27073,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Edificación y Equipamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Zona Centro, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_308_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_308_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_308_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  309,
@@ -20454,7 +27101,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Av. Parque Vía S/N",
-        "foto":  "assets/img/obras/ev_309_fin.jpg",
+        "foto":  "assets/img/obras/ev_309_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.90075,
@@ -20490,10 +27137,22 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2025-02-15 al 2025-10-31",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Espacios Públicos y Deporte orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Santa Anita 4a Sección, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_309_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_309_ini_1.jpg",
         "foto_inicio_label":  "Inicio de Obra",
-        "foto_final":  "assets/img/obras/ev_309_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_309_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_309_ini_1.jpg",
+                                 "label":  "Inicio de Obra"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_309_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  310,
@@ -20511,7 +27170,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Pavimento Hidráulico Calle Mesa del Jabalí, Tramo: Entre Blvd. Guadalupano y Calle Sierra del Parnaso, Col. las Cumbres",
-        "foto":  "assets/img/obras/ev_310_fin.jpg",
+        "foto":  "assets/img/obras/ev_310_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.909237,
@@ -20550,8 +27209,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Las Cumbres, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_310_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_310_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_310_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  311,
@@ -20569,7 +27237,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Construcción de Carpeta Asfáltica en Calle Paula de Jesús Yañez, Tramo: Entre la Calle Guadalupe Medina Ramírez a Calle Maria Antonieta Álvarez, Col. las Cumbres",
-        "foto":  "assets/img/obras/ev_311_fin.jpg",
+        "foto":  "assets/img/obras/ev_311_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.905257,
@@ -20608,8 +27276,17 @@ window.OBRAS_DATA = [
         "impacto_urbano_desc":  "Intervención estratégica en el sector Vialidades y Pavimentación orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Las Cumbres, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
         "foto_inicio":  "",
         "foto_inicio_label":  "",
-        "foto_final":  "assets/img/obras/ev_311_fin.jpg",
-        "foto_final_label":  "Obra Terminada (Final)"
+        "foto_final":  "assets/img/obras/ev_311_fin_1.jpg",
+        "foto_final_label":  "Obra Terminada (Final)",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_311_fin_1.jpg",
+                                "label":  "Obra Terminada (Final)"
+                            }
+                        ]
     },
     {
         "id":  312,
@@ -20665,7 +27342,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  313,
@@ -20721,7 +27404,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  314,
@@ -20777,7 +27466,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  315,
@@ -20833,7 +27528,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  316,
@@ -20889,7 +27590,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  317,
@@ -20945,7 +27652,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  318,
@@ -21001,7 +27714,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  319,
@@ -21057,7 +27776,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  320,
@@ -21113,7 +27838,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  321,
@@ -21169,7 +27900,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  322,
@@ -21225,7 +27962,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  323,
@@ -21281,7 +28024,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  324,
@@ -21337,7 +28086,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  325,
@@ -21393,7 +28148,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  326,
@@ -21449,7 +28210,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  327,
@@ -21507,7 +28274,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  328,
@@ -21575,7 +28348,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  329,
@@ -21643,7 +28422,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  330,
@@ -21701,7 +28486,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  331,
@@ -21757,7 +28548,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  332,
@@ -21825,7 +28622,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  333,
@@ -21883,7 +28686,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  334,
@@ -21941,7 +28750,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  335,
@@ -21999,7 +28814,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  336,
@@ -22057,7 +28878,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  337,
@@ -22115,7 +28942,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  338,
@@ -22171,7 +29004,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  339,
@@ -22229,7 +29068,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  340,
@@ -22287,7 +29132,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  341,
@@ -22345,7 +29196,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  342,
@@ -22403,7 +29260,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  343,
@@ -22461,7 +29324,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  344,
@@ -22519,7 +29388,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  345,
@@ -22577,7 +29452,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  346,
@@ -22635,7 +29516,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  347,
@@ -22693,7 +29580,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  348,
@@ -22749,7 +29642,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  349,
@@ -22807,7 +29706,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  350,
@@ -22865,7 +29770,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  351,
@@ -22921,7 +29832,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  352,
@@ -22979,7 +29896,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  353,
@@ -23037,7 +29960,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  354,
@@ -23095,7 +30024,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  355,
@@ -23153,7 +30088,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  356,
@@ -23211,7 +30152,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  357,
@@ -23269,7 +30216,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  358,
@@ -23325,7 +30278,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  359,
@@ -23383,7 +30342,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  360,
@@ -23441,7 +30406,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  361,
@@ -23497,7 +30468,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  362,
@@ -23553,7 +30530,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  363,
@@ -23611,7 +30594,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  364,
@@ -23667,7 +30656,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  365,
@@ -23723,7 +30718,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  366,
@@ -23779,7 +30780,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  367,
@@ -23835,7 +30842,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  368,
@@ -23891,7 +30904,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  369,
@@ -23909,7 +30928,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Varias calles, Fracc. Periodistas",
-        "foto":  "assets/img/obras/ev_369_fin.jpg",
+        "foto":  "assets/img/obras/ev_369_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.8652,
@@ -23949,10 +30968,34 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2026-06-06 al 2026-08-28",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Fracc. Periodistas, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_369_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_369_ini_1.jpg",
         "foto_inicio_label":  "En Proceso",
-        "foto_final":  "assets/img/obras/ev_369_fin.jpg",
-        "foto_final_label":  "Evidencia Final"
+        "foto_final":  "assets/img/obras/ev_369_fin_1.jpg",
+        "foto_final_label":  "Evidencia Final",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_369_ini_1.jpg",
+                                 "label":  "En Proceso"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_369_ini_2.jpg",
+                                 "label":  "Evidencia Inicial"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_369_fin_1.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_369_fin_2.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_369_fin_3.jpg",
+                                "label":  "Evidencia Final"
+                            }
+                        ]
     },
     {
         "id":  370,
@@ -23970,7 +31013,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "DISTRITO CARTAGENA ORIENTE",
-        "foto":  "assets/img/obras/ev_370_fin.jpg",
+        "foto":  "assets/img/obras/ev_370_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.9184,
@@ -24010,10 +31053,30 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2026-06-19 al 2026-09-15",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Distrito Cartagena Oriente, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_370_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_370_ini_1.jpg",
         "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_370_fin.jpg",
-        "foto_final_label":  "Evidencia Final"
+        "foto_final":  "assets/img/obras/ev_370_fin_1.jpg",
+        "foto_final_label":  "Evidencia Final",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_370_ini_1.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_370_ini_2.jpg",
+                                 "label":  "Evidencia Inicial"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_370_fin_1.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_370_fin_2.jpg",
+                                "label":  "Evidencia Final"
+                            }
+                        ]
     },
     {
         "id":  371,
@@ -24031,7 +31094,7 @@ window.OBRAS_DATA = [
         "peticion":  "",
         "distancia":  "",
         "calle":  "Varias calles, Fracc. J. Guadalupe Peralta Gámez",
-        "foto":  "assets/img/obras/ev_371_fin.jpg",
+        "foto":  "assets/img/obras/ev_371_fin_1.jpg",
         "fotoRemota":  "",
         "tipoGeom":  "Point",
         "lat":  21.8905,
@@ -24070,10 +31133,30 @@ window.OBRAS_DATA = [
         "cobertura_territorial":  "Cobertura Zonal / Delegacional",
         "plazo_ejecucion":  "2026-06-19 al 2026-09-16",
         "impacto_urbano_desc":  "Intervención estratégica en el sector Agua y Saneamiento orientada a mejorar la calidad de vida, seguridad y funcionalidad urbana en Fracc. J. Guadalupe Peralta Gámez, Municipio de Aguascalientes, en cumplimiento de la normativa técnica municipal vigente.",
-        "foto_inicio":  "assets/img/obras/ev_371_ini.jpg",
+        "foto_inicio":  "assets/img/obras/ev_371_ini_1.jpg",
         "foto_inicio_label":  "Evidencia Inicial",
-        "foto_final":  "assets/img/obras/ev_371_fin.jpg",
-        "foto_final_label":  "Evidencia Final"
+        "foto_final":  "assets/img/obras/ev_371_fin_1.jpg",
+        "foto_final_label":  "Evidencia Final",
+        "fotos_inicio":  [
+                             {
+                                 "src":  "assets/img/obras/ev_371_ini_1.jpg",
+                                 "label":  "Evidencia Inicial"
+                             },
+                             {
+                                 "src":  "assets/img/obras/ev_371_ini_2.jpg",
+                                 "label":  "Evidencia Inicial"
+                             }
+                         ],
+        "fotos_final":  [
+                            {
+                                "src":  "assets/img/obras/ev_371_fin_1.jpg",
+                                "label":  "Evidencia Final"
+                            },
+                            {
+                                "src":  "assets/img/obras/ev_371_fin_2.jpg",
+                                "label":  "Evidencia Final"
+                            }
+                        ]
     },
     {
         "id":  372,
@@ -24134,7 +31217,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  373,
@@ -24195,7 +31284,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  374,
@@ -24256,7 +31351,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  375,
@@ -24317,7 +31418,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  376,
@@ -24378,7 +31485,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  377,
@@ -24439,7 +31552,13 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     },
     {
         "id":  378,
@@ -24500,6 +31619,12 @@ window.OBRAS_DATA = [
         "foto_inicio":  "",
         "foto_inicio_label":  "",
         "foto_final":  "",
-        "foto_final_label":  ""
+        "foto_final_label":  "",
+        "fotos_inicio":  [
+
+                         ],
+        "fotos_final":  [
+
+                        ]
     }
 ];

@@ -976,6 +976,139 @@ window.ObrasApp = {
     `;
   },
 
+  getGaleriaObra(item) {
+    if (!item) return [];
+    const seen = new Set();
+    const out = [];
+    const pushPic = (src, label, stage) => {
+      if (!src || seen.has(src)) return;
+      seen.add(src);
+      out.push({ src, label, stage });
+    };
+
+    if (Array.isArray(item.fotos_inicio) && item.fotos_inicio.length > 0) {
+      item.fotos_inicio.forEach(p => pushPic(p.src, p.label || 'Inicio de Obra', 'ini'));
+    } else if (item.foto_inicio) {
+      pushPic(item.foto_inicio, item.foto_inicio_label || 'Inicio de Obra', 'ini');
+    }
+
+    if (Array.isArray(item.fotos_final) && item.fotos_final.length > 0) {
+      item.fotos_final.forEach(p => pushPic(p.src, p.label || 'Obra Terminada (Final)', 'fin'));
+    } else if (item.foto_final || item.foto) {
+      pushPic(item.foto_final || item.foto, item.foto_final_label || 'Evidencia Final', 'fin');
+    }
+
+    return out;
+  },
+
+  ensureFotoLightboxDom() {
+    let lb = document.getElementById('obraFotoLightbox');
+    if (lb) return lb;
+    lb = document.createElement('div');
+    lb.id = 'obraFotoLightbox';
+    lb.className = 'fixed inset-0 z-[9999] hidden bg-slate-950/92 backdrop-blur-md flex flex-col justify-between p-3 sm:p-5 select-none';
+    lb.innerHTML = `
+      <div class="flex items-center justify-between gap-3 text-white max-w-6xl w-full mx-auto">
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span id="lbStageBadge" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-600 text-white shadow"></span>
+            <span id="lbCounter" class="text-xs font-bold text-slate-300"></span>
+            <span id="lbContrato" class="text-[11px] font-mono text-cyan-300 hidden sm:inline"></span>
+          </div>
+          <h3 id="lbTitle" class="text-sm sm:text-base font-bold text-white truncate mt-1"></h3>
+        </div>
+        <button type="button" onclick="ObrasApp.cerrarFotoLightbox()" class="shrink-0 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition cursor-pointer" title="Cerrar (Esc)">
+          <span class="text-xl leading-none font-bold">&times;</span>
+        </button>
+      </div>
+
+      <div class="relative flex-1 flex items-center justify-center my-2 min-h-0 max-w-6xl w-full mx-auto" onclick="if(event.target===this) ObrasApp.cerrarFotoLightbox()">
+        <button id="lbBtnPrev" type="button" onclick="ObrasApp.navegarFotoLightbox(-1)" class="absolute left-1 sm:left-3 z-10 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-black/60 hover:bg-black/85 text-white flex items-center justify-center text-2xl font-bold shadow-lg border border-white/15 transition cursor-pointer" title="Anterior">&#8249;</button>
+        <img id="lbImg" src="" alt="Evidencia fotográfica" class="max-w-[92vw] sm:max-w-[82vw] max-h-[68vh] sm:max-h-[72vh] object-contain rounded-xl shadow-2xl border border-white/10 bg-slate-900" />
+        <button id="lbBtnNext" type="button" onclick="ObrasApp.navegarFotoLightbox(1)" class="absolute right-1 sm:right-3 z-10 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-black/60 hover:bg-black/85 text-white flex items-center justify-center text-2xl font-bold shadow-lg border border-white/15 transition cursor-pointer" title="Siguiente">&#8250;</button>
+      </div>
+
+      <div id="lbThumbs" class="flex items-center gap-2 overflow-x-auto py-1.5 px-2 max-w-5xl mx-auto w-full justify-start sm:justify-center"></div>
+    `;
+    document.body.appendChild(lb);
+
+    document.addEventListener('keydown', (e) => {
+      const box = document.getElementById('obraFotoLightbox');
+      if (!box || box.classList.contains('hidden')) return;
+      if (e.key === 'Escape') ObrasApp.cerrarFotoLightbox();
+      else if (e.key === 'ArrowLeft') ObrasApp.navegarFotoLightbox(-1);
+      else if (e.key === 'ArrowRight') ObrasApp.navegarFotoLightbox(1);
+    });
+    return lb;
+  },
+
+  abrirFotoLightbox(obraId, idx = 0) {
+    if (typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) return;
+    const item = (this.items || window.OBRAS_DATA || []).find(o => o.id === obraId);
+    if (!item) return;
+    const gallery = this.getGaleriaObra(item);
+    if (gallery.length === 0) return;
+
+    this._lbState = {
+      obraId,
+      item,
+      gallery,
+      idx: Math.max(0, Math.min(idx, gallery.length - 1))
+    };
+    this.ensureFotoLightboxDom();
+    this.renderFotoLightbox();
+    document.getElementById('obraFotoLightbox').classList.remove('hidden');
+  },
+
+  cerrarFotoLightbox() {
+    const lb = document.getElementById('obraFotoLightbox');
+    if (lb) lb.classList.add('hidden');
+  },
+
+  navegarFotoLightbox(delta) {
+    if (!this._lbState || !this._lbState.gallery.length) return;
+    const n = this._lbState.gallery.length;
+    this._lbState.idx = (this._lbState.idx + delta + n) % n;
+    this.renderFotoLightbox();
+  },
+
+  irFotoLightbox(idx) {
+    if (!this._lbState || !this._lbState.gallery.length) return;
+    this._lbState.idx = Math.max(0, Math.min(idx, this._lbState.gallery.length - 1));
+    this.renderFotoLightbox();
+  },
+
+  renderFotoLightbox() {
+    const st = this._lbState;
+    if (!st) return;
+    const cur = st.gallery[st.idx];
+    const badge = document.getElementById('lbStageBadge');
+    badge.textContent = cur.label;
+    badge.className = `px-2.5 py-0.5 rounded-full text-[11px] font-bold text-white shadow ${cur.stage === 'ini' ? 'bg-amber-600' : 'bg-emerald-600'}`;
+    document.getElementById('lbCounter').textContent = `Foto ${st.idx + 1} de ${st.gallery.length}`;
+    document.getElementById('lbContrato').textContent = st.item.clave || st.item.contrato || '';
+    document.getElementById('lbTitle').textContent = st.item.nombre || 'Evidencia de Obra Pública';
+    document.getElementById('lbImg').src = cur.src;
+
+    const showNav = st.gallery.length > 1;
+    document.getElementById('lbBtnPrev').style.display = showNav ? 'flex' : 'none';
+    document.getElementById('lbBtnNext').style.display = showNav ? 'flex' : 'none';
+
+    const thumbs = document.getElementById('lbThumbs');
+    if (!showNav) {
+      thumbs.innerHTML = '';
+      thumbs.style.display = 'none';
+    } else {
+      thumbs.style.display = 'flex';
+      thumbs.innerHTML = st.gallery.map((g, i) => `
+        <button type="button" onclick="ObrasApp.irFotoLightbox(${i})" class="relative shrink-0 rounded-lg overflow-hidden border-2 transition cursor-pointer ${i === st.idx ? 'border-cyan-400 scale-105 shadow-lg' : 'border-white/20 opacity-65 hover:opacity-100'}">
+          <img src="${g.src}" alt="${g.label}" class="w-16 h-11 sm:w-20 sm:h-12 object-cover" loading="lazy" />
+          <span class="absolute bottom-0.5 left-0.5 w-2 h-2 rounded-full ${g.stage === 'ini' ? 'bg-amber-400' : 'bg-emerald-400'}"></span>
+        </button>
+      `).join('');
+    }
+  },
+
   renderFotoObraHtml(item, esModal = false) {
     if (typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) return '';
 
@@ -986,55 +1119,106 @@ window.ObrasApp = {
       if (mid && mid.length >= 2) { lat = Number(mid[0]); lng = Number(mid[1]); }
     }
 
-    const fotoIni = item.foto_inicio || '';
-    const fotoFin = item.foto_final || '';
+    const gallery = this.getGaleriaObra(item);
+    if (gallery.length > 0) {
+      const iniPics = gallery.map((g, i) => ({ ...g, gIdx: i })).filter(g => g.stage === 'ini');
+      const finPics = gallery.map((g, i) => ({ ...g, gIdx: i })).filter(g => g.stage === 'fin');
 
-    if (fotoIni && fotoFin && fotoIni !== fotoFin) {
-      const iniLbl = item.foto_inicio_label || 'Inicio de Obra';
-      const finLbl = item.foto_final_label || 'Obra Terminada (Final)';
-      const gridCls = esModal
-        ? 'grid grid-cols-1 sm:grid-cols-2 gap-3'
-        : 'mb-2 grid grid-cols-2 gap-1.5 min-w-[244px]';
-      const cardCls = esModal
-        ? 'rounded-2xl overflow-hidden border border-slate-200 shadow-md relative group bg-slate-100'
-        : 'rounded-lg overflow-hidden border border-slate-200 bg-slate-100 relative group';
-      const hCls = esModal ? 'h-52' : 'h-28';
-      const badgeSz = esModal ? 'top-2.5 left-2.5 px-2.5 py-1 text-[11px]' : 'top-1.5 left-1.5 px-1.5 py-0.5 text-[9px]';
-      const renderCard = (src, lbl, badgeBg) => `
-        <div class="${cardCls}">
-          <img src="${src}" alt="${(item.nombre || 'Foto de obra')} - ${lbl}" class="w-full ${hCls} object-cover ${esModal ? 'group-hover:scale-105 transition duration-500' : ''}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null; this.parentElement.style.display='none';">
-          <span class="absolute ${badgeSz} ${badgeBg} text-white font-bold rounded-lg shadow backdrop-blur-sm">${lbl}</span>
-          ${esModal ? `<a href="${src}" target="_blank" rel="noopener" class="absolute bottom-2.5 right-2.5 px-2.5 py-1 bg-black/70 hover:bg-black text-white text-[11px] font-bold rounded-lg backdrop-blur-sm transition flex items-center gap-1"><i data-lucide="external-link" class="w-3 h-3"></i><span>Ampliar</span></a>` : ''}
-        </div>`;
-      return `
-        <div class="${gridCls}">
-          ${renderCard(fotoIni, iniLbl, 'bg-amber-600/90')}
-          ${renderCard(fotoFin, finLbl, 'bg-emerald-600/90')}
-        </div>
-      `;
-    }
+      if (!esModal) {
+        if (iniPics.length > 0 && finPics.length > 0) {
+          const pIni = iniPics[0];
+          const pFin = finPics[0];
+          const extraBtn = gallery.length > 2
+            ? `<button type="button" onclick="ObrasApp.abrirFotoLightbox(${item.id}, 0)" class="mt-1 w-full py-1 px-2 bg-slate-100 hover:bg-slate-200 text-[#013954] text-[10px] font-bold rounded-md border border-slate-200 transition cursor-pointer flex items-center justify-center gap-1">Ver todas las fotos (${gallery.length}: ${iniPics.length} inicio · ${finPics.length} final)</button>`
+            : '';
+          return `
+            <div class="mb-2 min-w-[244px]">
+              <div class="grid grid-cols-2 gap-1.5">
+                <div onclick="ObrasApp.abrirFotoLightbox(${item.id}, ${pIni.gIdx})" class="rounded-lg overflow-hidden border border-slate-200 bg-slate-100 relative group cursor-zoom-in">
+                  <img src="${pIni.src}" alt="Inicio" class="w-full h-28 object-cover group-hover:scale-105 transition duration-300" loading="lazy" onerror="this.onerror=null; this.parentElement.style.display='none';">
+                  <span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 text-[9px] bg-amber-600/90 text-white font-bold rounded-md shadow">Inicio (${iniPics.length})</span>
+                </div>
+                <div onclick="ObrasApp.abrirFotoLightbox(${item.id}, ${pFin.gIdx})" class="rounded-lg overflow-hidden border border-slate-200 bg-slate-100 relative group cursor-zoom-in">
+                  <img src="${pFin.src}" alt="Final" class="w-full h-28 object-cover group-hover:scale-105 transition duration-300" loading="lazy" onerror="this.onerror=null; this.parentElement.style.display='none';">
+                  <span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 text-[9px] bg-emerald-600/90 text-white font-bold rounded-md shadow">Final (${finPics.length})</span>
+                </div>
+              </div>
+              ${extraBtn}
+            </div>
+          `;
+        }
+        const p0 = gallery[0];
+        const badgeCls = p0.stage === 'ini' ? 'bg-amber-600/90' : 'bg-emerald-600/90';
+        const extraBtn = gallery.length > 1
+          ? `<button type="button" onclick="ObrasApp.abrirFotoLightbox(${item.id}, 0)" class="mt-1 w-full py-1 px-2 bg-slate-100 hover:bg-slate-200 text-[#013954] text-[10px] font-bold rounded-md border border-slate-200 transition cursor-pointer">Ver todas (${gallery.length} fotos)</button>`
+          : '';
+        return `
+          <div class="mb-2 min-w-[236px]">
+            <div onclick="ObrasApp.abrirFotoLightbox(${item.id}, 0)" class="rounded-lg overflow-hidden border border-slate-200 bg-slate-100 relative group cursor-zoom-in">
+              <img src="${p0.src}" alt="${p0.label}" class="w-full h-32 object-cover group-hover:scale-105 transition duration-300" loading="lazy" onerror="this.onerror=null; this.parentElement.style.display='none';">
+              <span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 text-[9px] ${badgeCls} text-white font-bold rounded-md shadow">${p0.label}${gallery.length > 1 ? ` (${gallery.length})` : ''}</span>
+            </div>
+            ${extraBtn}
+          </div>
+        `;
+      }
 
-    const singleFoto = fotoFin || fotoIni || item.foto;
-    if (singleFoto) {
-      const singleLabel = fotoFin
-        ? (item.foto_final_label || 'Obra Terminada (Final)')
-        : (fotoIni ? (item.foto_inicio_label || 'Inicio de Obra') : 'Evidencia Oficial');
-      const hCls = esModal ? 'h-56' : 'h-32 w-full min-w-[236px]';
-      const wrapCls = esModal
-        ? 'rounded-2xl overflow-hidden border border-slate-200 shadow-md relative group bg-slate-100'
-        : 'mb-2 rounded-lg overflow-hidden border border-slate-200 bg-slate-100 relative group';
-      const badgeCls = fotoFin ? 'bg-emerald-600/90' : (fotoIni ? 'bg-amber-600/90' : 'bg-[#013954]/85');
-      const badgeSz = esModal ? 'top-3 left-3 px-2.5 py-1 text-[11px]' : 'top-1.5 left-1.5 px-1.5 py-0.5 text-[9px]';
-      const fullBtn = esModal ? `
-        <a href="${item.fotoRemota || singleFoto}" target="_blank" rel="noopener" class="absolute bottom-3 right-3 px-3 py-1.5 bg-black/70 hover:bg-black text-white text-xs font-bold rounded-xl backdrop-blur-sm transition flex items-center gap-1.5">
-          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-          <span>Ver Foto Completa</span>
-        </a>` : '';
+      // Modal gallery: show ALL Inicio and ALL Final photos with click-to-enlarge Lightbox
+      const renderModalGroup = (pics, title, dotCls, badgeBg, gridCols) => {
+        if (pics.length === 0) return '';
+        const hCls = pics.length === 1 ? 'h-52' : (pics.length === 2 ? 'h-44' : 'h-32');
+        return `
+          <div class="space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full ${dotCls}"></span>
+                <span class="text-xs font-black text-brand-navy uppercase tracking-wider font-display">${title}</span>
+              </div>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 text-slate-700 border border-slate-200">${pics.length} ${pics.length === 1 ? 'foto' : 'fotos'} · Clic para ampliar</span>
+            </div>
+            <div class="grid ${gridCols} gap-2.5">
+              ${pics.map((p, idx) => `
+                <div onclick="ObrasApp.abrirFotoLightbox(${item.id}, ${p.gIdx})" class="rounded-xl overflow-hidden border border-slate-200 shadow-sm relative group bg-slate-100 cursor-zoom-in">
+                  <img src="${p.src}" alt="${p.label} ${idx + 1}" class="w-full ${hCls} object-cover group-hover:scale-105 transition duration-300" loading="lazy" onerror="this.onerror=null; this.parentElement.style.display='none';">
+                  <span class="absolute top-2 left-2 px-2 py-0.5 text-[10px] ${badgeBg} text-white font-bold rounded-md shadow backdrop-blur-sm">${p.label}${pics.length > 1 ? ` ${idx + 1}/${pics.length}` : ''}</span>
+                  <span class="absolute bottom-2 right-2 px-2 py-1 bg-black/65 group-hover:bg-black text-white text-[10px] font-bold rounded-lg backdrop-blur-sm transition flex items-center gap-1">
+                    <i data-lucide="maximize-2" class="w-3 h-3"></i>
+                    <span>Ampliar</span>
+                  </span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      };
+
+      // Clean compact 2-column side-by-side layout when exactly 1 Inicio + 1 Final exist
+      if (iniPics.length === 1 && finPics.length === 1) {
+        return `
+          <div class="space-y-1.5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${[iniPics[0], finPics[0]].map(p => `
+                <div onclick="ObrasApp.abrirFotoLightbox(${item.id}, ${p.gIdx})" class="rounded-2xl overflow-hidden border border-slate-200 shadow-md relative group bg-slate-100 cursor-zoom-in">
+                  <img src="${p.src}" alt="${p.label}" class="w-full h-52 object-cover group-hover:scale-105 transition duration-500" loading="lazy" onerror="this.onerror=null; this.parentElement.style.display='none';">
+                  <span class="absolute top-2.5 left-2.5 px-2.5 py-1 text-[11px] ${p.stage === 'ini' ? 'bg-amber-600/90' : 'bg-emerald-600/90'} text-white font-bold rounded-lg shadow backdrop-blur-sm">${p.label}</span>
+                  <span class="absolute bottom-2.5 right-2.5 px-2.5 py-1 bg-black/70 group-hover:bg-black text-white text-[11px] font-bold rounded-lg backdrop-blur-sm transition flex items-center gap-1">
+                    <i data-lucide="maximize-2" class="w-3 h-3"></i>
+                    <span>Ampliar</span>
+                  </span>
+                </div>
+              `).join('')}
+            </div>
+            <p class="text-[11px] text-slate-500 text-right font-medium">Haz clic en cualquier fotografía para verla en grande</p>
+          </div>
+        `;
+      }
+
+      const gridIni = iniPics.length === 1 ? 'grid-cols-1' : (iniPics.length === 2 ? 'grid-cols-1 sm:grid-cols-2' : 'grid-cols-2 sm:grid-cols-3 md:grid-cols-4');
+      const gridFin = finPics.length === 1 ? 'grid-cols-1' : (finPics.length === 2 ? 'grid-cols-1 sm:grid-cols-2' : 'grid-cols-2 sm:grid-cols-3 md:grid-cols-4');
       return `
-        <div class="${wrapCls}">
-          <img src="${singleFoto}" alt="${item.nombre || 'Foto de obra'}" class="w-full ${hCls} object-cover ${esModal ? 'group-hover:scale-105 transition duration-500' : ''}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null; this.parentElement.style.display='none';">
-          <span class="absolute ${badgeSz} ${badgeCls} text-white font-bold rounded-lg shadow backdrop-blur-sm">${singleLabel}</span>
-          ${fullBtn}
+        <div class="space-y-4">
+          ${renderModalGroup(iniPics, 'Evidencias de Inicio / En Proceso', 'bg-amber-500', 'bg-amber-600/90', gridIni)}
+          ${renderModalGroup(finPics, 'Evidencias de Terminación / Final', 'bg-emerald-500', 'bg-emerald-600/90', gridFin)}
         </div>
       `;
     }
