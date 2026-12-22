@@ -1109,6 +1109,108 @@ window.ObrasApp = {
     }
   },
 
+  getCoordsObra(item) {
+    if (!item) return { lat: 0, lng: 0 };
+    let lat = Number(item.lat), lng = Number(item.lng);
+    if ((!lat || !lng) && Array.isArray(item.linea) && item.linea.length > 0) {
+      const mid = item.linea[Math.floor(item.linea.length / 2)];
+      if (mid && mid.length >= 2) { lat = Number(mid[0]); lng = Number(mid[1]); }
+    }
+    return { lat, lng };
+  },
+
+  ensureMapaLightboxDom() {
+    let lb = document.getElementById('obraMapaLightbox');
+    if (lb) return lb;
+    lb = document.createElement('div');
+    lb.id = 'obraMapaLightbox';
+    lb.className = 'fixed inset-0 z-[9999] hidden bg-slate-950/92 backdrop-blur-md flex flex-col justify-between p-3 sm:p-5 select-none';
+    lb.innerHTML = `
+      <div class="flex items-center justify-between gap-3 text-white max-w-6xl w-full mx-auto">
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-cyan-600 text-white shadow">Google Maps Actual</span>
+            <span id="mpLbCoords" class="text-xs font-mono text-cyan-300"></span>
+            <span id="mpLbContrato" class="text-[11px] font-mono text-slate-300 hidden sm:inline"></span>
+          </div>
+          <h3 id="mpLbTitle" class="text-sm sm:text-base font-bold text-white truncate mt-1"></h3>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <a id="mpLbExtLink" href="#" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-bold transition hidden sm:flex items-center gap-1.5">
+            <span>Abrir en Google Maps</span>
+          </a>
+          <button type="button" onclick="ObrasApp.cerrarMapaAmpliadoLightbox()" class="w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition cursor-pointer" title="Cerrar (Esc)">
+            <span class="text-xl leading-none font-bold">&times;</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-2 my-2 max-w-6xl w-full mx-auto" id="mpLbTabs"></div>
+
+      <div class="relative flex-1 min-h-0 max-w-6xl w-full mx-auto rounded-2xl overflow-hidden border border-white/15 bg-slate-900 shadow-2xl">
+        <iframe id="mpLbIframe" src="about:blank" class="w-full h-full border-0" loading="lazy" allowfullscreen title="Vista ampliada de Google Maps"></iframe>
+      </div>
+    `;
+    document.body.appendChild(lb);
+
+    document.addEventListener('keydown', (e) => {
+      const box = document.getElementById('obraMapaLightbox');
+      if (!box || box.classList.contains('hidden')) return;
+      if (e.key === 'Escape') ObrasApp.cerrarMapaAmpliadoLightbox();
+      else if (e.key === 'ArrowLeft' && this._mpLbState) ObrasApp.seleccionarVistaMapaLightbox((this._mpLbState.idx + 3) % 4);
+      else if (e.key === 'ArrowRight' && this._mpLbState) ObrasApp.seleccionarVistaMapaLightbox((this._mpLbState.idx + 1) % 4);
+    });
+    return lb;
+  },
+
+  abrirMapaAmpliadoLightbox(obraId, tabIdx = 0) {
+    if (typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) return;
+    const item = (this.items || window.OBRAS_DATA || []).find(o => o.id === obraId);
+    if (!item) return;
+    const { lat, lng } = this.getCoordsObra(item);
+    if (!lat || !lng) return;
+
+    const views = [
+      { label: 'Vista Satelital HD', url: `https://maps.google.com/maps?q=${lat},${lng}&t=k&z=19&ie=UTF8&iwloc=&output=embed` },
+      { label: 'Calle Frente (0°)', url: `https://www.google.com/maps?layer=c&cbll=${lat},${lng}&cbp=12,0,0,0,0&output=svembed` },
+      { label: 'Calle Lateral (90°)', url: `https://www.google.com/maps?layer=c&cbll=${lat},${lng}&cbp=12,90,0,0,0&output=svembed` },
+      { label: 'Calle Opuesta (180°)', url: `https://www.google.com/maps?layer=c&cbll=${lat},${lng}&cbp=12,180,0,0,0&output=svembed` }
+    ];
+
+    this._mpLbState = { item, lat, lng, views, idx: Math.max(0, Math.min(tabIdx, views.length - 1)) };
+    this.ensureMapaLightboxDom();
+    document.getElementById('mpLbCoords').textContent = `${lat.toFixed(5)}, ${lng.toFixed(5)}`;
+    document.getElementById('mpLbContrato').textContent = item.clave || item.contrato || '';
+    document.getElementById('mpLbTitle').textContent = item.nombre || 'Vista Google Maps';
+    document.getElementById('mpLbExtLink').href = `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${lat},${lng}`;
+    this.seleccionarVistaMapaLightbox(this._mpLbState.idx);
+    document.getElementById('obraMapaLightbox').classList.remove('hidden');
+  },
+
+  seleccionarVistaMapaLightbox(idx) {
+    const st = this._mpLbState;
+    if (!st) return;
+    st.idx = Math.max(0, Math.min(idx, st.views.length - 1));
+    const iframe = document.getElementById('mpLbIframe');
+    if (iframe) iframe.src = st.views[st.idx].url;
+
+    const tabsEl = document.getElementById('mpLbTabs');
+    if (tabsEl) {
+      tabsEl.innerHTML = st.views.map((v, i) => `
+        <button type="button" onclick="ObrasApp.seleccionarVistaMapaLightbox(${i})" class="px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer border ${i === st.idx ? 'bg-cyan-500 text-white border-cyan-400 shadow' : 'bg-white/10 text-slate-200 border-white/15 hover:bg-white/20'}">
+          ${v.label}
+        </button>
+      `).join('');
+    }
+  },
+
+  cerrarMapaAmpliadoLightbox() {
+    const lb = document.getElementById('obraMapaLightbox');
+    if (lb) lb.classList.add('hidden');
+    const iframe = document.getElementById('mpLbIframe');
+    if (iframe) iframe.src = 'about:blank';
+  },
+
   renderFotoObraHtml(item, esModal = false) {
     if (typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) return '';
 
@@ -1249,30 +1351,66 @@ window.ObrasApp = {
       });
     });
 
-    const boxCls = esModal
-      ? 'rounded-2xl overflow-hidden border border-slate-200 shadow-md relative bg-slate-900 w-full h-56 select-none'
-      : 'mb-2 rounded-lg overflow-hidden border border-slate-200 bg-slate-900 relative w-full min-w-[236px] h-32 select-none';
-    const gMapUrl = `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${lat},${lng}`;
-    const actionBtn = esModal ? `
-      <a href="${gMapUrl}" target="_blank" rel="noopener" class="absolute bottom-3 right-3 z-20 px-3 py-1.5 bg-black/75 hover:bg-black text-white text-xs font-bold rounded-xl backdrop-blur-sm transition flex items-center gap-1.5 shadow">
-        <i data-lucide="external-link" class="w-3.5 h-3.5 text-cyan-300"></i>
-        <span>Street View 360°</span>
-      </a>` : '';
+    const svUrlFront = `https://www.google.com/maps?layer=c&cbll=${lat},${lng}&cbp=12,0,0,0,0&output=svembed`;
+    const svUrlBack = `https://www.google.com/maps?layer=c&cbll=${lat},${lng}&cbp=12,180,0,0,0&output=svembed`;
 
-    return `
-      <div class="${boxCls}">
+    const renderSatCard = (cls, dotSz, pillTxt) => `
+      <div onclick="ObrasApp.abrirMapaAmpliadoLightbox(${item.id}, 0)" class="${cls} cursor-zoom-in">
         <div style="position:absolute;width:${stageW}px;height:${stageH}px;left:calc(50% - ${pinX}px);top:calc(50% - ${pinY}px);display:grid;grid-template-columns:repeat(${cols.length},256px);grid-template-rows:repeat(${rows.length},256px);">
           ${tilesHtml}
         </div>
         <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:10;pointer-events:none;">
-          <span style="display:block;width:${esModal ? 16 : 12}px;height:${esModal ? 16 : 12}px;border-radius:9999px;background:${infoRubro.color};border:2.5px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,0.65);"></span>
+          <span style="display:block;width:${dotSz}px;height:${dotSz}px;border-radius:9999px;background:${infoRubro.color};border:2.5px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,0.65);"></span>
         </div>
         <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(2,6,23,0.65) 0%,transparent 48%);pointer-events:none;z-index:10;"></div>
-        <div class="absolute ${esModal ? 'bottom-3 left-3 text-[11px]' : 'bottom-1.5 left-2 text-[9px]'} z-20 text-white font-semibold flex items-center gap-1.5 drop-shadow">
-          <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
-          <span>Vista Satelital HD • ${(item.colonia || 'Aguascalientes').toString().slice(0, 28)}</span>
+        <span class="absolute top-1.5 left-1.5 z-20 px-2 py-0.5 text-[10px] bg-slate-900/85 text-cyan-300 font-bold rounded-md shadow backdrop-blur-sm">${pillTxt}</span>
+        ${esModal ? `<span class="absolute bottom-2 right-2 z-20 px-2 py-1 bg-black/70 hover:bg-black text-white text-[10px] font-bold rounded-lg backdrop-blur-sm flex items-center gap-1"><i data-lucide="maximize-2" class="w-3 h-3"></i><span>Ampliar</span></span>` : ''}
+      </div>`;
+
+    if (!esModal) {
+      return `
+        <div class="mb-2 min-w-[244px]">
+          <div class="grid grid-cols-2 gap-1.5">
+            ${renderSatCard('rounded-lg overflow-hidden border border-slate-200 bg-slate-900 relative h-28 select-none', 12, 'Satélite HD')}
+            <div class="rounded-lg overflow-hidden border border-slate-200 bg-slate-900 relative h-28">
+              <iframe src="${svUrlFront}" class="w-full h-full border-0 block" loading="lazy" title="Google Maps Calle Actual"></iframe>
+              <span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 text-[9px] bg-cyan-600/90 text-white font-bold rounded-md shadow pointer-events-none">Google Calle</span>
+            </div>
+          </div>
+          <button type="button" onclick="ObrasApp.abrirMapaAmpliadoLightbox(${item.id}, 1)" class="mt-1 w-full py-1 px-2 bg-slate-100 hover:bg-slate-200 text-[#013954] text-[10px] font-bold rounded-md border border-slate-200 transition cursor-pointer flex items-center justify-center gap-1">Ampliar vistas Google Maps (Satélite y Calle 360°)</button>
         </div>
-        ${actionBtn}
+      `;
+    }
+
+    return `
+      <div class="space-y-2">
+        <div class="flex items-center justify-between gap-2 flex-wrap">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-cyan-500"></span>
+            <span class="text-xs font-black text-brand-navy uppercase tracking-wider font-display">Vistas Actuales en Google Maps (Satélite + Nivel de Calle)</span>
+          </div>
+          <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 text-slate-700 border border-slate-200">Sin fotos de obra · Respaldo georreferenciado</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          ${renderSatCard('rounded-2xl overflow-hidden border border-slate-200 shadow-md relative bg-slate-900 h-48 select-none', 16, 'Satélite HD • ' + (item.colonia || 'Ags').toString().slice(0, 18))}
+          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md relative bg-slate-900 h-48">
+            <iframe src="${svUrlFront}" class="w-full h-full border-0 block" loading="lazy" allowfullscreen title="Google Street View Norte"></iframe>
+            <span class="absolute top-2 left-2 px-2 py-0.5 text-[10px] bg-cyan-600/90 text-white font-bold rounded-md shadow pointer-events-none">Google Calle (Vista 1)</span>
+            <button type="button" onclick="ObrasApp.abrirMapaAmpliadoLightbox(${item.id}, 1)" class="absolute bottom-2 right-2 px-2.5 py-1 bg-black/75 hover:bg-black text-white text-[10px] font-bold rounded-lg backdrop-blur-sm transition flex items-center gap-1 cursor-pointer">
+              <i data-lucide="maximize-2" class="w-3 h-3"></i>
+              <span>Ampliar</span>
+            </button>
+          </div>
+          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md relative bg-slate-900 h-48">
+            <iframe src="${svUrlBack}" class="w-full h-full border-0 block" loading="lazy" allowfullscreen title="Google Street View Sur"></iframe>
+            <span class="absolute top-2 left-2 px-2 py-0.5 text-[10px] bg-cyan-600/90 text-white font-bold rounded-md shadow pointer-events-none">Google Calle (Vista 2)</span>
+            <button type="button" onclick="ObrasApp.abrirMapaAmpliadoLightbox(${item.id}, 3)" class="absolute bottom-2 right-2 px-2.5 py-1 bg-black/75 hover:bg-black text-white text-[10px] font-bold rounded-lg backdrop-blur-sm transition flex items-center gap-1 cursor-pointer">
+              <i data-lucide="maximize-2" class="w-3 h-3"></i>
+              <span>Ampliar</span>
+            </button>
+          </div>
+        </div>
+        <p class="text-[11px] text-slate-500 text-right font-medium">Puedes recorrer las panorámicas 360° o hacer clic en «Ampliar» para ver 4 ángulos de Google Maps en grande</p>
       </div>
     `;
   },
@@ -1532,7 +1670,7 @@ window.ObrasApp = {
               </div>
               <div class="flex items-center gap-2">
                 <!-- Selector de Modo de Imagen -->
-                <div class="flex items-center bg-slate-800/90 p-0.5 rounded-xl border border-slate-700">
+                <div class="flex flex-wrap items-center bg-slate-800/90 p-0.5 rounded-xl border border-slate-700">
                   <button id="btnFichaModoSatelite" onclick="ObrasApp.cambiarModoVisorFicha('satelite')" class="px-2.5 py-1 text-xs font-bold rounded-lg transition bg-cyan-500 text-white shadow-sm flex items-center gap-1 cursor-pointer">
                     <i data-lucide="satellite" class="w-3.5 h-3.5"></i>
                     <span>Satélite Ortofoto HD</span>
@@ -1540,6 +1678,10 @@ window.ObrasApp = {
                   <button id="btnFichaModoStreetView" onclick="ObrasApp.cambiarModoVisorFicha('streetview')" class="px-2.5 py-1 text-xs font-bold rounded-lg transition text-slate-300 hover:text-white flex items-center gap-1 cursor-pointer">
                     <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
                     <span>Google Maps Satélite</span>
+                  </button>
+                  <button id="btnFichaModoCalle360" onclick="ObrasApp.cambiarModoVisorFicha('calle360')" class="px-2.5 py-1 text-xs font-bold rounded-lg transition text-slate-300 hover:text-white flex items-center gap-1 cursor-pointer">
+                    <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                    <span>Google Calle 360°</span>
                   </button>
                 </div>
                 ${streetViewUrl ? `
@@ -1582,6 +1724,18 @@ window.ObrasApp = {
                   </a>
                 ` : ''}
               </div>
+            </div>
+
+            <!-- Contenedor Google Calle 360° (Panorámica interactiva actual) -->
+            <div id="contenedorVistaCalle360" class="relative w-full h-72 bg-slate-950 hidden">
+              <iframe
+                id="iframeCalle360Ficha"
+                src="https://www.google.com/maps?layer=c&cbll=${item.lat},${item.lng}&cbp=12,0,0,0,0&output=svembed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                allowfullscreen
+                title="Google Street View Calle Actual">
+              </iframe>
             </div>
 
             <div class="p-3 bg-slate-900 flex flex-wrap items-center justify-between gap-2 text-xs border-t border-slate-800">
@@ -1695,30 +1849,24 @@ window.ObrasApp = {
     this.modoVisorFicha = modo;
     const contSat = document.getElementById('contenedorVistaSatelital');
     const contStreet = document.getElementById('contenedorVistaStreetView');
+    const contCalle = document.getElementById('contenedorVistaCalle360');
     const btnSat = document.getElementById('btnFichaModoSatelite');
     const btnStreet = document.getElementById('btnFichaModoStreetView');
+    const btnCalle = document.getElementById('btnFichaModoCalle360');
 
-    if (modo === 'streetview') {
-      if (contSat) contSat.classList.add('hidden');
-      if (contStreet) contStreet.classList.remove('hidden');
-      if (btnSat) {
-        btnSat.className = "px-2.5 py-1 text-xs font-bold rounded-lg transition text-slate-300 hover:text-white flex items-center gap-1 cursor-pointer";
-      }
-      if (btnStreet) {
-        btnStreet.className = "px-2.5 py-1 text-xs font-bold rounded-lg transition bg-cyan-500 text-white shadow-sm flex items-center gap-1 cursor-pointer";
-      }
-    } else {
-      if (contStreet) contStreet.classList.add('hidden');
-      if (contSat) contSat.classList.remove('hidden');
-      if (btnStreet) {
-        btnStreet.className = "px-2.5 py-1 text-xs font-bold rounded-lg transition text-slate-300 hover:text-white flex items-center gap-1 cursor-pointer";
-      }
-      if (btnSat) {
-        btnSat.className = "px-2.5 py-1 text-xs font-bold rounded-lg transition bg-cyan-500 text-white shadow-sm flex items-center gap-1 cursor-pointer";
-      }
-      if (this.miniMapaSatelital) {
-        setTimeout(() => this.miniMapaSatelital.invalidateSize(), 60);
-      }
+    const inactiveCls = "px-2.5 py-1 text-xs font-bold rounded-lg transition text-slate-300 hover:text-white flex items-center gap-1 cursor-pointer";
+    const activeCls = "px-2.5 py-1 text-xs font-bold rounded-lg transition bg-cyan-500 text-white shadow-sm flex items-center gap-1 cursor-pointer";
+
+    if (contSat) contSat.classList.toggle('hidden', modo !== 'satelite');
+    if (contStreet) contStreet.classList.toggle('hidden', modo !== 'streetview');
+    if (contCalle) contCalle.classList.toggle('hidden', modo !== 'calle360');
+
+    if (btnSat) btnSat.className = modo === 'satelite' ? activeCls : inactiveCls;
+    if (btnStreet) btnStreet.className = modo === 'streetview' ? activeCls : inactiveCls;
+    if (btnCalle) btnCalle.className = modo === 'calle360' ? activeCls : inactiveCls;
+
+    if (modo === 'satelite' && this.miniMapaSatelital) {
+      setTimeout(() => this.miniMapaSatelital.invalidateSize(), 60);
     }
     if (window.lucide) lucide.createIcons();
   },
