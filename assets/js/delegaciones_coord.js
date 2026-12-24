@@ -63,7 +63,7 @@ window.DelegacionesCoordApp = {
     const selDel = document.getElementById('delFiltroDelegacion');
     if (selDel && window.DELEGACIONES_GEOJSON) {
       const names = window.DELEGACIONES_GEOJSON.features.map(f => f.properties.id).sort((a, b) => a.localeCompare(b, 'es'));
-      let html = '<option value="todos">Todas las Delegaciones (16 + Coord. Gral.)</option>';
+      let html = '<option value="todos">Todas (16 Del. + Coord.)</option>';
       names.forEach(n => {
         const tipo = this.DELEG_META_URB_RUR[n] || '';
         html += `<option value="${this.escHtml(n)}">${this.escHtml(n)} (${tipo})</option>`;
@@ -100,16 +100,16 @@ window.DelegacionesCoordApp = {
       maxZoom: 18
     });
 
-    const streets = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-      maxZoom: 19,
-      attribution: '&copy; OpenStreetMap &copy; CARTO'
+    const streets = L.tileLayer('https://mt1.google.com/vt/lyrs=m&x={x}&y={y}&z={z}', {
+      maxZoom: 20,
+      attribution: '&copy; Google Maps'
     });
     const sat = L.tileLayer('https://mt1.google.com/vt/lyrs=y&x={x}&y={y}&z={z}', {
       maxZoom: 20,
       attribution: '&copy; Google Maps'
     });
     streets.addTo(this.mapa);
-    L.control.layers({ 'Mapa Urbano Claro': streets, 'Satélite Google HD': sat }, null, { position: 'topright' }).addTo(this.mapa);
+    L.control.layers({ 'Mapa Google Calles': streets, 'Satélite Google HD': sat }, null, { position: 'topright' }).addTo(this.mapa);
 
     this.capaDelegaciones = L.layerGroup().addTo(this.mapa);
     this.capaEtiquetas = L.layerGroup().addTo(this.mapa);
@@ -227,12 +227,14 @@ window.DelegacionesCoordApp = {
     let asist = 0, hom = 0, muj = 0;
     const delSet = new Set();
     const indSet = new Set();
+    let hasCoord = false;
     rows.forEach(r => {
       asist += (r.tt || 0);
       hom += (r.hm || 0);
       muj += (r.mj || 0);
-      if (r.dl) delSet.add(r.dl);
-      if (r.ic) indSet.add(r.ic);
+      if (r.dl === 'Coordinación General') hasCoord = true;
+      else if (r.dl) delSet.add(r.dl);
+      if (r.ic && /^I-[1-8]$/.test(r.ic)) indSet.add(r.ic);
     });
 
     const spRows = this.getSpFiltrados(false);
@@ -247,8 +249,8 @@ window.DelegacionesCoordApp = {
     setTxt('del_kpi_actividades_sub', `2025: ${c25.toLocaleString('es-MX')} · 2026: ${c26.toLocaleString('es-MX')}`);
     setTxt('del_kpi_asistentes', asist.toLocaleString('es-MX'));
     setTxt('del_kpi_asistentes_sub', `Mujeres: ${muj.toLocaleString('es-MX')} · Hombres: ${hom.toLocaleString('es-MX')}`);
-    setTxt('del_kpi_cobertura', `${delSet.size} / 16`);
-    setTxt('del_kpi_cobertura_sub', `${indSet.size} indicadores activos (I-1 a I-8)`);
+    setTxt('del_kpi_cobertura', `${Math.min(16, delSet.size)} / 16`);
+    setTxt('del_kpi_cobertura_sub', `${indSet.size} indicadores (I-1 a I-8)${hasCoord ? ' + Coord. Gral.' : ''}`);
     setTxt('del_kpi_sp', `${Math.round(m2Tot).toLocaleString('es-MX')} m²`);
     setTxt('del_kpi_sp_sub', `${accUrban.toLocaleString('es-MX')} acciones en contenedores, poda y retiros`);
   },
@@ -332,11 +334,20 @@ window.DelegacionesCoordApp = {
         const lat = feat.properties.centroid_lat;
         const lng = feat.properties.centroid_lng;
         if (lat && lng) {
-          const shortName = id.replace('Villas de Nuestra Señora de la Asunción', 'V.N.S.A.').replace('Salto de los Salado', 'Salto Salado').replace('Guadalupe Peralta', 'Gpe. Peralta').replace('Mujeres Ilustres', 'M. Ilustres');
+          const shortName = id
+            .replace('Villas de Nuestra Señora de la Asunción', 'V.N.S.A.')
+            .replace('Salto de los Salado', 'Salto Salado')
+            .replace('Guadalupe Peralta', 'Gpe. Peralta')
+            .replace('Mujeres Ilustres', 'M. Ilustres')
+            .replace('Centro Oriente', 'C. Oriente')
+            .replace('Centro Poniente', 'C. Poniente');
+          const compactVal = this.modoMapa === 'sp'
+            ? `${(st.m2 >= 1000000 ? (st.m2 / 1000000).toFixed(1) + 'M' : Math.round(st.m2 / 1000) + 'k')} m²`
+            : (this.modoMapa === 'asistentes' ? st.asist.toLocaleString('es-MX') : st.acts.toLocaleString('es-MX'));
           const selected = this.filtroDelegacion === id;
           const badge = L.divIcon({
             className: 'deleg-map-label',
-            html: `<div style="transform:translate(-50%,-50%);background:${selected ? '#E11482' : 'rgba(10,59,102,0.88)'};color:#fff;padding:2px 6px;border-radius:9999px;font-size:10px;font-weight:700;white-space:nowrap;border:1.5px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,0.3);pointer-events:none;">${this.escHtml(shortName)}: ${valTxt}</div>`,
+            html: `<div style="transform:translate(-50%,-50%);background:${selected ? '#E11482' : 'rgba(10,59,102,0.9)'};color:#fff;padding:1px 5px;border-radius:9999px;font-size:9px;line-height:1.15;font-weight:700;white-space:nowrap;border:1px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,0.35);pointer-events:none;">${this.escHtml(shortName)}: ${compactVal}</div>`,
             iconSize: [0, 0]
           });
           L.marker([lat, lng], { icon: badge, interactive: false }).addTo(this.capaEtiquetas);
