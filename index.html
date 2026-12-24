@@ -225,6 +225,10 @@
             <i data-lucide="map" class="w-3.5 h-3.5 text-teal-300 shrink-0"></i>
             <span>Visor IDEAgs</span>
           </button>
+          <button onclick="cambiarSeccion('delegaciones')" title="Coordinación Delegaciones Urbanas y Rurales y Desarrollo Social" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1 whitespace-nowrap" data-target="delegaciones">
+            <i data-lucide="landmark" class="w-3.5 h-3.5 text-amber-300 shrink-0"></i>
+            <span>Delegaciones</span>
+          </button>
           <button onclick="cambiarSeccion('infografias')" class="nav-item hover:text-cyan-300 transition py-2 flex items-center gap-1 whitespace-nowrap" data-target="infografias">
             <i data-lucide="bar-chart-3" class="w-3.5 h-3.5 text-rose-400 shrink-0"></i>
             <span>Infografías</span>
@@ -270,6 +274,7 @@
         <button id="mobBtnAgua" onclick="cambiarSeccion('agua')" class="text-left px-3 py-2.5 rounded-lg bg-sky-900/80 hover:bg-sky-800 text-sky-200 border border-sky-500/40 font-bold flex items-center gap-2"><i data-lucide="droplet" class="w-4 h-4 text-cyan-400"></i><span>Agua Potable</span></button>
         <button id="mobBtnPolitico" onclick="cambiarSeccion('politico')" class="text-left px-3 py-2.5 rounded-lg bg-blue-900/80 hover:bg-blue-800 text-blue-200 border border-blue-500/40 font-bold flex items-center gap-2"><i data-lucide="vote" class="w-4 h-4 text-sky-400"></i><span>Simpatía Política</span></button>
         <button onclick="cambiarSeccion('visor')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="map" class="w-4 h-4 text-teal-300"></i><span>Visor IDEAgs</span></button>
+        <button onclick="cambiarSeccion('delegaciones')" class="col-span-2 text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="landmark" class="w-4 h-4 text-amber-300"></i><span>Coordinación Delegaciones y Desarrollo Social</span></button>
         <button onclick="cambiarSeccion('infografias')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="bar-chart-3" class="w-4 h-4 text-rose-400"></i><span>Infografías</span></button>
         <button onclick="cambiarSeccion('solicitudes')" class="col-span-2 text-left px-3 py-2.5 rounded-lg bg-brand-magenta text-white font-bold flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-pink-100"></i><span>Solicitudes</span></button>
         <button id="mobBtnSalir" onclick="cerrarSesionPimags()" class="col-span-2 text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 text-slate-100 font-semibold flex items-center gap-2"><i data-lucide="log-out" class="w-4 h-4 text-cyan-300"></i><span>Salir del sistema</span></button>
@@ -2891,6 +2896,224 @@
     </section>
 
     <!-- ========================================== -->
+    <!-- SECCIÓN: COORDINACIÓN DELEGACIONES URBANAS Y RURALES Y DESARROLLO SOCIAL -->
+    <!-- ========================================== -->
+    <section id="sec-delegaciones" class="hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-7">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between border-b border-slate-200 pb-5 gap-4">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-black uppercase tracking-wider mb-2">
+            <span class="w-2 h-2 rounded-full bg-amber-600 animate-pulse"></span>
+            <span>Indicadores Territoriales 2025–2026 &bull; 16 Delegaciones</span>
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-black text-slate-900 font-display tracking-tight">
+            Coordinación Delegaciones Urbanas y Rurales y Desarrollo Social
+          </h2>
+          <p class="text-sm text-slate-600 max-w-3xl mt-1.5 leading-relaxed">
+            Seguimiento integral por <strong>delegación, fecha e indicador</strong> de las acciones de <strong>Desarrollo Social (I-1 a I-8)</strong>, participación ciudadana y operativos de <strong>Servicios Públicos</strong> en las 16 Delegaciones Urbanas y Rurales del Municipio de Aguascalientes.
+          </p>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" onclick="DelegacionesCoordApp.exportarCSV()" class="px-4 py-2 bg-brand-navy hover:bg-blue-900 text-white rounded-xl text-xs font-bold transition flex items-center gap-2 shadow-sm cursor-pointer">
+            <i data-lucide="download" class="w-4 h-4"></i>
+            <span>Exportar Bitácora CSV</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- KPIs -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-bold text-slate-400 uppercase tracking-wider">
+            <span>Actividades Registradas</span>
+            <i data-lucide="calendar-check" class="w-4 h-4 text-brand-navy"></i>
+          </div>
+          <div id="del_kpi_actividades" class="text-2xl font-black text-brand-navy font-display">--</div>
+          <div id="del_kpi_actividades_sub" class="text-[11px] font-semibold text-slate-500">Cargando 2025–2026...</div>
+        </div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-bold text-slate-400 uppercase tracking-wider">
+            <span>Asistentes / Beneficiarios</span>
+            <i data-lucide="users" class="w-4 h-4 text-emerald-600"></i>
+          </div>
+          <div id="del_kpi_asistentes" class="text-2xl font-black text-emerald-700 font-display">--</div>
+          <div id="del_kpi_asistentes_sub" class="text-[11px] font-semibold text-slate-500">--</div>
+        </div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-bold text-slate-400 uppercase tracking-wider">
+            <span>Cobertura Delegacional</span>
+            <i data-lucide="landmark" class="w-4 h-4 text-brand-magenta"></i>
+          </div>
+          <div id="del_kpi_cobertura" class="text-2xl font-black text-brand-magenta font-display">16 / 16</div>
+          <div id="del_kpi_cobertura_sub" class="text-[11px] font-semibold text-slate-500">--</div>
+        </div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-1.5">
+          <div class="flex items-center justify-between text-xs font-bold text-slate-400 uppercase tracking-wider">
+            <span>Mantenimiento Urbano (SP)</span>
+            <i data-lucide="sparkles" class="w-4 h-4 text-brand-cyan"></i>
+          </div>
+          <div id="del_kpi_sp" class="text-2xl font-black text-cyan-700 font-display">--</div>
+          <div id="del_kpi_sp_sub" class="text-[11px] font-semibold text-slate-500">--</div>
+        </div>
+      </div>
+
+      <!-- Barra de Filtros -->
+      <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+        <div>
+          <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Año</label>
+          <select id="delFiltroAnio" onchange="DelegacionesCoordApp.setFiltroAnio(this.value)" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold text-slate-800">
+            <option value="todos">Todos (2025 y 2026)</option>
+            <option value="2026">Año 2026 (Ene–Oct)</option>
+            <option value="2025">Año 2025 (Ene–Dic)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Mes</label>
+          <select id="delFiltroMes" onchange="DelegacionesCoordApp.setFiltroMes(this.value)" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold text-slate-800">
+            <option value="todos">Todos los meses</option>
+            <option value="1">Enero</option><option value="2">Febrero</option><option value="3">Marzo</option>
+            <option value="4">Abril</option><option value="5">Mayo</option><option value="6">Junio</option>
+            <option value="7">Julio</option><option value="8">Agosto</option><option value="9">Septiembre</option>
+            <option value="10">Octubre</option><option value="11">Noviembre</option><option value="12">Diciembre</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Delegación</label>
+          <select id="delFiltroDelegacion" onchange="DelegacionesCoordApp.setFiltroDelegacion(this.value)" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold text-slate-800">
+            <option value="todos">Todas las Delegaciones</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Indicador (I-1 a I-8)</label>
+          <select id="delFiltroIndicador" onchange="DelegacionesCoordApp.setFiltroIndicador(this.value)" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold text-slate-800">
+            <option value="todos">Todos los Indicadores</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-[10px] font-bold text-slate-400 uppercase mb-1">Buscar actividad o colonia</label>
+          <input type="text" id="delBuscador" oninput="DelegacionesCoordApp.setBusqueda(this.value)" placeholder="Tema, sede, colonia o PDF..." class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-cyan" />
+        </div>
+      </div>
+
+      <!-- Mapa de 16 Delegaciones + Panel Detalle -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-7 bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="p-3.5 border-b border-slate-100 flex flex-wrap items-center justify-between gap-2 bg-slate-50/70">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <button type="button" onclick="DelegacionesCoordApp.cambiarModoMapa('actividades')" data-modo="actividades" class="btn-modo-delmapa px-3 py-1.5 rounded-xl text-xs font-bold bg-brand-navy text-white shadow-sm cursor-pointer transition">Actividades DS</button>
+              <button type="button" onclick="DelegacionesCoordApp.cambiarModoMapa('asistentes')" data-modo="asistentes" class="btn-modo-delmapa px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer transition">Asistentes</button>
+              <button type="button" onclick="DelegacionesCoordApp.cambiarModoMapa('sp')" data-modo="sp" class="btn-modo-delmapa px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer transition">Servicios Públicos (m²)</button>
+            </div>
+            <button type="button" onclick="DelegacionesCoordApp.centrarMapa()" class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-xs font-bold text-slate-700 cursor-pointer">Centrar 16 Del.</button>
+          </div>
+          <div id="mapaDelegacionesCoord" class="w-full h-[470px] z-10"></div>
+          <div class="px-4 py-2 bg-slate-50 border-t border-slate-100 text-[11px] text-slate-500 flex items-center justify-between flex-wrap gap-2">
+            <span>Haz clic en cualquier polígono de delegación en el mapa para filtrar sus actividades y métricas.</span>
+            <span class="font-bold text-[#0A3B66]">Demarcación oficial 2025</span>
+          </div>
+        </div>
+
+        <div id="delPanelDetalle" class="lg:col-span-5 bg-white p-5 rounded-3xl border border-slate-200 shadow-sm space-y-3">
+          <!-- Generado dinámicamente por DelegacionesCoordApp.renderDetallePanel() -->
+        </div>
+      </div>
+
+      <!-- Gráficas Comparativas -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm space-y-3">
+          <h4 class="text-xs font-black text-brand-navy uppercase tracking-wider font-display">Actividades Mensuales (2025 vs 2026)</h4>
+          <div class="h-64"><canvas id="chartDelegMeses"></canvas></div>
+        </div>
+        <div class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm space-y-3">
+          <h4 class="text-xs font-black text-brand-navy uppercase tracking-wider font-display">Distribución por Indicador (I-1 a I-8)</h4>
+          <div class="h-64"><canvas id="chartDelegIndicadores"></canvas></div>
+        </div>
+      </div>
+
+      <!-- Pestañas de Bitácora, Servicios Públicos y Comparativo -->
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="p-4 border-b border-slate-200 bg-slate-50/70 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="delTabBtn_bitacora" type="button" onclick="DelegacionesCoordApp.cambiarTab('bitacora')" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-brand-navy text-white shadow-sm cursor-pointer transition">Bitácora de Actividades y Fechas</button>
+            <button id="delTabBtn_servicios" type="button" onclick="DelegacionesCoordApp.cambiarTab('servicios')" class="px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer transition">Servicios Públicos por Delegación</button>
+            <button id="delTabBtn_comparativo" type="button" onclick="DelegacionesCoordApp.cambiarTab('comparativo')" class="px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer transition">Ranking 16 Delegaciones</button>
+          </div>
+          <span id="delPagConteo" class="text-xs font-bold text-slate-500"></span>
+        </div>
+
+        <div id="delTabPane_bitacora" class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead class="bg-slate-50 text-slate-500 uppercase text-[10px] font-extrabold border-b border-slate-200">
+              <tr>
+                <th class="px-3 py-2.5">Fecha</th>
+                <th class="px-3 py-2.5">Delegación</th>
+                <th class="px-3 py-2.5">Indicador</th>
+                <th class="px-3 py-2.5">Actividad / Tema</th>
+                <th class="px-3 py-2.5">Sede / Colonia</th>
+                <th class="px-3 py-2.5 text-right">Asistentes</th>
+                <th class="px-3 py-2.5">Archivo PDF</th>
+              </tr>
+            </thead>
+            <tbody id="delTablaBitacoraBody"></tbody>
+          </table>
+          <div class="p-3 bg-slate-50 border-t border-slate-200 flex items-center justify-between text-xs">
+            <span id="delPagInfo" class="font-bold text-slate-600">Página 1</span>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="DelegacionesCoordApp.cambiarPagina(-1)" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 font-bold cursor-pointer">Anterior</button>
+              <button type="button" onclick="DelegacionesCoordApp.cambiarPagina(1)" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 font-bold cursor-pointer">Siguiente</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="delTabPane_servicios" class="hidden overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead class="bg-slate-50 text-slate-500 uppercase text-[10px] font-extrabold border-b border-slate-200">
+              <tr>
+                <th class="px-3 py-2.5">Delegación</th>
+                <th class="px-3 py-2.5 text-right">Desmalezado m²</th>
+                <th class="px-3 py-2.5 text-right">Arañado m²</th>
+                <th class="px-3 py-2.5 text-right">Barrido m²</th>
+                <th class="px-3 py-2.5 text-right">Maleza kg</th>
+                <th class="px-3 py-2.5 text-right">Contenedores</th>
+                <th class="px-3 py-2.5 text-right">Muebles/Llantas</th>
+                <th class="px-3 py-2.5 text-right">Poda árboles</th>
+                <th class="px-3 py-2.5 text-right">Reforestación</th>
+                <th class="px-3 py-2.5 text-right">Agua m³</th>
+              </tr>
+            </thead>
+            <tbody id="delTablaServiciosBody"></tbody>
+          </table>
+        </div>
+
+        <div id="delTabPane_comparativo" class="hidden overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead class="bg-slate-50 text-slate-500 uppercase text-[10px] font-extrabold border-b border-slate-200">
+              <tr>
+                <th class="px-3 py-2.5">Delegación</th>
+                <th class="px-3 py-2.5 text-right">Act. 2025</th>
+                <th class="px-3 py-2.5 text-right">Act. 2026</th>
+                <th class="px-3 py-2.5 text-right">Total Actividades</th>
+                <th class="px-3 py-2.5 text-right">Total Asistentes</th>
+                <th class="px-3 py-2.5 text-right">Mantenimiento SP</th>
+              </tr>
+            </thead>
+            <tbody id="delTablaComparativoBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Modal Detalle Actividad -->
+      <div id="modalDetalleDelegAct" class="hidden fixed inset-0 z-[9999] bg-slate-950/75 backdrop-blur-sm items-center justify-center p-4" onclick="if(event.target===this) DelegacionesCoordApp.cerrarDetalleActividad()">
+        <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden">
+          <div class="px-5 py-4 bg-brand-navy text-white flex items-center justify-between">
+            <span class="text-sm font-extrabold font-display">Ficha de Actividad · Coordinación de Delegaciones</span>
+            <button type="button" onclick="DelegacionesCoordApp.cerrarDetalleActividad()" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 text-white font-bold cursor-pointer">&times;</button>
+          </div>
+          <div id="modalDetalleDelegActBody" class="p-5 sm:p-6"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
     <!-- SECCIÓN 7: INFOGRAFÍAS -->
     <!-- ========================================== -->
     <section id="sec-infografias" class="hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
@@ -3242,6 +3465,7 @@
             <li id="footerLinkObra"><a href="#obra" onclick="cambiarSeccion('obra')" class="hover:text-white transition">Obra Pública</a></li>
             <li><a href="#movilidad" onclick="cambiarSeccion('movilidad')" class="hover:text-white transition">Movilidad Urbana</a></li>
             <li><a href="#visor" onclick="cambiarSeccion('visor')" class="hover:text-white transition">Visor IDEAgs</a></li>
+            <li><a href="#delegaciones" onclick="cambiarSeccion('delegaciones')" class="hover:text-white transition">Coordinación Delegaciones y Des. Social</a></li>
             <li><a href="#infografias" onclick="cambiarSeccion('infografias')" class="hover:text-white transition">Infografías</a></li>
           </ul>
         </div>
@@ -3341,6 +3565,8 @@
   <script src="assets/js/agua_potable.js?v=20261216_clean"></script>
   <script src="assets/js/politico_data.js?v=20261113_v2_fixed"></script>
   <script src="assets/js/politico.js?v=20261113_v2_fixed"></script>
+  <script src="assets/js/delegaciones_coord_data.js?v=20261224_del1"></script>
+  <script src="assets/js/delegaciones_coord.js?v=20261224_del1"></script>
   <script>
     window.createIconsSafe = function() {
       if (window.lucide && typeof window.lucide.createIcons === 'function') {
@@ -3958,6 +4184,9 @@
       if (window.PoliticoApp && window.PoliticoApp.mapa) {
         try { window.PoliticoApp.mapa.invalidateSize(); } catch(e){}
       }
+      if (window.DelegacionesCoordApp && window.DelegacionesCoordApp.mapa) {
+        try { window.DelegacionesCoordApp.mapa.invalidateSize(); } catch(e){}
+      }
     }
     window.addEventListener('resize', resizeAllLeafletMaps);
 
@@ -4108,6 +4337,22 @@
           }, 150);
           setTimeout(() => {
             if (window.PoliticoApp.mapa) window.PoliticoApp.mapa.invalidateSize();
+          }, 500);
+        }
+      }
+
+      if (seccionId === 'delegaciones') {
+        if (window.DelegacionesCoordApp) {
+          window.DelegacionesCoordApp.iniciar();
+          setTimeout(() => {
+            if (window.DelegacionesCoordApp.mapa) {
+              window.DelegacionesCoordApp.mapa.invalidateSize();
+              window.DelegacionesCoordApp.centrarMapa();
+            }
+            if (window.lucide) lucide.createIcons();
+          }, 150);
+          setTimeout(() => {
+            if (window.DelegacionesCoordApp.mapa) window.DelegacionesCoordApp.mapa.invalidateSize();
           }, 500);
         }
       }
