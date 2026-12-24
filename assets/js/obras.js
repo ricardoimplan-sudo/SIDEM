@@ -828,6 +828,26 @@ window.ObrasApp = {
       fuentePorcentaje = '100% Recursos de Desarrollo Social';
     }
 
+    const esPub = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
+    if (esPub) {
+      return `
+        <div class="bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 text-white rounded-2xl p-4 sm:p-5 shadow-lg border border-slate-700">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <span class="text-[10px] font-bold text-cyan-400 uppercase tracking-wider block">Inversión Total Contratada / Autorizada</span>
+              <div class="text-2xl sm:text-3xl font-black text-white font-display mt-0.5 tracking-tight">${this.formatearMonedaCompleta(total)}</div>
+            </div>
+            <div class="text-right">
+              <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 inline-block">
+                ${fuentePorcentaje}
+              </span>
+              <span class="text-[10px] text-slate-400 block mt-1 font-mono">${clave}</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
     let partidas = [];
     const rubro = item.rubro || '';
 
@@ -1043,7 +1063,6 @@ window.ObrasApp = {
   },
 
   abrirFotoLightbox(obraId, idx = 0) {
-    if (typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) return;
     const item = (this.items || window.OBRAS_DATA || []).find(o => o.id === obraId);
     if (!item) return;
     const gallery = this.getGaleriaObra(item);
@@ -1164,7 +1183,6 @@ window.ObrasApp = {
   },
 
   abrirMapaAmpliadoLightbox(obraId, tabIdx = 0) {
-    if (typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) return;
     const item = (this.items || window.OBRAS_DATA || []).find(o => o.id === obraId);
     if (!item) return;
     const { lat, lng } = this.getCoordsObra(item);
@@ -1212,8 +1230,6 @@ window.ObrasApp = {
   },
 
   renderFotoObraHtml(item, esModal = false) {
-    if (typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) return '';
-
     const infoRubro = this.iconosRubro[item.rubro] || { color: '#009FB9' };
     let lat = Number(item.lat), lng = Number(item.lng);
     if ((!lat || !lng) && Array.isArray(item.linea) && item.linea.length > 0) {
@@ -1646,11 +1662,11 @@ window.ObrasApp = {
           </div>
         </div>
 
-        <!-- Desglose Presupuestal y Financiero de la Cantidad Total -->
+        <!-- Inversión Total / Desglose Presupuestal -->
         <div class="space-y-2.5 pt-1">
           <div class="flex items-center gap-2">
             <span class="w-2.5 h-2.5 rounded-full bg-brand-cyan"></span>
-            <span class="text-xs font-black text-brand-navy uppercase tracking-wider font-display">Desglose Presupuestal y Financiero de la Cantidad Total</span>
+            <span class="text-xs font-black text-brand-navy uppercase tracking-wider font-display">${(typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) ? 'Inversión Total de la Obra' : 'Desglose Presupuestal y Financiero de la Cantidad Total'}</span>
           </div>
           ${this.generarDesgloseInversion(item)}
         </div>

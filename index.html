@@ -274,7 +274,7 @@
         <button id="mobBtnAgua" onclick="cambiarSeccion('agua')" class="text-left px-3 py-2.5 rounded-lg bg-sky-900/80 hover:bg-sky-800 text-sky-200 border border-sky-500/40 font-bold flex items-center gap-2"><i data-lucide="droplet" class="w-4 h-4 text-cyan-400"></i><span>Agua Potable</span></button>
         <button id="mobBtnPolitico" onclick="cambiarSeccion('politico')" class="text-left px-3 py-2.5 rounded-lg bg-blue-900/80 hover:bg-blue-800 text-blue-200 border border-blue-500/40 font-bold flex items-center gap-2"><i data-lucide="vote" class="w-4 h-4 text-sky-400"></i><span>Simpatía Política</span></button>
         <button onclick="cambiarSeccion('visor')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="map" class="w-4 h-4 text-teal-300"></i><span>Visor IDEAgs</span></button>
-        <button onclick="cambiarSeccion('delegaciones')" class="col-span-2 text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="landmark" class="w-4 h-4 text-amber-300"></i><span>Coordinación Delegaciones y Desarrollo Social</span></button>
+        <button id="mobBtnDelegaciones" onclick="cambiarSeccion('delegaciones')" class="col-span-2 text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="landmark" class="w-4 h-4 text-amber-300"></i><span>Coordinación Delegaciones y Desarrollo Social</span></button>
         <button onclick="cambiarSeccion('infografias')" class="text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 flex items-center gap-2"><i data-lucide="bar-chart-3" class="w-4 h-4 text-rose-400"></i><span>Infografías</span></button>
         <button onclick="cambiarSeccion('solicitudes')" class="col-span-2 text-left px-3 py-2.5 rounded-lg bg-brand-magenta text-white font-bold flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-pink-100"></i><span>Solicitudes</span></button>
         <button id="mobBtnSalir" onclick="cerrarSesionPimags()" class="col-span-2 text-left px-3 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 text-slate-100 font-semibold flex items-center gap-2"><i data-lucide="log-out" class="w-4 h-4 text-cyan-300"></i><span>Salir del sistema</span></button>
@@ -3017,15 +3017,11 @@
         </div>
       </div>
 
-      <!-- Gráficas Comparativas -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <!-- Gráfica Comparativa -->
+      <div class="grid grid-cols-1 gap-6">
         <div class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm space-y-3">
           <h4 class="text-xs font-black text-brand-navy uppercase tracking-wider font-display">Actividades Mensuales (2025 vs 2026)</h4>
           <div class="h-64"><canvas id="chartDelegMeses"></canvas></div>
-        </div>
-        <div class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm space-y-3">
-          <h4 class="text-xs font-black text-brand-navy uppercase tracking-wider font-display">Distribución por Indicador (I-1 a I-8)</h4>
-          <div class="h-64"><canvas id="chartDelegIndicadores"></canvas></div>
         </div>
       </div>
 
@@ -3465,7 +3461,7 @@
             <li id="footerLinkObra"><a href="#obra" onclick="cambiarSeccion('obra')" class="hover:text-white transition">Obra Pública</a></li>
             <li><a href="#movilidad" onclick="cambiarSeccion('movilidad')" class="hover:text-white transition">Movilidad Urbana</a></li>
             <li><a href="#visor" onclick="cambiarSeccion('visor')" class="hover:text-white transition">Visor IDEAgs</a></li>
-            <li><a href="#delegaciones" onclick="cambiarSeccion('delegaciones')" class="hover:text-white transition">Coordinación Delegaciones y Des. Social</a></li>
+            <li id="footerLinkDelegaciones"><a href="#delegaciones" onclick="cambiarSeccion('delegaciones')" class="hover:text-white transition">Coordinación Delegaciones y Des. Social</a></li>
             <li><a href="#infografias" onclick="cambiarSeccion('infografias')" class="hover:text-white transition">Infografías</a></li>
           </ul>
         </div>
@@ -3553,7 +3549,7 @@
   <script src="assets/js/equipamiento_data.js?v=20261119_v5_solid_lines"></script>
   <script src="assets/js/equipamiento.js?v=20261119_v5_solid_lines"></script>
   <script src="assets/js/obras_data.js?v=20261222_ev3"></script>
-  <script src="assets/js/obras.js?v=20261222_ev3"></script>
+  <script src="assets/js/obras.js?v=20261224_pub1"></script>
   <script src="assets/js/vialidades_data.js?v=20261002_vialidades_fixed"></script>
   <script src="assets/js/secciones_data.js?v=20261002_clean"></script>
   <script src="assets/js/servicios_publicos_data.js?v=20261214_verdes"></script>
@@ -3566,7 +3562,7 @@
   <script src="assets/js/politico_data.js?v=20261113_v2_fixed"></script>
   <script src="assets/js/politico.js?v=20261113_v2_fixed"></script>
   <script src="assets/js/delegaciones_coord_data.js?v=20261224_del2"></script>
-  <script src="assets/js/delegaciones_coord.js?v=20261224_del2"></script>
+  <script src="assets/js/delegaciones_coord.js?v=20261224_del3"></script>
   <script>
     window.createIconsSafe = function() {
       if (window.lucide && typeof window.lucide.createIcons === 'function') {
@@ -3857,10 +3853,10 @@
       if (!cont || !PIMAGS_DATA.metricas) return;
       const esPub = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
       const lista = esPub
-        ? PIMAGS_DATA.metricas.filter(m => m.id !== 'obras' && m.id !== 'viviendas')
+        ? PIMAGS_DATA.metricas.filter(m => m.id !== 'viviendas')
         : PIMAGS_DATA.metricas;
       cont.className = esPub
-        ? 'grid grid-cols-1 sm:grid-cols-2 gap-4'
+        ? 'grid grid-cols-1 sm:grid-cols-3 gap-4'
         : 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4';
       cont.innerHTML = lista.map(m => {
         let valorDisplay = m.valor;
@@ -4192,7 +4188,7 @@
 
     function cambiarSeccion(seccionId) {
       if (typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) {
-        if (['obra', 'agua', 'politico'].includes(seccionId)) {
+        if (['agua', 'politico', 'delegaciones'].includes(seccionId)) {
           seccionId = 'inicio';
         }
       }
@@ -7517,7 +7513,7 @@
 
       const esPub = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
       PIMAGS_DATA.accesosRapidos.forEach(a => {
-        if (esPub && ['obra', 'agua', 'politico'].includes(a.id)) return;
+        if (esPub && ['agua', 'politico', 'delegaciones'].includes(a.id)) return;
         if (a.titulo.toLowerCase().includes(q) || a.descripcion.toLowerCase().includes(q)) {
           resultados.push({ tipo: 'Módulo', titulo: a.titulo, id: a.id });
         }
@@ -7784,14 +7780,23 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
       window.PIMAGS_ROL = sesionUsuarioActual.rol || null;
 
       // 1. Mostrar/ocultar pestañas restringidas en navegación escritorio, móvil y pie de página
-      ['obra', 'agua', 'politico'].forEach(sec => {
+      ['agua', 'politico', 'delegaciones'].forEach(sec => {
         document.querySelectorAll(`.nav-item[data-target="${sec}"]`).forEach(btn => {
           btn.classList.toggle('hidden', esPub);
         });
       });
-      ['mobBtnObra', 'mobBtnAgua', 'mobBtnPolitico', 'footerLinkObra', 'bannerAguaInicio', 'bannerPoliticoInicio'].forEach(id => {
+      ['obra'].forEach(sec => {
+        document.querySelectorAll(`.nav-item[data-target="${sec}"]`).forEach(btn => {
+          btn.classList.remove('hidden');
+        });
+      });
+      ['mobBtnAgua', 'mobBtnPolitico', 'mobBtnDelegaciones', 'footerLinkDelegaciones', 'bannerAguaInicio', 'bannerPoliticoInicio'].forEach(id => {
         const el = document.getElementById(id);
         if (el) el.classList.toggle('hidden', esPub);
+      });
+      ['mobBtnObra', 'footerLinkObra'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.remove('hidden');
       });
 
       // 2. Capas del Visor IDEAgs: ocultar Secciones y Red Agua Potable en Acceso Público
@@ -7841,12 +7846,13 @@ Enviado a través de la Plataforma de Información Municipal PIMAgs`
       // 4. Redirigir a Inicio si el usuario estaba viendo una sección restringida
       if (esPub) {
         const activa = document.querySelector('main > section.seccion-activa');
-        if (activa && ['sec-obra', 'sec-agua', 'sec-politico'].includes(activa.id)) {
+        if (activa && ['sec-agua', 'sec-politico', 'sec-delegaciones'].includes(activa.id)) {
           cambiarSeccion('inicio');
         }
       }
 
       // 5. Re-renderizar módulos dependientes del rol
+      try { if (window.ObrasApp) window.ObrasApp.cerrarFicha(); } catch (e) {}
       try { renderizarMetricas(); } catch (e) {}
       try { if (typeof censoFiltroDelegacion !== 'undefined') renderizarFichasDelegacion(censoFiltroDelegacion); } catch (e) {}
       try { if (typeof renderizarTablaCensal === 'function') renderizarTablaCensal(); } catch (e) {}

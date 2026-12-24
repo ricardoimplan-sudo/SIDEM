@@ -18,7 +18,6 @@ window.DelegacionesCoordApp = {
   porPagina: 25,
   filtrados: [],
   chartMeses: null,
-  chartIndicadores: null,
 
   DELEG_META_URB_RUR: {
     'Calvillito': 'Rural',
@@ -458,14 +457,11 @@ window.DelegacionesCoordApp = {
 
     const m25 = new Array(12).fill(0);
     const m26 = new Array(12).fill(0);
-    const indCounts = {};
     rows.forEach(r => {
       if (r.mo >= 1 && r.mo <= 12) {
         if (r.y === 2025) m25[r.mo - 1]++;
         else if (r.y === 2026) m26[r.mo - 1]++;
       }
-      const key = r.ic || 'Sin clave';
-      indCounts[key] = (indCounts[key] || 0) + 1;
     });
 
     const ctxM = document.getElementById('chartDelegMeses');
@@ -481,20 +477,6 @@ window.DelegacionesCoordApp = {
           ]
         },
         options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'top', labels: { font: { size: 11 } } } }, scales: { y: { beginAtZero: true } } }
-      });
-    }
-
-    const ctxI = document.getElementById('chartDelegIndicadores');
-    if (ctxI) {
-      if (this.chartIndicadores) this.chartIndicadores.destroy();
-      const sortedInd = Object.entries(indCounts).sort((a, b) => b[1] - a[1]);
-      this.chartIndicadores = new Chart(ctxI, {
-        type: 'bar',
-        data: {
-          labels: sortedInd.map(x => x[0]),
-          datasets: [{ label: 'Actividades', data: sortedInd.map(x => x[1]), backgroundColor: '#E11482', borderRadius: 4 }]
-        },
-        options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true } } }
       });
     }
   },
