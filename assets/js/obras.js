@@ -1444,6 +1444,7 @@ window.ObrasApp = {
     const streetViewUrl = (item.lat && item.lng) ? `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${item.lat},${item.lng}` : null;
     const dirUrl = (item.lat && item.lng) ? `https://www.google.com/maps/dir/?api=1&destination=${item.lat},${item.lng}` : null;
     const fichaFotoHtml = this.renderFotoObraHtml(item, true);
+    const esPub = (typeof window.esAccesoPublico === 'function') && window.esAccesoPublico();
 
     contenedor.innerHTML = `
       <div class="space-y-5 font-sans">
@@ -1490,7 +1491,7 @@ window.ObrasApp = {
             <p class="text-xs text-slate-700 leading-relaxed text-justify font-sans bg-white/80 p-3.5 rounded-xl border border-blue-100/80 shadow-xs">
               ${item.resumen_tecnico}
             </p>
-            ${(item.avance_fisico || item.avance_financiero || item.fecha_inicio) ? `
+            ${(!esPub && (item.avance_fisico || item.avance_financiero || item.fecha_inicio)) ? `
               <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1 text-[11px]">
                 <div class="p-2.5 bg-white rounded-xl border border-slate-200/80 shadow-xs">
                   <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wider block">Avance Físico</span>
@@ -1515,6 +1516,7 @@ window.ObrasApp = {
           </div>
         ` : ''}
 
+        ${!esPub ? `
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
           <div class="p-3 bg-gradient-to-br from-slate-50 to-blue-50/40 rounded-xl border border-slate-200">
             <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Inversión Registrada</span>
@@ -1661,12 +1663,13 @@ window.ObrasApp = {
             </div>
           </div>
         </div>
+        ` : ''}
 
         <!-- Inversión Total / Desglose Presupuestal -->
         <div class="space-y-2.5 pt-1">
           <div class="flex items-center gap-2">
             <span class="w-2.5 h-2.5 rounded-full bg-brand-cyan"></span>
-            <span class="text-xs font-black text-brand-navy uppercase tracking-wider font-display">${(typeof window.esAccesoPublico === 'function' && window.esAccesoPublico()) ? 'Inversión Total de la Obra' : 'Desglose Presupuestal y Financiero de la Cantidad Total'}</span>
+            <span class="text-xs font-black text-brand-navy uppercase tracking-wider font-display">${esPub ? 'Inversión Total de la Obra' : 'Desglose Presupuestal y Financiero de la Cantidad Total'}</span>
           </div>
           ${this.generarDesgloseInversion(item)}
         </div>
